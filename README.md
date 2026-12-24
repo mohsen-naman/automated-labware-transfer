@@ -1,8 +1,36 @@
 # Automated Labware Transfer
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)
+![Simulation: MuJoCo](https://img.shields.io/badge/simulation-MuJoCo-informational.svg)
+
 **Project page and interactive demo: [automated-labware-transfer.pages.dev](https://automated-labware-transfer.pages.dev/)**
 
 A UR5e arm with a Robotiq 2F-85 gripper moves Falcon tubes, media bottles and cryovials between holders. Every transfer is checked and logged, and the robot recovers or stops safely when something goes wrong. Validated in MuJoCo simulation.
+
+<p align="center">
+  <img src="docs/media/tubes_job.webp" width="100%" alt="Simulated job: the UR5e moves Falcon tubes from one rack to another">
+</p>
+<p align="center"><sub>Falcon tubes, 15 and 50 mL jobs, sped up. Gripped by the cap and placed in the matching slot of the destination rack.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/bottles_job.webp" alt="Simulated job: media bottles moved to a plate"><br><sub>Media bottles, 100 and 250 mL, sped up. Carried low across the table, at a pace matched to their weight.</sub></td>
+    <td width="50%"><img src="docs/media/cryovials_job.webp" alt="Simulated job: cryovials moved to a 24-position rack"><br><sub>Cryovials, 2 mL, sped up. Carried to a standard 24-position rack.</sub></td>
+  </tr>
+</table>
+
+### When something goes wrong
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/media/recovery_weak_grip.webp" alt="Simulated recovery: a tilted tube is straightened and placed"><br><sub><b>Weak grip in the carry (50 mL tube).</b> The tube tilted 20° in the fingers. The robot showed it to the camera, straightened it with the wrist and placed it, 0.88 mm from the centre.</sub></td>
+    <td width="33%"><img src="docs/media/recovery_plate_moved.webp" alt="Simulated recovery: the camera finds a moved plate"><br><sub><b>Plate moved during the job (250 mL bottles).</b> After 4 of 6 bottles the plate was moved 90 cm and turned 4.7°. The camera found it and the last 2 bottles were placed, at most 0.70 mm from the centre.</sub></td>
+    <td width="33%"><img src="docs/media/recovery_slot_occupied.webp" alt="Simulated safe stop: the destination slot is already occupied"><br><sub><b>Destination not empty (2 mL cryovials).</b> The robot did not force the cryovial in. It returned it to its own slot, notified the operator and placed the next one.</sub></td>
+  </tr>
+</table>
+
+<sub>All clips are renders of recorded simulation runs, shortened from the videos on the <a href="https://automated-labware-transfer.pages.dev/">project page</a>.</sub>
 
 ## Results
 
