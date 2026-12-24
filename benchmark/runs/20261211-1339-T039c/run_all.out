@@ -1,0 +1,40 @@
+==> benchmark/runs/20261211-1339-T039c/log_V2-15_0.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/log_V2-15_1.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/log_V2-15_2.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/log_V2-50_0.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/log_V2-50_1.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/log_V2-50_2.txt <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+
+==> benchmark/runs/20261211-1339-T039c/replay.log <==
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+merged 100 cases from 3 parts into .worktrees/coord/benchmark/runs/20261211-1339-T039c/V2-15 (full run)
+clean: 1000/1000 succeeded, false stops 0; silent failures 0, unsafe 0, errors 0
+merged 100 cases from 3 parts into .worktrees/coord/benchmark/runs/20261211-1339-T039c/V2-50 (full run)
+clean: 1000/1000 succeeded, false stops 0; silent failures 0, unsafe 0, errors 0
+exit 0
+V2-15: 100 cases against 100 recorded, 0 differ
+V2-50: 100 cases against 100 recorded, 0 differ
+PASS  G1 V2-15 identical
+PASS  G2 V2-50 identical
+PASS  G3 cell unchanged
+PASS  G4 replays
+ALL PASS: True
+exit 0

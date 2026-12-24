@@ -1,0 +1,3 @@
+# in .worktrees/coord-T016 (branch coord/T016, code 057cf74); task step 4, after batch 4 was reviewed
+T=$(date +%Y%m%d-%H%M)   # 20261208-1623
+for S in 15 50; do R="benchmark/runs/$T-T016-$S"; .venv/bin/python tools/t008_merge.py "$R" benchmark/runs/*-T016-$S-b1 benchmark/runs/*-T016-$S-b2 benchmark/runs/*-T016-$S-b3 benchmark/runs/*-T016-$S-b4 2>&1 | tee "$R.merge.txt"; mv "$R.merge.txt" "$R/merge.txt"; done

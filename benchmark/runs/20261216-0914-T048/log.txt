@@ -1,0 +1,25 @@
+== step 1 tube Wed Dec 16 09:15:14 CET 2026
+replay tube50 clean 3 (seed base 40700000): record matched, setup matched, 55.2 s; {'transfers': 10, 'placed_ok': 10, 'outcomes': ['placed with correction']}
+tube_layout: transfer 5 at t = 35.85 s; upright 0.172 deg; view {'robot_closest_to_image_edge_px': 258.6, 'at_state': 0, 'robot_closest_to_camera_m': 2.435, 'racks_in_use': ['r15_src', 'r15_dst', 'r15_aux', 'r50_src', 'r50_dst', 'r50_aux'], 'racks_closest_to_image_edge_px': 165.0, 'states_with_a_rack_cut': 0, 'states_checked': 1, 'image': [1920, 1080]}
+  tube_layout.png: 920596 bytes, 1920 x 1080, sha256 8668b3abc8637faf29a42e4497ce3ad0dad26001dd1901dca4617bb98761e95e
+  tube_layout_1600.jpg: 140615 bytes, 1600 x 900, sha256 28a483cc7ab78e5a1e1a885a0321e835aece15af03b79dff8aedce1a4deb2349
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+== step 1 exit 0 Wed Dec 16 09:16:28 CET 2026
+== step 2 cryo Wed Dec 16 09:16:28 CET 2026
+replay cryo2 clean 2 (seed base 41100000): record matched, setup matched, 35.6 s; {'transfers': 10, 'placed_ok': 10, 'outcomes': ['placed with correction']}
+cryo_layout: transfer 5 at t = 34.0 s; upright 0.037 deg; view {'robot_closest_to_image_edge_px': 241.1, 'at_state': 0, 'robot_closest_to_camera_m': 2.324, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 155.3, 'states_with_a_rack_cut': 0, 'states_checked': 1, 'image': [1920, 1080]}
+  cryo_layout.png: 874056 bytes, 1920 x 1080, sha256 25895aa218eadbce5a7506759d7999dbd4bc7b1863bf8cbeabc4e1709797755b
+  cryo_layout_1600.jpg: 132526 bytes, 1600 x 900, sha256 b9d94fafd4680957c9c9f2ac10ab75aeff0a0341fb82d53673580f7564e53424
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+== step 2 exit 0 Wed Dec 16 09:17:19 CET 2026
+== step 3 bottle Wed Dec 16 09:17:19 CET 2026
+replay bottle250 clean 0 (seed base 40300000): record matched, setup matched, 34.1 s; {'transfers': 5, 'placed_ok': 5, 'outcomes': ['placed with correction']}
+bottle_layout: transfer 2 at t = 28.934 s; upright 0.059 deg; view {'robot_closest_to_image_edge_px': 261.6, 'at_state': 0, 'robot_closest_to_camera_m': 2.302, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 115.3, 'states_with_a_rack_cut': 0, 'states_checked': 1, 'image': [1920, 1080]}
+  bottle_layout.png: 916130 bytes, 1920 x 1080, sha256 aa057f4ada326294430708490936e5a4e03208b49382dac358bfdc21326fe9ca
+  bottle_layout_1600.jpg: 137150 bytes, 1600 x 900, sha256 9a7c8c2a8b076f3076554472596791307f92bce31961e08a83d43898c18ff2dd
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+== step 3 exit 0 Wed Dec 16 09:18:09 CET 2026
+exit 0

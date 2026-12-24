@@ -1,0 +1,7 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-20261211-125721,1,1,100 mL bottle,Source 100 mL plate,A1,Destination 100 mL plate,A1,Destination 100 mL plate,A1,moved,seated,4.1,5.1,,,"placed, corrected"
+J-20261211-125721,2,1,100 mL bottle,Source 100 mL plate,A2,Destination 100 mL plate,A2,Destination 100 mL plate,A2,moved,seated,9.2,5.2,,,"placed, corrected"
+J-20261211-125721,3,1,100 mL bottle,Source 100 mL plate,A3,Destination 100 mL plate,A3,Source 100 mL plate,A3,not moved,–,14.4,0.0,,Job stopped before this bottle.,
+J-20261211-125721,4,1,100 mL bottle,Source 100 mL plate,B1,Destination 100 mL plate,B1,Source 100 mL plate,B1,not moved,–,14.4,0.0,,Job stopped before this bottle.,
+J-20261211-125721,5,1,100 mL bottle,Source 100 mL plate,B2,Destination 100 mL plate,B2,Source 100 mL plate,B2,not moved,–,14.4,0.0,,Job stopped before this bottle.,
+J-20261211-125721,6,1,100 mL bottle,Source 100 mL plate,B3,Destination 100 mL plate,B3,Source 100 mL plate,B3,not moved,–,14.4,0.0,,Job stopped before this bottle.,

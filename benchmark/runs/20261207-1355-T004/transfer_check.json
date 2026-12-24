@@ -1,0 +1,2933 @@
+{
+  "setup": {
+    "ok": true,
+    "value": {
+      "plan_margin_mm": 2.0,
+      "transit_z_m": 0.3,
+      "grasp_yaw_deg": 45.0,
+      "release_gap_mm": 3.0,
+      "tolerances_rad": {
+        "transit": 0.02,
+        "approach": 0.005,
+        "descend": 0.001,
+        "lift": 0.02,
+        "place_transit": 0.02,
+        "place_approach": 0.005,
+        "lower": 0.001,
+        "retract": 0.02
+      },
+      "speeds_m_s": {
+        "approach": 0.25,
+        "descend": 0.1,
+        "lift": 0.25,
+        "place_approach": 0.25,
+        "lower": 0.1,
+        "retract": 0.25
+      },
+      "v_transit_rad_s": 1.0,
+      "limit": null,
+      "criteria": {
+        "seat_xy_mm": 2.0,
+        "seat_z_mm": 2.0,
+        "seat_tilt_deg": 3.0,
+        "neighbour_move_mm": 2.0,
+        "robot_contact_steps": 0
+      }
+    },
+    "seconds": 0.27
+  },
+  "gripper_calibration": {
+    "ok": true,
+    "value": [
+      {
+        "ctrl": 0,
+        "inner_gap_mm": 85.14
+      },
+      {
+        "ctrl": 25,
+        "inner_gap_mm": 77.82
+      },
+      {
+        "ctrl": 50,
+        "inner_gap_mm": 70.11
+      },
+      {
+        "ctrl": 75,
+        "inner_gap_mm": 62.03
+      },
+      {
+        "ctrl": 100,
+        "inner_gap_mm": 53.64
+      },
+      {
+        "ctrl": 125,
+        "inner_gap_mm": 44.98
+      },
+      {
+        "ctrl": 150,
+        "inner_gap_mm": 36.11
+      },
+      {
+        "ctrl": 175,
+        "inner_gap_mm": 27.06
+      },
+      {
+        "ctrl": 200,
+        "inner_gap_mm": 17.89
+      },
+      {
+        "ctrl": 225,
+        "inner_gap_mm": 8.66
+      },
+      {
+        "ctrl": 250,
+        "inner_gap_mm": 0.5
+      }
+    ],
+    "seconds": 1.69
+  },
+  "open_grip": {
+    "ok": true,
+    "value": {
+      "15ml": {
+        "ctrl": 175.2,
+        "joint_q": [
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528,
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528
+        ]
+      },
+      "50ml": {
+        "ctrl": 139.0,
+        "joint_q": [
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194,
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194
+        ]
+      }
+    },
+    "seconds": 0.94
+  },
+  "transfers": {
+    "ok": true,
+    "value": {
+      "aborted": false,
+      "attempted": 36,
+      "succeeded": 36,
+      "seated": 36,
+      "robot_contact_steps_total": 0,
+      "carried_contact_steps_total": 11184,
+      "start_settle_robot_contact_steps": 0,
+      "cycle_s": {
+        "mean": 12.472,
+        "min": 10.655,
+        "max": 16.001
+      },
+      "sim_time_s": 449.51,
+      "final_state": {
+        "r15_dst": {
+          "tubes_within_seat_tolerance": 24,
+          "slots": 24
+        },
+        "r50_dst": {
+          "tubes_within_seat_tolerance": 12,
+          "slots": 12
+        }
+      },
+      "transfers": [
+        {
+          "tube": "tube_r15_src_0_0",
+          "fill": 0.0,
+          "to": "r15_dst [0, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 0.64,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 309,
+          "carried_contact_steps_by_phase": {
+            "lift": 22,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_0",
+            "r15_src",
+            7.018,
+            "lift"
+          ],
+          "cycle_s": 13.032,
+          "timing": {
+            "transit": {
+              "s": 3.28,
+              "wait_s": 0.43,
+              "err_rad": 0.01979
+            },
+            "approach": {
+              "s": 1.026,
+              "wait_s": 0.585,
+              "err_rad": 0.00496
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01956
+            },
+            "place_transit": {
+              "s": 1.075,
+              "wait_s": 0.425,
+              "err_rad": 0.01965
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.6,
+              "err_rad": 0.00496
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.78,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.072,
+              "wait_s": 0.375,
+              "err_rad": 0.01973
+            }
+          },
+          "success": true,
+          "wall_s": 5.38
+        },
+        {
+          "tube": "tube_r15_src_0_1",
+          "fill": 0.5,
+          "to": "r15_dst [0, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 0.63,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 312,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 292
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_1",
+            "r15_src",
+            17.828,
+            "lift"
+          ],
+          "cycle_s": 10.866,
+          "timing": {
+            "transit": {
+              "s": 1.049,
+              "wait_s": 0.425,
+              "err_rad": 0.01954
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.00492
+            },
+            "descend": {
+              "s": 1.616,
+              "wait_s": 0.755,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01977
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425,
+              "err_rad": 0.01962
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.605,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.79,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.071,
+              "wait_s": 0.375,
+              "err_rad": 0.0198
+            }
+          },
+          "success": true,
+          "wall_s": 4.57
+        },
+        {
+          "tube": "tube_r15_src_0_2",
+          "fill": 1.0,
+          "to": "r15_dst [0, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 0.59,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1782,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_2",
+            "r15_src",
+            28.738,
+            "lift"
+          ],
+          "cycle_s": 10.952,
+          "timing": {
+            "transit": {
+              "s": 1.083,
+              "wait_s": 0.425,
+              "err_rad": 0.0199
+            },
+            "approach": {
+              "s": 1.034,
+              "wait_s": 0.595,
+              "err_rad": 0.00488
+            },
+            "descend": {
+              "s": 1.622,
+              "wait_s": 0.765,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.097,
+              "wait_s": 0.36,
+              "err_rad": 0.01951
+            },
+            "place_transit": {
+              "s": 1.16,
+              "wait_s": 0.425,
+              "err_rad": 0.01999
+            },
+            "place_approach": {
+              "s": 1.038,
+              "wait_s": 0.605,
+              "err_rad": 0.00492
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.795,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.07,
+              "wait_s": 0.375,
+              "err_rad": 0.01984
+            }
+          },
+          "success": true,
+          "wall_s": 4.62
+        },
+        {
+          "tube": "tube_r15_src_0_3",
+          "fill": 0.0,
+          "to": "r15_dst [0, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 0.79,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1783,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 308,
+          "carried_contact_steps_by_phase": {
+            "lift": 21,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_3",
+            "r15_src",
+            39.725,
+            "lift"
+          ],
+          "cycle_s": 11.013,
+          "timing": {
+            "transit": {
+              "s": 1.125,
+              "wait_s": 0.425,
+              "err_rad": 0.01978
+            },
+            "approach": {
+              "s": 1.029,
+              "wait_s": 0.595,
+              "err_rad": 0.00497
+            },
+            "descend": {
+              "s": 1.62,
+              "wait_s": 0.77,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.37,
+              "err_rad": 0.01972
+            },
+            "place_transit": {
+              "s": 1.209,
+              "wait_s": 0.425,
+              "err_rad": 0.01989
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.6,
+              "err_rad": 0.005
+            },
+            "lower": {
+              "s": 1.587,
+              "wait_s": 0.785,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.07,
+              "wait_s": 0.375,
+              "err_rad": 0.01984
+            }
+          },
+          "success": true,
+          "wall_s": 4.65
+        },
+        {
+          "tube": "tube_r15_src_0_4",
+          "fill": 0.5,
+          "to": "r15_dst [0, 4]",
+          "seated": true,
+          "seat_xy_err_mm": 0.7,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1783,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_4",
+            "r15_src",
+            50.778,
+            "lift"
+          ],
+          "cycle_s": 11.098,
+          "timing": {
+            "transit": {
+              "s": 1.16,
+              "wait_s": 0.425,
+              "err_rad": 0.01997
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.6,
+              "err_rad": 0.00494
+            },
+            "descend": {
+              "s": 1.623,
+              "wait_s": 0.78,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.089,
+              "wait_s": 0.375,
+              "err_rad": 0.01961
+            },
+            "place_transit": {
+              "s": 1.246,
+              "wait_s": 0.43,
+              "err_rad": 0.01965
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.605,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.79,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.071,
+              "wait_s": 0.375,
+              "err_rad": 0.0198
+            }
+          },
+          "success": true,
+          "wall_s": 4.67
+        },
+        {
+          "tube": "tube_r15_src_0_5",
+          "fill": 1.0,
+          "to": "r15_dst [0, 5]",
+          "seated": true,
+          "seat_xy_err_mm": 0.72,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1782,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 312,
+          "carried_contact_steps_by_phase": {
+            "lift": 18,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_0_5",
+            "r15_src",
+            61.915,
+            "lift"
+          ],
+          "cycle_s": 11.174,
+          "timing": {
+            "transit": {
+              "s": 1.198,
+              "wait_s": 0.43,
+              "err_rad": 0.01958
+            },
+            "approach": {
+              "s": 1.034,
+              "wait_s": 0.605,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.785,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.082,
+              "wait_s": 0.38,
+              "err_rad": 0.01992
+            },
+            "place_transit": {
+              "s": 1.28,
+              "wait_s": 0.43,
+              "err_rad": 0.01957
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.605,
+              "err_rad": 0.0049
+            },
+            "lower": {
+              "s": 1.599,
+              "wait_s": 0.795,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.072,
+              "wait_s": 0.375,
+              "err_rad": 0.01973
+            }
+          },
+          "success": true,
+          "wall_s": 4.71
+        },
+        {
+          "tube": "tube_r15_src_1_0",
+          "fill": 0.0,
+          "to": "r15_dst [1, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_0",
+            "r15_src",
+            73.276,
+            "lift"
+          ],
+          "cycle_s": 11.127,
+          "timing": {
+            "transit": {
+              "s": 1.41,
+              "wait_s": 0.43,
+              "err_rad": 0.01981
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585,
+              "err_rad": 0.0049
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35,
+              "err_rad": 0.01988
+            },
+            "place_transit": {
+              "s": 1.049,
+              "wait_s": 0.425,
+              "err_rad": 0.01977
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.595,
+              "err_rad": 0.00496
+            },
+            "lower": {
+              "s": 1.583,
+              "wait_s": 0.77,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.076,
+              "wait_s": 0.365,
+              "err_rad": 0.01996
+            }
+          },
+          "success": true,
+          "wall_s": 4.71
+        },
+        {
+          "tube": "tube_r15_src_1_1",
+          "fill": 0.5,
+          "to": "r15_dst [1, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 0.61,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_1",
+            "r15_src",
+            84.018,
+            "lift"
+          ],
+          "cycle_s": 10.804,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42,
+              "err_rad": 0.01982
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585,
+              "err_rad": 0.00497
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01956
+            },
+            "place_transit": {
+              "s": 1.097,
+              "wait_s": 0.425,
+              "err_rad": 0.01962
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.6,
+              "err_rad": 0.00488
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.78,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.078,
+              "wait_s": 0.37,
+              "err_rad": 0.01965
+            }
+          },
+          "success": true,
+          "wall_s": 4.57
+        },
+        {
+          "tube": "tube_r15_src_1_2",
+          "fill": 1.0,
+          "to": "r15_dst [1, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 0.57,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_2",
+            "r15_src",
+            94.869,
+            "lift"
+          ],
+          "cycle_s": 10.881,
+          "timing": {
+            "transit": {
+              "s": 1.057,
+              "wait_s": 0.42,
+              "err_rad": 0.01993
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.00492
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755,
+              "err_rad": 0.001
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355,
+              "err_rad": 0.01976
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425,
+              "err_rad": 0.01984
+            },
+            "place_approach": {
+              "s": 1.037,
+              "wait_s": 0.6,
+              "err_rad": 0.00492
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.785,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.077,
+              "wait_s": 0.37,
+              "err_rad": 0.01971
+            }
+          },
+          "success": true,
+          "wall_s": 4.62
+        },
+        {
+          "tube": "tube_r15_src_1_3",
+          "fill": 0.0,
+          "to": "r15_dst [1, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 0.76,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1783,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 309,
+          "carried_contact_steps_by_phase": {
+            "lift": 22,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_3",
+            "r15_src",
+            105.789,
+            "lift"
+          ],
+          "cycle_s": 10.942,
+          "timing": {
+            "transit": {
+              "s": 1.083,
+              "wait_s": 0.425,
+              "err_rad": 0.01994
+            },
+            "approach": {
+              "s": 1.036,
+              "wait_s": 0.595,
+              "err_rad": 0.00488
+            },
+            "descend": {
+              "s": 1.622,
+              "wait_s": 0.765,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.36,
+              "err_rad": 0.01954
+            },
+            "place_transit": {
+              "s": 1.16,
+              "wait_s": 0.425,
+              "err_rad": 0.01995
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.595,
+              "err_rad": 0.00499
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.775,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.077,
+              "wait_s": 0.37,
+              "err_rad": 0.01971
+            }
+          },
+          "success": true,
+          "wall_s": 4.65
+        },
+        {
+          "tube": "tube_r15_src_1_4",
+          "fill": 0.5,
+          "to": "r15_dst [1, 4]",
+          "seated": true,
+          "seat_xy_err_mm": 0.66,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1782,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_4",
+            "r15_src",
+            116.752,
+            "lift"
+          ],
+          "cycle_s": 11.01,
+          "timing": {
+            "transit": {
+              "s": 1.111,
+              "wait_s": 0.425,
+              "err_rad": 0.01998
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.595,
+              "err_rad": 0.00496
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.77,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.094,
+              "wait_s": 0.37,
+              "err_rad": 0.01958
+            },
+            "place_transit": {
+              "s": 1.198,
+              "wait_s": 0.43,
+              "err_rad": 0.01952
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.6,
+              "err_rad": 0.00488
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.78,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.078,
+              "wait_s": 0.37,
+              "err_rad": 0.01965
+            }
+          },
+          "success": true,
+          "wall_s": 4.66
+        },
+        {
+          "tube": "tube_r15_src_1_5",
+          "fill": 1.0,
+          "to": "r15_dst [1, 5]",
+          "seated": true,
+          "seat_xy_err_mm": 0.66,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 312,
+          "carried_contact_steps_by_phase": {
+            "lift": 18,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_1_5",
+            "r15_src",
+            127.799,
+            "lift"
+          ],
+          "cycle_s": 11.061,
+          "timing": {
+            "transit": {
+              "s": 1.145,
+              "wait_s": 0.425,
+              "err_rad": 0.0199
+            },
+            "approach": {
+              "s": 1.033,
+              "wait_s": 0.6,
+              "err_rad": 0.00491
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.775,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.37,
+              "err_rad": 0.01998
+            },
+            "place_transit": {
+              "s": 1.214,
+              "wait_s": 0.43,
+              "err_rad": 0.01975
+            },
+            "place_approach": {
+              "s": 1.037,
+              "wait_s": 0.6,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.597,
+              "wait_s": 0.785,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.076,
+              "wait_s": 0.365,
+              "err_rad": 0.01996
+            }
+          },
+          "success": true,
+          "wall_s": 4.68
+        },
+        {
+          "tube": "tube_r15_src_2_0",
+          "fill": 0.0,
+          "to": "r15_dst [2, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 0.6,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_0",
+            "r15_src",
+            139.045,
+            "lift"
+          ],
+          "cycle_s": 11.044,
+          "timing": {
+            "transit": {
+              "s": 1.361,
+              "wait_s": 0.43,
+              "err_rad": 0.01985
+            },
+            "approach": {
+              "s": 1.021,
+              "wait_s": 0.585,
+              "err_rad": 0.0049
+            },
+            "descend": {
+              "s": 1.602,
+              "wait_s": 0.74,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.084,
+              "wait_s": 0.35,
+              "err_rad": 0.01973
+            },
+            "place_transit": {
+              "s": 1.025,
+              "wait_s": 0.425,
+              "err_rad": 0.01961
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.59,
+              "err_rad": 0.00496
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.765,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01994
+            }
+          },
+          "success": true,
+          "wall_s": 4.68
+        },
+        {
+          "tube": "tube_r15_src_2_1",
+          "fill": 0.5,
+          "to": "r15_dst [2, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 0.56,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1779,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_1",
+            "r15_src",
+            149.731,
+            "lift"
+          ],
+          "cycle_s": 10.73,
+          "timing": {
+            "transit": {
+              "s": 0.996,
+              "wait_s": 0.42,
+              "err_rad": 0.01979
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585,
+              "err_rad": 0.0049
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35,
+              "err_rad": 0.01985
+            },
+            "place_transit": {
+              "s": 1.062,
+              "wait_s": 0.425,
+              "err_rad": 0.01964
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.595,
+              "err_rad": 0.00488
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.77,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01999
+            }
+          },
+          "success": true,
+          "wall_s": 4.55
+        },
+        {
+          "tube": "tube_r15_src_2_2",
+          "fill": 1.0,
+          "to": "r15_dst [2, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 0.54,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_2",
+            "r15_src",
+            160.49,
+            "lift"
+          ],
+          "cycle_s": 10.805,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42,
+              "err_rad": 0.01995
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585,
+              "err_rad": 0.00496
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01952
+            },
+            "place_transit": {
+              "s": 1.097,
+              "wait_s": 0.425,
+              "err_rad": 0.01968
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.595,
+              "err_rad": 0.00491
+            },
+            "lower": {
+              "s": 1.594,
+              "wait_s": 0.775,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.08,
+              "wait_s": 0.36,
+              "err_rad": 0.01952
+            }
+          },
+          "success": true,
+          "wall_s": 4.57
+        },
+        {
+          "tube": "tube_r15_src_2_3",
+          "fill": 0.0,
+          "to": "r15_dst [2, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 0.74,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 309,
+          "carried_contact_steps_by_phase": {
+            "lift": 22,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_3",
+            "r15_src",
+            171.335,
+            "lift"
+          ],
+          "cycle_s": 10.857,
+          "timing": {
+            "transit": {
+              "s": 1.049,
+              "wait_s": 0.425,
+              "err_rad": 0.01975
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59,
+              "err_rad": 0.00491
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01977
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425,
+              "err_rad": 0.01968
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.00498
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.765,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.08,
+              "wait_s": 0.36,
+              "err_rad": 0.01952
+            }
+          },
+          "success": true,
+          "wall_s": 4.6
+        },
+        {
+          "tube": "tube_r15_src_2_4",
+          "fill": 0.5,
+          "to": "r15_dst [2, 4]",
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_4",
+            "r15_src",
+            182.22,
+            "lift"
+          ],
+          "cycle_s": 10.906,
+          "timing": {
+            "transit": {
+              "s": 1.075,
+              "wait_s": 0.425,
+              "err_rad": 0.01969
+            },
+            "approach": {
+              "s": 1.029,
+              "wait_s": 0.59,
+              "err_rad": 0.00498
+            },
+            "descend": {
+              "s": 1.619,
+              "wait_s": 0.76,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355,
+              "err_rad": 0.01995
+            },
+            "place_transit": {
+              "s": 1.145,
+              "wait_s": 0.425,
+              "err_rad": 0.01997
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.005
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.77,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01999
+            }
+          },
+          "success": true,
+          "wall_s": 4.64
+        },
+        {
+          "tube": "tube_r15_src_2_5",
+          "fill": 1.0,
+          "to": "r15_dst [2, 5]",
+          "seated": true,
+          "seat_xy_err_mm": 0.61,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1782,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_2_5",
+            "r15_src",
+            193.15,
+            "lift"
+          ],
+          "cycle_s": 10.964,
+          "timing": {
+            "transit": {
+              "s": 1.097,
+              "wait_s": 0.425,
+              "err_rad": 0.01982
+            },
+            "approach": {
+              "s": 1.032,
+              "wait_s": 0.595,
+              "err_rad": 0.00493
+            },
+            "descend": {
+              "s": 1.618,
+              "wait_s": 0.765,
+              "err_rad": 0.001
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.365,
+              "err_rad": 0.01962
+            },
+            "place_transit": {
+              "s": 1.165,
+              "wait_s": 0.43,
+              "err_rad": 0.01962
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.595,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.594,
+              "wait_s": 0.775,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01994
+            }
+          },
+          "success": true,
+          "wall_s": 4.66
+        },
+        {
+          "tube": "tube_r15_src_3_0",
+          "fill": 0.0,
+          "to": "r15_dst [3, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 0.58,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_0",
+            "r15_src",
+            204.311,
+            "lift"
+          ],
+          "cycle_s": 10.958,
+          "timing": {
+            "transit": {
+              "s": 1.33,
+              "wait_s": 0.43,
+              "err_rad": 0.01952
+            },
+            "approach": {
+              "s": 1.017,
+              "wait_s": 0.585,
+              "err_rad": 0.00488
+            },
+            "descend": {
+              "s": 1.597,
+              "wait_s": 0.74,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.067,
+              "wait_s": 0.35,
+              "err_rad": 0.01972
+            },
+            "place_transit": {
+              "s": 1.008,
+              "wait_s": 0.42,
+              "err_rad": 0.01974
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.585,
+              "err_rad": 0.00498
+            },
+            "lower": {
+              "s": 1.576,
+              "wait_s": 0.755,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01962
+            }
+          },
+          "success": true,
+          "wall_s": 4.65
+        },
+        {
+          "tube": "tube_r15_src_3_1",
+          "fill": 0.5,
+          "to": "r15_dst [3, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 0.54,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1779,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_1",
+            "r15_src",
+            214.917,
+            "lift"
+          ],
+          "cycle_s": 10.655,
+          "timing": {
+            "transit": {
+              "s": 0.97,
+              "wait_s": 0.42,
+              "err_rad": 0.01961
+            },
+            "approach": {
+              "s": 1.02,
+              "wait_s": 0.585,
+              "err_rad": 0.00491
+            },
+            "descend": {
+              "s": 1.602,
+              "wait_s": 0.74,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.083,
+              "wait_s": 0.35,
+              "err_rad": 0.0197
+            },
+            "place_transit": {
+              "s": 1.036,
+              "wait_s": 0.425,
+              "err_rad": 0.01959
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.59,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01966
+            }
+          },
+          "success": true,
+          "wall_s": 4.55
+        },
+        {
+          "tube": "tube_r15_src_3_2",
+          "fill": 1.0,
+          "to": "r15_dst [3, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 0.52,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1779,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_2",
+            "r15_src",
+            225.606,
+            "lift"
+          ],
+          "cycle_s": 10.719,
+          "timing": {
+            "transit": {
+              "s": 0.996,
+              "wait_s": 0.42,
+              "err_rad": 0.01979
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35,
+              "err_rad": 0.01981
+            },
+            "place_transit": {
+              "s": 1.062,
+              "wait_s": 0.425,
+              "err_rad": 0.01959
+            },
+            "place_approach": {
+              "s": 1.032,
+              "wait_s": 0.59,
+              "err_rad": 0.00493
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.765,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01968
+            }
+          },
+          "success": true,
+          "wall_s": 4.58
+        },
+        {
+          "tube": "tube_r15_src_3_3",
+          "fill": 0.0,
+          "to": "r15_dst [3, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 0.72,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 309,
+          "carried_contact_steps_by_phase": {
+            "lift": 22,
+            "open": 287
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_3",
+            "r15_src",
+            236.356,
+            "lift"
+          ],
+          "cycle_s": 10.759,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42,
+              "err_rad": 0.01975
+            },
+            "approach": {
+              "s": 1.026,
+              "wait_s": 0.585,
+              "err_rad": 0.00495
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355,
+              "err_rad": 0.01952
+            },
+            "place_transit": {
+              "s": 1.083,
+              "wait_s": 0.425,
+              "err_rad": 0.01984
+            },
+            "place_approach": {
+              "s": 1.025,
+              "wait_s": 0.585,
+              "err_rad": 0.00499
+            },
+            "lower": {
+              "s": 1.576,
+              "wait_s": 0.755,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01968
+            }
+          },
+          "success": true,
+          "wall_s": 4.58
+        },
+        {
+          "tube": "tube_r15_src_3_4",
+          "fill": 0.5,
+          "to": "r15_dst [3, 4]",
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1781,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 20,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_4",
+            "r15_src",
+            247.139,
+            "lift"
+          ],
+          "cycle_s": 10.822,
+          "timing": {
+            "transit": {
+              "s": 1.036,
+              "wait_s": 0.425,
+              "err_rad": 0.01975
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355,
+              "err_rad": 0.01967
+            },
+            "place_transit": {
+              "s": 1.111,
+              "wait_s": 0.425,
+              "err_rad": 0.01962
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01966
+            }
+          },
+          "success": true,
+          "wall_s": 4.6
+        },
+        {
+          "tube": "tube_r15_src_3_5",
+          "fill": 1.0,
+          "to": "r15_dst [3, 5]",
+          "seated": true,
+          "seat_xy_err_mm": 0.58,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.178,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 313,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r15_src_3_5",
+            "r15_src",
+            257.984,
+            "lift"
+          ],
+          "cycle_s": 10.863,
+          "timing": {
+            "transit": {
+              "s": 1.057,
+              "wait_s": 0.42,
+              "err_rad": 0.01996
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59,
+              "err_rad": 0.00494
+            },
+            "descend": {
+              "s": 1.616,
+              "wait_s": 0.755,
+              "err_rad": 0.001
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355,
+              "err_rad": 0.01982
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425,
+              "err_rad": 0.01968
+            },
+            "place_approach": {
+              "s": 1.029,
+              "wait_s": 0.59,
+              "err_rad": 0.0049
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.765,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355,
+              "err_rad": 0.01962
+            }
+          },
+          "success": true,
+          "wall_s": 4.63
+        },
+        {
+          "tube": "tube_r50_src_0_0",
+          "fill": 0.0,
+          "to": "r50_dst [0, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 1.24,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1839,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 306,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 283
+          },
+          "first_carried_contact": [
+            "tube_r50_src_0_0",
+            "r50_src",
+            269.943,
+            "lift"
+          ],
+          "cycle_s": 14.412,
+          "timing": {
+            "transit": {
+              "s": 2.18,
+              "wait_s": 0.43,
+              "err_rad": 0.01986
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.6,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01984
+            },
+            "place_transit": {
+              "s": 3.53,
+              "wait_s": 0.43,
+              "err_rad": 0.01982
+            },
+            "place_approach": {
+              "s": 1.043,
+              "wait_s": 0.62,
+              "err_rad": 0.00496
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.8,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.091,
+              "wait_s": 0.39,
+              "err_rad": 0.01966
+            }
+          },
+          "success": true,
+          "wall_s": 6.14
+        },
+        {
+          "tube": "tube_r50_src_0_1",
+          "fill": 0.5,
+          "to": "r50_dst [0, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 1.36,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1839,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 18,
+            "open": 292
+          },
+          "first_carried_contact": [
+            "tube_r50_src_0_1",
+            "r50_src",
+            285.72,
+            "lift"
+          ],
+          "cycle_s": 15.866,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43,
+              "err_rad": 0.01997
+            },
+            "approach": {
+              "s": 1.043,
+              "wait_s": 0.605,
+              "err_rad": 0.00493
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.775,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.112,
+              "wait_s": 0.36,
+              "err_rad": 0.01973
+            },
+            "place_transit": {
+              "s": 3.58,
+              "wait_s": 0.43,
+              "err_rad": 0.01987
+            },
+            "place_approach": {
+              "s": 1.045,
+              "wait_s": 0.615,
+              "err_rad": 0.00499
+            },
+            "lower": {
+              "s": 1.61,
+              "wait_s": 0.805,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.102,
+              "wait_s": 0.375,
+              "err_rad": 0.01964
+            }
+          },
+          "success": true,
+          "wall_s": 6.79
+        },
+        {
+          "tube": "tube_r50_src_0_2",
+          "fill": 1.0,
+          "to": "r50_dst [0, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 0.92,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1839,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 16,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r50_src_0_2",
+            "r50_src",
+            301.644,
+            "lift"
+          ],
+          "cycle_s": 16.001,
+          "timing": {
+            "transit": {
+              "s": 3.585,
+              "wait_s": 0.435,
+              "err_rad": 0.01955
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.615,
+              "err_rad": 0.00488
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.79,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.103,
+              "wait_s": 0.375,
+              "err_rad": 0.01977
+            },
+            "place_transit": {
+              "s": 3.63,
+              "wait_s": 0.43,
+              "err_rad": 0.01956
+            },
+            "place_approach": {
+              "s": 1.054,
+              "wait_s": 0.615,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.627,
+              "wait_s": 0.81,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.112,
+              "wait_s": 0.36,
+              "err_rad": 0.01952
+            }
+          },
+          "success": true,
+          "wall_s": 6.85
+        },
+        {
+          "tube": "tube_r50_src_0_3",
+          "fill": 0.0,
+          "to": "r50_dst [0, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 1.13,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1844,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 305,
+          "carried_contact_steps_by_phase": {
+            "lift": 22,
+            "open": 283
+          },
+          "first_carried_contact": [
+            "tube_r50_src_0_3",
+            "r50_src",
+            317.586,
+            "lift"
+          ],
+          "cycle_s": 15.77,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43,
+              "err_rad": 0.01997
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.62,
+              "err_rad": 0.00493
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.805,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.395,
+              "err_rad": 0.01951
+            },
+            "place_transit": {
+              "s": 3.53,
+              "wait_s": 0.43,
+              "err_rad": 0.01982
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.6,
+              "err_rad": 0.00491
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01955
+            }
+          },
+          "success": true,
+          "wall_s": 6.66
+        },
+        {
+          "tube": "tube_r50_src_1_0",
+          "fill": 0.5,
+          "to": "r50_dst [1, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 1.24,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1838,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 311,
+          "carried_contact_steps_by_phase": {
+            "lift": 19,
+            "open": 292
+          },
+          "first_carried_contact": [
+            "tube_r50_src_1_0",
+            "r50_src",
+            333.342,
+            "lift"
+          ],
+          "cycle_s": 15.591,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43,
+              "err_rad": 0.0198
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.6,
+              "err_rad": 0.00488
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01974
+            },
+            "place_transit": {
+              "s": 3.33,
+              "wait_s": 0.43,
+              "err_rad": 0.01978
+            },
+            "place_approach": {
+              "s": 1.049,
+              "wait_s": 0.625,
+              "err_rad": 0.00492
+            },
+            "lower": {
+              "s": 1.61,
+              "wait_s": 0.82,
+              "err_rad": 0.00098
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.093,
+              "wait_s": 0.39,
+              "err_rad": 0.01961
+            }
+          },
+          "success": true,
+          "wall_s": 6.66
+        },
+        {
+          "tube": "tube_r50_src_1_1",
+          "fill": 1.0,
+          "to": "r50_dst [1, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 1.39,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1838,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 311,
+          "carried_contact_steps_by_phase": {
+            "lift": 17,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r50_src_1_1",
+            "r50_src",
+            348.75,
+            "lift"
+          ],
+          "cycle_s": 15.495,
+          "timing": {
+            "transit": {
+              "s": 3.33,
+              "wait_s": 0.43,
+              "err_rad": 0.01988
+            },
+            "approach": {
+              "s": 1.044,
+              "wait_s": 0.605,
+              "err_rad": 0.00492
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.775,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.112,
+              "wait_s": 0.36,
+              "err_rad": 0.01962
+            },
+            "place_transit": {
+              "s": 3.38,
+              "wait_s": 0.43,
+              "err_rad": 0.01986
+            },
+            "place_approach": {
+              "s": 1.051,
+              "wait_s": 0.62,
+              "err_rad": 0.00495
+            },
+            "lower": {
+              "s": 1.63,
+              "wait_s": 0.825,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.103,
+              "wait_s": 0.375,
+              "err_rad": 0.0196
+            }
+          },
+          "success": true,
+          "wall_s": 6.62
+        },
+        {
+          "tube": "tube_r50_src_1_2",
+          "fill": 0.0,
+          "to": "r50_dst [1, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 1.44,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1841,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 306,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 283
+          },
+          "first_carried_contact": [
+            "tube_r50_src_1_2",
+            "r50_src",
+            364.287,
+            "lift"
+          ],
+          "cycle_s": 15.532,
+          "timing": {
+            "transit": {
+              "s": 3.38,
+              "wait_s": 0.43,
+              "err_rad": 0.01998
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.61,
+              "err_rad": 0.00499
+            },
+            "descend": {
+              "s": 1.589,
+              "wait_s": 0.785,
+              "err_rad": 0.001
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.104,
+              "wait_s": 0.375,
+              "err_rad": 0.0199
+            },
+            "place_transit": {
+              "s": 3.43,
+              "wait_s": 0.43,
+              "err_rad": 0.0199
+            },
+            "place_approach": {
+              "s": 1.042,
+              "wait_s": 0.605,
+              "err_rad": 0.00494
+            },
+            "lower": {
+              "s": 1.588,
+              "wait_s": 0.77,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01999
+            }
+          },
+          "success": true,
+          "wall_s": 6.64
+        },
+        {
+          "tube": "tube_r50_src_1_3",
+          "fill": 0.5,
+          "to": "r50_dst [1, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 1.55,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1842,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 18,
+            "open": 292
+          },
+          "first_carried_contact": [
+            "tube_r50_src_1_3",
+            "r50_src",
+            379.88,
+            "lift"
+          ],
+          "cycle_s": 15.638,
+          "timing": {
+            "transit": {
+              "s": 3.435,
+              "wait_s": 0.435,
+              "err_rad": 0.01955
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.62,
+              "err_rad": 0.00492
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.805,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.39,
+              "err_rad": 0.01987
+            },
+            "place_transit": {
+              "s": 3.48,
+              "wait_s": 0.43,
+              "err_rad": 0.01992
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.6,
+              "err_rad": 0.005
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.775,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01953
+            }
+          },
+          "success": true,
+          "wall_s": 6.68
+        },
+        {
+          "tube": "tube_r50_src_2_0",
+          "fill": 1.0,
+          "to": "r50_dst [2, 0]",
+          "seated": true,
+          "seat_xy_err_mm": 1.26,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "lifted_z_m": 0.1837,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 17,
+            "open": 293
+          },
+          "first_carried_contact": [
+            "tube_r50_src_2_0",
+            "r50_src",
+            395.393,
+            "lift"
+          ],
+          "cycle_s": 15.204,
+          "timing": {
+            "transit": {
+              "s": 3.33,
+              "wait_s": 0.43,
+              "err_rad": 0.01996
+            },
+            "approach": {
+              "s": 1.035,
+              "wait_s": 0.595,
+              "err_rad": 0.00499
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76,
+              "err_rad": 0.00098
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.0196
+            },
+            "place_transit": {
+              "s": 3.13,
+              "wait_s": 0.43,
+              "err_rad": 0.01979
+            },
+            "place_approach": {
+              "s": 1.051,
+              "wait_s": 0.625,
+              "err_rad": 0.00498
+            },
+            "lower": {
+              "s": 1.628,
+              "wait_s": 0.835,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.091,
+              "wait_s": 0.385,
+              "err_rad": 0.01997
+            }
+          },
+          "success": true,
+          "wall_s": 6.48
+        },
+        {
+          "tube": "tube_r50_src_2_1",
+          "fill": 0.0,
+          "to": "r50_dst [2, 1]",
+          "seated": true,
+          "seat_xy_err_mm": 1.34,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.184,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 306,
+          "carried_contact_steps_by_phase": {
+            "lift": 23,
+            "open": 283
+          },
+          "first_carried_contact": [
+            "tube_r50_src_2_1",
+            "r50_src",
+            410.415,
+            "lift"
+          ],
+          "cycle_s": 15.037,
+          "timing": {
+            "transit": {
+              "s": 3.13,
+              "wait_s": 0.43,
+              "err_rad": 0.01983
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.605,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.588,
+              "wait_s": 0.77,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.113,
+              "wait_s": 0.36,
+              "err_rad": 0.01972
+            },
+            "place_transit": {
+              "s": 3.18,
+              "wait_s": 0.43,
+              "err_rad": 0.01988
+            },
+            "place_approach": {
+              "s": 1.042,
+              "wait_s": 0.61,
+              "err_rad": 0.00499
+            },
+            "lower": {
+              "s": 1.587,
+              "wait_s": 0.78,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.1,
+              "wait_s": 0.37,
+              "err_rad": 0.01999
+            }
+          },
+          "success": true,
+          "wall_s": 6.42
+        },
+        {
+          "tube": "tube_r50_src_2_2",
+          "fill": 0.5,
+          "to": "r50_dst [2, 2]",
+          "seated": true,
+          "seat_xy_err_mm": 1.44,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1841,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 18,
+            "open": 292
+          },
+          "first_carried_contact": [
+            "tube_r50_src_2_2",
+            "r50_src",
+            425.503,
+            "lift"
+          ],
+          "cycle_s": 15.162,
+          "timing": {
+            "transit": {
+              "s": 3.18,
+              "wait_s": 0.43,
+              "err_rad": 0.01993
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.61,
+              "err_rad": 0.00496
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.785,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.106,
+              "wait_s": 0.375,
+              "err_rad": 0.01971
+            },
+            "place_transit": {
+              "s": 3.23,
+              "wait_s": 0.43,
+              "err_rad": 0.0199
+            },
+            "place_approach": {
+              "s": 1.049,
+              "wait_s": 0.61,
+              "err_rad": 0.00489
+            },
+            "lower": {
+              "s": 1.604,
+              "wait_s": 0.785,
+              "err_rad": 0.001
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355,
+              "err_rad": 0.01992
+            }
+          },
+          "success": true,
+          "wall_s": 6.46
+        },
+        {
+          "tube": "tube_r50_src_2_3",
+          "fill": 1.0,
+          "to": "r50_dst [2, 3]",
+          "seated": true,
+          "seat_xy_err_mm": 1.55,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "lifted_z_m": 0.1841,
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "first_robot_contact": null,
+          "carried_contact_steps": 310,
+          "carried_contact_steps_by_phase": {
+            "lift": 16,
+            "open": 294
+          },
+          "first_carried_contact": [
+            "tube_r50_src_2_3",
+            "r50_src",
+            440.717,
+            "lift"
+          ],
+          "cycle_s": 15.258,
+          "timing": {
+            "transit": {
+              "s": 3.23,
+              "wait_s": 0.43,
+              "err_rad": 0.01997
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.62,
+              "err_rad": 0.00489
+            },
+            "descend": {
+              "s": 1.591,
+              "wait_s": 0.8,
+              "err_rad": 0.00099
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.39,
+              "err_rad": 0.01962
+            },
+            "place_transit": {
+              "s": 3.28,
+              "wait_s": 0.43,
+              "err_rad": 0.01988
+            },
+            "place_approach": {
+              "s": 1.046,
+              "wait_s": 0.605,
+              "err_rad": 0.00495
+            },
+            "lower": {
+              "s": 1.616,
+              "wait_s": 0.795,
+              "err_rad": 0.00099
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.102,
+              "wait_s": 0.35,
+              "err_rad": 0.01997
+            }
+          },
+          "success": true,
+          "wall_s": 6.51
+        }
+      ]
+    },
+    "seconds": 190.88
+  },
+  "renders": {
+    "ok": true,
+    "value": [
+      "end_overview.png",
+      "end_front.png",
+      "end_top.png"
+    ],
+    "seconds": 0.4
+  }
+}

@@ -1,0 +1,198 @@
+{
+ "dataset": "/tmp/mas_pi_dev/T037/ds5",
+ "parts": [
+  "train_0_121_clean-stress.npz",
+  "train_0_149_t024w.npz",
+  "train_0_163_n10.npz",
+  "train_0_199.npz",
+  "train_122_244_clean-stress.npz",
+  "train_150_224_t024w.npz",
+  "train_164_326_n10.npz",
+  "train_200_399.npz",
+  "train_327_489_n10.npz",
+  "train_400_449.npz",
+  "train_450_489.npz",
+  "val_0_59_t024w.npz",
+  "val_0_89.npz"
+ ],
+ "threads": 2,
+ "train_views": {
+  "k1": 14208,
+  "k5": 14574,
+  "k10": 14701,
+  "n10": 13491,
+  "clean": 6966,
+  "stress_depth1": 956,
+  "stress_depth2": 967,
+  "stress_pose": 970,
+  "stress_bright": 1102,
+  "stress_colour": 1072,
+  "stress_combined": 934,
+  "t024w_clean": 7736,
+  "t024w_depth1": 1010,
+  "t024w_depth2": 656,
+  "t024w_pose": 961,
+  "t024w_bright": 972,
+  "t024w_colour": 743,
+  "t024w_combined": 1042,
+  "t024w_arm": 1134,
+  "t024w_liquid": 1076
+ },
+ "arch": "idnet",
+ "pretrained": null,
+ "pretrained_tensors": 0,
+ "lr": 0.002,
+ "per_class_val": {
+  "tube15": 0.9955,
+  "tube50": 0.999,
+  "bottle100": 0.9972,
+  "bottle250": 0.9942,
+  "cryovial": 0.9954,
+  "other": 0.9806,
+  "none": 0.9981
+ },
+ "val_by_view": {
+  "k1": 0.9922,
+  "t024w_clean": 1.0,
+  "t024w_depth1": 0.9961,
+  "t024w_depth2": 1.0,
+  "t024w_pose": 1.0,
+  "t024w_bright": 1.0,
+  "t024w_colour": 1.0,
+  "t024w_combined": 0.9967,
+  "t024w_arm": 0.9965,
+  "t024w_liquid": 1.0
+ },
+ "torch": "2.13.0",
+ "train_crops": 85271,
+ "val_crops": 6702,
+ "class_counts": {
+  "tube15": 27786,
+  "tube50": 11165,
+  "bottle100": 4700,
+  "bottle250": 4394,
+  "cryovial": 12407,
+  "other": 1386,
+  "none": 23433
+ },
+ "epochs": 8,
+ "seed": 0,
+ "device": "cpu",
+ "best_val_acc": 0.99642,
+ "val_confusion": [
+  [
+   1974,
+   2,
+   0,
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   0,
+   1031,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   360,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   342,
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   1303,
+   0,
+   6
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   0,
+   101,
+   1
+  ],
+  [
+   0,
+   1,
+   0,
+   0,
+   0,
+   2,
+   1567
+  ]
+ ],
+ "record": [
+  {
+   "epoch": 1,
+   "loss": 0.46091,
+   "val_acc": 0.86526,
+   "wall_s": 1543.5
+  },
+  {
+   "epoch": 2,
+   "loss": 0.09728,
+   "val_acc": 0.99135,
+   "wall_s": 3496.8
+  },
+  {
+   "epoch": 3,
+   "loss": 0.06771,
+   "val_acc": 0.99194,
+   "wall_s": 5121.0
+  },
+  {
+   "epoch": 4,
+   "loss": 0.05129,
+   "val_acc": 0.99358,
+   "wall_s": 6566.3
+  },
+  {
+   "epoch": 5,
+   "loss": 0.03911,
+   "val_acc": 0.99403,
+   "wall_s": 8072.9
+  },
+  {
+   "epoch": 6,
+   "loss": 0.03047,
+   "val_acc": 0.99463,
+   "wall_s": 9465.1
+  },
+  {
+   "epoch": 7,
+   "loss": 0.02615,
+   "val_acc": 0.99642,
+   "wall_s": 10508.1
+  },
+  {
+   "epoch": 8,
+   "loss": 0.02264,
+   "val_acc": 0.99642,
+   "wall_s": 11807.4
+  }
+ ],
+ "params": 133721
+}

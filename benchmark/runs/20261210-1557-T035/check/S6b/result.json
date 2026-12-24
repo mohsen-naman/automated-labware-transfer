@@ -1,0 +1,975 @@
+{
+  "scenario": "S6b",
+  "order": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-T035-S6b",
+    "created": "2026-12-10T14:02:00",
+    "tube_size_ml": 50,
+    "from_rack": "r50_src",
+    "to_rack": "r50_dst",
+    "tubes": "all",
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 2,
+    "operator": "Operator 0142"
+  },
+  "seed": [
+    35100000,
+    7,
+    0
+  ],
+  "conditions": {
+    "rack_jitter_m": {
+      "r15_src": [
+        0.0007052637131786905,
+        -0.0003957285910839641
+      ],
+      "r15_dst": [
+        -0.0005904369476451212,
+        0.0009999489123001949
+      ],
+      "r15_aux": [
+        -8.20154805455624e-05,
+        -0.0005169588037696462
+      ],
+      "r50_src": [
+        -0.0003702560231251768,
+        -2.3566723738319696e-06
+      ],
+      "r50_dst": [
+        0.00010659006350679956,
+        0.0003598857723502671
+      ],
+      "r50_aux": [
+        -7.421053767374119e-05,
+        2.0057087687846755e-05
+      ]
+    },
+    "friction_scale": 0.9407,
+    "fill_counts": {
+      "0.0": 15,
+      "0.5": 8,
+      "1.0": 13
+    }
+  },
+  "report_files": {
+    "json": ".worktrees/coord/benchmark/runs/20261210-1557-T035/check/S6b/report.json",
+    "html": ".worktrees/coord/benchmark/runs/20261210-1557-T035/check/S6b/report.html",
+    "csv": ".worktrees/coord/benchmark/runs/20261210-1557-T035/check/S6b/J-T035-S6b.csv"
+  },
+  "summary": {
+    "planned": 24,
+    "moved": 24,
+    "not_moved": 0,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 0,
+    "info": 0,
+    "tube_time_s": 156.27,
+    "job_s": 260.999,
+    "working_s": 167.999,
+    "waited_s": 93.0
+  },
+  "end": "done",
+  "messages": [
+    [
+      "M1",
+      "attention",
+      "rack_swap",
+      null,
+      "continue"
+    ]
+  ],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "14:02:00",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 3.0,
+      "wall": "14:02:03",
+      "state": "running"
+    },
+    {
+      "t_job_s": 6.025,
+      "wall": "14:02:06",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 6.025,
+      "wall": "14:02:06",
+      "state": "running"
+    },
+    {
+      "t_job_s": 88.287,
+      "wall": "14:03:28",
+      "state": "attention"
+    },
+    {
+      "t_job_s": 178.487,
+      "wall": "14:04:58",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 178.487,
+      "wall": "14:04:58",
+      "robot": "rack found",
+      "rack": "r50_src",
+      "moved_mm": 10.5,
+      "turned_deg": 1.5
+    },
+    {
+      "t_job_s": 178.487,
+      "wall": "14:04:58",
+      "robot": "rack found",
+      "rack": "r50_dst",
+      "moved_mm": 13.2,
+      "turned_deg": -2.0
+    },
+    {
+      "t_job_s": 178.487,
+      "wall": "14:04:58",
+      "state": "running"
+    },
+    {
+      "t_job_s": 260.999,
+      "wall": "14:06:20",
+      "state": "done"
+    }
+  ],
+  "person": [
+    {
+      "t": 87.687,
+      "action": "rack swap: the new rack is put down off its place",
+      "rack": "r50_src",
+      "tubes": 0,
+      "dxy_mm": [
+        9.0,
+        -6.0
+      ],
+      "turn_deg": 1.5
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: the new rack is put down off its place",
+      "rack": "r50_dst",
+      "tubes": 12,
+      "dxy_mm": [
+        -7.0,
+        11.0
+      ],
+      "turn_deg": -2.0
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_0_0"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_0_1"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_0_2"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_0_3"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_1_0"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_1_1"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_1_2"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_1_3"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_2_0"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_2_1"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_2_2"
+    },
+    {
+      "t": 87.687,
+      "action": "rack swap: a full source rack and an empty destination rack",
+      "tube": "tube_r50_src_2_3"
+    }
+  ],
+  "problems": [],
+  "ok": true,
+  "robot_contact_steps": 0,
+  "stops": [],
+  "swaps": [
+    {
+      "load": 2,
+      "t_job_s": 178.487,
+      "racks": {
+        "r50_src": {
+          "presence": "present",
+          "share": 0.731,
+          "search": "ok",
+          "result": "ok",
+          "centre_m": [
+            0.0586,
+            -0.506
+          ],
+          "moved_mm": 10.5,
+          "turned_deg": 1.5
+        },
+        "r50_dst": {
+          "presence": "present",
+          "share": 0.591,
+          "search": "ok",
+          "result": "ok",
+          "centre_m": [
+            0.0431,
+            0.5113
+          ],
+          "moved_mm": 13.2,
+          "turned_deg": -2.0
+        }
+      }
+    }
+  ],
+  "clock": {
+    "job_s": 260.999,
+    "working_s": 167.999,
+    "waited_s": 93.0,
+    "started": "2026-12-10T14:02:00",
+    "finished": "2026-12-10T14:06:20.999",
+    "scripted_wait_s": 93.0
+  },
+  "seat_errors_mm": {
+    "load 1": {
+      "n": 12,
+      "mean_xy_mm": 0.18,
+      "max_xy_mm": 0.42
+    },
+    "load 2": {
+      "n": 12,
+      "mean_xy_mm": 0.14,
+      "max_xy_mm": 0.22
+    }
+  },
+  "checks": {
+    "truth": {
+      "pass": true,
+      "problems": []
+    },
+    "report_fields": {
+      "pass": true,
+      "problems": []
+    },
+    "contact": {
+      "pass": true,
+      "problems": []
+    },
+    "messages": {
+      "pass": true,
+      "problems": []
+    },
+    "expected": {
+      "pass": true,
+      "problems": []
+    },
+    "clock": {
+      "pass": true,
+      "problems": []
+    },
+    "words": {
+      "pass": true,
+      "problems": []
+    },
+    "rack_swap": {
+      "pass": true,
+      "problems": []
+    }
+  },
+  "held_tube": null,
+  "rack_swap": {
+    "racks": [
+      {
+        "load": 2,
+        "rack": "r50_src",
+        "found_centre_m": [
+          0.0586,
+          -0.506
+        ],
+        "true_centre_m": [
+          0.05863,
+          -0.506
+        ],
+        "error_mm": 0.03,
+        "found_turn_deg": 1.5,
+        "true_turn_deg": 1.5,
+        "error_deg": 0.0
+      },
+      {
+        "load": 2,
+        "rack": "r50_dst",
+        "found_centre_m": [
+          0.0431,
+          0.5113
+        ],
+        "true_centre_m": [
+          0.04311,
+          0.51136
+        ],
+        "error_mm": 0.06,
+        "found_turn_deg": -2.0,
+        "true_turn_deg": -2.0,
+        "error_deg": 0.0
+      }
+    ],
+    "problems": [],
+    "limits": [
+      1.0,
+      0.5
+    ]
+  },
+  "transfers": [
+    {
+      "tube": "tube_r50_src_0_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          0
+        ]
+      ],
+      "robot_cycle_s": 5.823,
+      "tube_final_pos_m": [
+        -0.0003,
+        0.4255,
+        0.0036
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.709,
+      "tube_final_pos_m": [
+        0.0001,
+        0.4752,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.722,
+      "tube_final_pos_m": [
+        0.0001,
+        0.5251,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.745,
+      "tube_final_pos_m": [
+        -0.0,
+        0.5752,
+        0.0036
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          0
+        ]
+      ],
+      "robot_cycle_s": 6.613,
+      "tube_final_pos_m": [
+        0.05,
+        0.4253,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.539,
+      "tube_final_pos_m": [
+        0.0501,
+        0.4751,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.569,
+      "tube_final_pos_m": [
+        0.05,
+        0.5253,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.59,
+      "tube_final_pos_m": [
+        0.0501,
+        0.5753,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          0
+        ]
+      ],
+      "robot_cycle_s": 6.461,
+      "tube_final_pos_m": [
+        0.1001,
+        0.4253,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.383,
+      "tube_final_pos_m": [
+        0.1001,
+        0.4753,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.429,
+      "tube_final_pos_m": [
+        0.1,
+        0.5253,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.448,
+      "tube_final_pos_m": [
+        0.1001,
+        0.5751,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          0
+        ]
+      ],
+      "robot_cycle_s": 5.849,
+      "tube_final_pos_m": [
+        -0.0095,
+        0.4383,
+        0.0036
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.729,
+      "tube_final_pos_m": [
+        -0.0076,
+        0.4882,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.734,
+      "tube_final_pos_m": [
+        -0.006,
+        0.5381,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_0_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          0,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.761,
+      "tube_final_pos_m": [
+        -0.0042,
+        0.5881,
+        0.0036
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          0
+        ]
+      ],
+      "robot_cycle_s": 6.634,
+      "tube_final_pos_m": [
+        0.0405,
+        0.4366,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.562,
+      "tube_final_pos_m": [
+        0.0422,
+        0.4865,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.586,
+      "tube_final_pos_m": [
+        0.044,
+        0.5366,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_1_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          1,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.603,
+      "tube_final_pos_m": [
+        0.0459,
+        0.5864,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_0",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          0
+        ]
+      ],
+      "robot_cycle_s": 6.479,
+      "tube_final_pos_m": [
+        0.0905,
+        0.4348,
+        0.004
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_1",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          1
+        ]
+      ],
+      "robot_cycle_s": 6.403,
+      "tube_final_pos_m": [
+        0.0924,
+        0.4847,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_2",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          2
+        ]
+      ],
+      "robot_cycle_s": 6.433,
+      "tube_final_pos_m": [
+        0.094,
+        0.5347,
+        0.0039
+      ]
+    },
+    {
+      "tube": "tube_r50_src_2_3",
+      "outcome": "placed",
+      "actions": [],
+      "placed_at": [
+        "r50_dst",
+        [
+          2,
+          3
+        ]
+      ],
+      "robot_cycle_s": 6.464,
+      "tube_final_pos_m": [
+        0.0959,
+        0.5845,
+        0.0039
+      ]
+    }
+  ],
+  "final_tube_pos": {
+    "tube_r15_src_0_0": [
+      0.3672706,
+      -0.4498956,
+      0.0039132
+    ],
+    "tube_r15_src_0_1": [
+      0.3674296,
+      -0.4135717,
+      0.0039072
+    ],
+    "tube_r15_src_0_2": [
+      0.366724,
+      -0.3780675,
+      0.0039437
+    ],
+    "tube_r15_src_0_3": [
+      0.3672991,
+      -0.3417625,
+      0.0038254
+    ],
+    "tube_r15_src_0_4": [
+      0.3674402,
+      -0.3071778,
+      0.0039383
+    ],
+    "tube_r15_src_0_5": [
+      0.3667324,
+      -0.2699698,
+      0.0039436
+    ],
+    "tube_r15_src_1_0": [
+      0.4024745,
+      -0.4511589,
+      0.0038254
+    ],
+    "tube_r15_src_1_1": [
+      0.4029442,
+      -0.4152482,
+      0.0039072
+    ],
+    "tube_r15_src_1_2": [
+      0.4035593,
+      -0.3784879,
+      0.0039819
+    ],
+    "tube_r15_src_1_3": [
+      0.4023128,
+      -0.3428075,
+      0.0039133
+    ],
+    "tube_r15_src_1_4": [
+      0.4017458,
+      -0.305883,
+      0.0039073
+    ],
+    "tube_r15_src_1_5": [
+      0.403286,
+      -0.2700935,
+      0.0039436
+    ],
+    "tube_r15_src_2_0": [
+      0.4385707,
+      -0.4497939,
+      0.0038254
+    ],
+    "tube_r15_src_2_1": [
+      0.4377987,
+      -0.4134345,
+      0.0039701
+    ],
+    "tube_r15_src_2_2": [
+      0.4396,
+      -0.3774635,
+      0.003982
+    ],
+    "tube_r15_src_2_3": [
+      0.4377497,
+      -0.3421956,
+      0.0038255
+    ],
+    "tube_r15_src_2_4": [
+      0.4386233,
+      -0.3058682,
+      0.0039072
+    ],
+    "tube_r15_src_2_5": [
+      0.4379934,
+      -0.2696527,
+      0.0039819
+    ],
+    "tube_r15_src_3_0": [
+      0.4754447,
+      -0.4507278,
+      0.0039131
+    ],
+    "tube_r15_src_3_1": [
+      0.4746091,
+      -0.4143958,
+      0.00397
+    ],
+    "tube_r15_src_3_2": [
+      0.4742771,
+      -0.379132,
+      0.0039437
+    ],
+    "tube_r15_src_3_3": [
+      0.4743239,
+      -0.3432873,
+      0.0038254
+    ],
+    "tube_r15_src_3_4": [
+      0.4750538,
+      -0.3060961,
+      0.00397
+    ],
+    "tube_r15_src_3_5": [
+      0.4742578,
+      -0.2698387,
+      0.0039818
+    ],
+    "tube_r50_src_0_0": [
+      -0.0094979,
+      0.4382828,
+      0.0036409
+    ],
+    "tube_r50_src_0_1": [
+      -0.0075889,
+      0.4881909,
+      0.0039804
+    ],
+    "tube_r50_src_0_2": [
+      -0.005952,
+      0.5381482,
+      0.0039469
+    ],
+    "tube_r50_src_0_3": [
+      -0.0042134,
+      0.5881444,
+      0.0036409
+    ],
+    "tube_r50_src_1_0": [
+      0.0404809,
+      0.4365588,
+      0.003943
+    ],
+    "tube_r50_src_1_1": [
+      0.0422235,
+      0.486474,
+      0.0039468
+    ],
+    "tube_r50_src_1_2": [
+      0.0439771,
+      0.5365672,
+      0.003913
+    ],
+    "tube_r50_src_1_3": [
+      0.0458502,
+      0.586415,
+      0.0039803
+    ],
+    "tube_r50_src_2_0": [
+      0.0905212,
+      0.4348292,
+      0.0039888
+    ],
+    "tube_r50_src_2_1": [
+      0.0923503,
+      0.4846698,
+      0.0039132
+    ],
+    "tube_r50_src_2_2": [
+      0.0940284,
+      0.5346677,
+      0.0039431
+    ],
+    "tube_r50_src_2_3": [
+      0.0958592,
+      0.5844588,
+      0.0039467
+    ]
+  },
+  "final_time_s": 172.799,
+  "wall_s_indicative": 292.8
+}

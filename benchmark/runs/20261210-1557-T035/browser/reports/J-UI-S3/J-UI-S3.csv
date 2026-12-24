@@ -1,0 +1,13 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-UI-S3,1,1,15,Source 15 mL,A1,Destination 15 mL,A1,Destination 15 mL,A1,moved,4.0,5.4,,,"placed, corrected"
+J-UI-S3,2,1,15,Source 15 mL,A2,Destination 15 mL,A2,Destination 15 mL,A2,moved,9.4,5.0,,,"placed, corrected"
+J-UI-S3,3,1,15,Source 15 mL,A3,Destination 15 mL,A3,Destination 15 mL,A3,moved,14.5,5.0,,,"placed, corrected"
+J-UI-S3,4,1,15,Source 15 mL,A4,Destination 15 mL,A4,Destination 15 mL,A4,moved,19.5,6.9,,,"placed, corrected"
+J-UI-S3,5,1,15,Source 15 mL,A5,Destination 15 mL,A5,Destination 15 mL,A5,moved,26.4,4.9,,,"placed, corrected"
+J-UI-S3,6,1,15,Source 15 mL,A6,Destination 15 mL,A6,Destination 15 mL,A6,moved,31.2,4.9,,,"placed, corrected"
+J-UI-S3,7,1,15,Source 15 mL,B1,Destination 15 mL,B1,Destination 15 mL,B1,moved,36.1,5.2,,,"placed, corrected"
+J-UI-S3,8,1,15,Source 15 mL,B2,Destination 15 mL,B2,Destination 15 mL,B2,moved,41.3,5.0,,,"placed, corrected"
+J-UI-S3,9,1,15,Source 15 mL,B3,Destination 15 mL,B3,Source 15 mL,B3,not moved,46.3,6.9,M1,Destination B3 is not empty.,"operator notified: Destination 15 mL B3 occupied, tube returned to its source slot, not transferred"
+J-UI-S3,10,1,15,Source 15 mL,B4,Destination 15 mL,B4,Destination 15 mL,B4,moved,53.3,5.3,,,"placed, corrected"
+J-UI-S3,11,1,15,Source 15 mL,B5,Destination 15 mL,B5,Destination 15 mL,B5,moved,58.5,4.8,,,"placed, corrected"
+J-UI-S3,12,1,15,Source 15 mL,B6,Destination 15 mL,B6,Destination 15 mL,B6,moved,63.4,4.8,,,"placed, corrected"

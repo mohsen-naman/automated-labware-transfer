@@ -1,0 +1,49 @@
+## cryo2 missing: cases 10, made safe 1, recovered 9
+  case 8: class safe_stop
+    tube_c2_src_4_0: skipped: source empty class=safe_stop seated=None xy=None z=None tilt=0.0 audit=None
+    follow-up: {"tube": "tube_c2_src_5_0", "outcome": "operator called: placement not confirmed seated after a re-seat", "seated": null, "robot_contact_steps": 0, "seat_xy_err_mm": null, "ok": false, "plan_errors": []}
+## cryo2 blocked: cases 10, made safe 1, recovered 9
+  case 1: class safe_stop
+    tube_c2_src_2_2: operator notified: destination c2_dst [2, 2] occupied, tube returned to its source slot, not transferred class=safe_stop seated=None xy=None z=None tilt=0.0 audit=None
+    follow-up: {"tube": "tube_c2_src_0_0", "outcome": "operator called: placement not confirmed seated after a re-seat", "seated": null, "robot_contact_steps": 0, "seat_xy_err_mm": null, "ok": false, "plan_errors": []}
+## cryo2 moved: cases 10, made safe 3, recovered 7
+  case 0: class safe_stop
+    operator call: tube_c2_src_2_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator']
+  case 1 relocation: holder c2_src turned 180.586 deg (nominal 180.0), result relocated, centre_error_mm 0.079, yaw_error_deg -0.011, fits_yaw False, fits_half_turn True, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 2: class safe_stop
+    operator call: tube_c2_src_4_0: operator called: item leaning 10.6 deg, out of its hole (not re-seated) actions=['operator']
+  case 2 relocation: holder c2_dst turned 184.462 deg (nominal 180.0), result relocated, centre_error_mm 0.058, yaw_error_deg -0.012, fits_yaw False, fits_half_turn True, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 3 relocation: holder c2_src turned 0.734 deg (nominal 0.0), result relocated, centre_error_mm 0.08, yaw_error_deg -0.034, fits_yaw True, fits_half_turn False, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 4 relocation: holder c2_dst turned 3.215 deg (nominal 0.0), result relocated, centre_error_mm 0.094, yaw_error_deg -0.015, fits_yaw True, fits_half_turn False, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 5 relocation: holder c2_src turned 184.295 deg (nominal 180.0), result relocated, centre_error_mm 0.022, yaw_error_deg 0.005, fits_yaw False, fits_half_turn True, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 6 relocation: holder c2_dst turned 87.769 deg (nominal 90.0), result relocated, centre_error_mm 0.246, yaw_error_deg -0.019, fits_yaw True, fits_half_turn False, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 7 relocation: holder c2_src turned 93.901 deg (nominal 90.0), result relocated, centre_error_mm 0.305, yaw_error_deg -0.034, fits_yaw False, fits_half_turn True, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 8 relocation: holder c2_dst turned 2.041 deg (nominal 0.0), result relocated, centre_error_mm 0.119, yaw_error_deg 0.084, fits_yaw True, fits_half_turn False, mark None flip=None , resolved_by_mark False, v5_apart_mm None
+  case 9: class safe_stop
+    operator call: tube_c2_src_3_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator']
+## bottle100 missing: cases 10, recovered 10
+## bottle100 blocked: cases 10, recovered 10
+## bottle100 moved: cases 10, recovered 10
+  case 0 relocation: holder b100_dst turned -4.147 deg (nominal 0.0), result relocated, centre_error_mm 0.114, yaw_error_deg -0.028, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.06
+  case 1 relocation: holder b100_src turned -3.962 deg (nominal 0.0), result relocated, centre_error_mm 0.126, yaw_error_deg -0.013, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.25
+  case 2 relocation: holder b100_dst turned 179.753 deg (nominal 180.0), result relocated, centre_error_mm 0.083, yaw_error_deg 0.022, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.07
+  case 3 relocation: holder b100_src turned 181.076 deg (nominal 180.0), result relocated, centre_error_mm 0.077, yaw_error_deg 0.011, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.0
+  case 4 relocation: holder b100_dst turned 3.319 deg (nominal 0.0), result relocated, centre_error_mm 0.075, yaw_error_deg 0.006, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.11
+  case 5 relocation: holder b100_src turned 2.136 deg (nominal 0.0), result relocated, centre_error_mm 0.05, yaw_error_deg 0.002, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.05
+  case 6 relocation: holder b100_dst turned 2.302 deg (nominal 0.0), result relocated, centre_error_mm 0.09, yaw_error_deg 0.01, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.04
+  case 7 relocation: holder b100_src turned 2.813 deg (nominal 0.0), result relocated, centre_error_mm 0.057, yaw_error_deg 0.012, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.12
+  case 8 relocation: holder b100_dst turned 94.066 deg (nominal 90.0), result relocated, centre_error_mm 0.066, yaw_error_deg 0.009, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.17
+  case 9 relocation: holder b100_src turned 1.921 deg (nominal 0.0), result relocated, centre_error_mm 0.123, yaw_error_deg -0.046, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.78
+## bottle250 missing: cases 10, recovered 10
+## bottle250 blocked: cases 10, recovered 10
+## bottle250 moved: cases 10, recovered 10
+  case 0 relocation: holder b250_dst turned 4.666 deg (nominal 0.0), result relocated, centre_error_mm 0.103, yaw_error_deg 0.009, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.06
+  case 1 relocation: holder b250_src turned 184.341 deg (nominal 180.0), result relocated, centre_error_mm 0.035, yaw_error_deg 0.009, fits_yaw True, fits_half_turn True, mark ok flip=True , resolved_by_mark True, v5_apart_mm 0.05
+  case 2 relocation: holder b250_dst turned 183.089 deg (nominal 180.0), result relocated, centre_error_mm 0.096, yaw_error_deg -0.014, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.09
+  case 3 relocation: holder b250_src turned 177.605 deg (nominal 180.0), result relocated, centre_error_mm 0.054, yaw_error_deg 0.02, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.01
+  case 4 relocation: holder b250_dst turned 1.166 deg (nominal 0.0), result relocated, centre_error_mm 0.106, yaw_error_deg 0.01, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.05
+  case 5 relocation: holder b250_src turned -3.329 deg (nominal 0.0), result relocated, centre_error_mm 0.103, yaw_error_deg -0.021, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.07
+  case 6 relocation: holder b250_dst turned 86.77 deg (nominal 90.0), result relocated, centre_error_mm 0.097, yaw_error_deg 0.005, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.09
+  case 7 relocation: holder b250_src turned 1.315 deg (nominal 0.0), result relocated, centre_error_mm 0.072, yaw_error_deg 0.011, fits_yaw True, fits_half_turn False, mark ok flip=False , resolved_by_mark False, v5_apart_mm 0.67
+  case 8 relocation: holder b250_dst turned 178.326 deg (nominal 180.0), result relocated, centre_error_mm 0.065, yaw_error_deg -0.001, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.05
+  case 9 relocation: holder b250_src turned 176.733 deg (nominal 180.0), result relocated, centre_error_mm 0.098, yaw_error_deg -0.008, fits_yaw False, fits_half_turn True, mark ok flip=True , resolved_by_mark False, v5_apart_mm 0.07

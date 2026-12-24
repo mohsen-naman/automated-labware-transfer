@@ -1,0 +1,57 @@
+{
+ "clip": "v2_slip_carry",
+ "file": "v2_slip_carry.mp4",
+ "sha256": "1e111bc5a144b9803ed92da5840278ca94a06f2d2e064a7b4931ecb4c1c94a0e",
+ "bytes": 4633790,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL weak grip in the carry (V2 slip_carry 33): the tube shown to the camera leans 19.9 degrees, the wrist straightens it, re-seated, placed 0.88 mm.",
+ "sides": [
+  {
+   "label": "checks off: replayed and checked, not shown (D55)",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "slip_carry",
+   "case": 33,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed after tilt correction",
+    "actions": [
+     "tilt_check",
+     "tilt_correct",
+     "reseat"
+    ],
+    "seat_xy_err_mm": 0.88,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "full system: shown",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "slip_carry",
+   "case": 33,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed after tilt correction",
+    "actions": [
+     "tilt_check",
+     "tilt_correct",
+     "reseat"
+    ],
+    "seat_xy_err_mm": 0.88,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,2653 @@
+{
+ "clips": [
+  "hero"
+ ],
+ "frames": {
+  "hero": {
+   "frames": 2078,
+   "rendered_per_view": 1988,
+   "views": {
+    "hero": 1
+   },
+   "view_size": [
+    1920,
+    1080
+   ],
+   "hero_view_check": {
+    "robot_closest_to_image_edge_px": 135.9,
+    "at_state": 27,
+    "robot_closest_to_camera_m": 1.94,
+    "racks_in_use": [
+     "r15_dst",
+     "r15_src",
+     "r50_dst",
+     "r50_src"
+    ],
+    "racks_closest_to_image_edge_px": 137.3,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 1986,
+    "image": [
+     1920,
+     1080
+    ]
+   }
+  }
+ },
+ "on_screen": {
+  "hero": {
+   "distinct": [
+    "10 / 10 placed \u00b7 worst 0.26 mm",
+    "10 / 10 placed \u00b7 worst 0.47 mm",
+    "10 tubes",
+    "15 mL job",
+    "2\u00d7 speed",
+    "50 mL job",
+    "Placed 0 / 10",
+    "Placed 1 / 10 \u00b7 last 0.21 mm from the slot centre",
+    "Placed 1 / 10 \u00b7 last 0.47 mm from the slot centre",
+    "Placed 10 / 10 \u00b7 last 0.12 mm from the slot centre",
+    "Placed 10 / 10 \u00b7 last 0.39 mm from the slot centre",
+    "Placed 2 / 10 \u00b7 last 0.17 mm from the slot centre",
+    "Placed 2 / 10 \u00b7 last 0.34 mm from the slot centre",
+    "Placed 3 / 10 \u00b7 last 0.17 mm from the slot centre",
+    "Placed 3 / 10 \u00b7 last 0.21 mm from the slot centre",
+    "Placed 4 / 10 \u00b7 last 0.06 mm from the slot centre",
+    "Placed 4 / 10 \u00b7 last 0.13 mm from the slot centre",
+    "Placed 5 / 10 \u00b7 last 0.17 mm from the slot centre",
+    "Placed 5 / 10 \u00b7 last 0.19 mm from the slot centre",
+    "Placed 6 / 10 \u00b7 last 0.15 mm from the slot centre",
+    "Placed 7 / 10 \u00b7 last 0.26 mm from the slot centre",
+    "Placed 7 / 10 \u00b7 last 0.32 mm from the slot centre",
+    "Placed 8 / 10 \u00b7 last 0.13 mm from the slot centre",
+    "Placed 8 / 10 \u00b7 last 0.20 mm from the slot centre",
+    "Placed 9 / 10 \u00b7 last 0.12 mm from the slot centre",
+    "Placed 9 / 10 \u00b7 last 0.21 mm from the slot centre",
+    "Simulation"
+   ],
+   "banned": {},
+   "job_summaries": [
+    {
+     "text": "10 / 10 placed \u00b7 worst 0.47 mm",
+     "source": "benchmark/runs/20261208-1623-T016-15/cases.jsonl, clean 0: transfers[].seated and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)",
+     "frames": [
+      894,
+      938
+     ],
+     "video_s": 1.5
+    },
+    {
+     "text": "10 / 10 placed \u00b7 worst 0.26 mm",
+     "source": "benchmark/runs/20261208-1623-T016-50/cases.jsonl, clean 0: transfers[].seated and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)",
+     "frames": [
+      2033,
+      2077
+     ],
+     "video_s": 1.5
+    }
+   ]
+  }
+ },
+ "replays": {
+  "T016-15 clean 0": {
+   "study": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "seed_base": 20261214,
+   "supervised": true,
+   "kind": "clean",
+   "index": 0,
+   "switches": {
+    "supervised": true,
+    "carry_low": true,
+    "low_route": true,
+    "fast": true,
+    "settle_to_rest": true,
+    "seated_offset_euclid": true,
+    "reseat_aim_max_mm": 6.0,
+    "sink_force_check": true,
+    "clean_source": "r15_src",
+    "clean_per_job": 10,
+    "ranges.slip_graded": true,
+    "ranges.grip_force_check": true,
+    "ranges.grip_put_back": true
+   },
+   "setup_check": {
+    "status": "matched",
+    "diffs": {}
+   },
+   "replay_check": {
+    "status": "matched",
+    "matched": true,
+    "diffs": {},
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "fields_not_in_record": []
+   },
+   "replay_wall_s": 28.5,
+   "key_numbers": {
+    "transfers": 10,
+    "classes": [
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "cycle_s": [
+     5.481,
+     5.048,
+     5.033,
+     5.086,
+     5.105,
+     5.17,
+     5.268,
+     5.273,
+     7.083,
+     5.055
+    ]
+   },
+   "outcome_text": null,
+   "sim_end_s": 59.5,
+   "snapshots": 7141,
+   "memory": [
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_src",
+     "measured": {
+      "status": "ok",
+      "method": "caps",
+      "n": 24,
+      "offset_mm": [
+       -0.14,
+       1.15
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "79470fc83a817c5fb9d7c497f0274b3cecfba987044aa3979ab696e80413ba8e"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_dst",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 7090,
+      "offset_mm": [
+       -0.33,
+       -0.67
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "372ea6e834e0d12a6be3e23054d75974e7b0fde39e8b8dc48d5ccdcf9c8f5584"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_aux",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 7127,
+      "offset_mm": [
+       -0.02,
+       -0.15
+      ]
+     },
+     "verdict": "within deadband",
+     "applied": false,
+     "t": 3.025,
+     "hash": "fd9b9280859743fb99ead06d88a656b8920cd56b27d314ecd2d3a0fee12c7ab8"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_src",
+     "measured": {
+      "status": "ok",
+      "method": "caps",
+      "n": 12,
+      "offset_mm": [
+       0.58,
+       -0.39
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "d7409e20c8eb573950170826479292d7a6e56ca35385f21ce865a9adfb5c2eb8"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_dst",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 5886,
+      "offset_mm": [
+       -0.8,
+       0.15
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "d2450c7d4cb7289726d09498babfde42f855150f5bbeb56971f288c23d1d9f1f"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_aux",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 5890,
+      "offset_mm": [
+       -0.55,
+       -0.52
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "3eb6dc7ca599d75ab6895c568bfa596aa8b5114d8ea07758cdb01fd488e5e9f2"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_2_3",
+     "t": 3.025,
+     "image": {
+      "pixels": 248,
+      "status": "occupied",
+      "cap_top_z": 0.1238,
+      "cap_diam_mm": 21.2,
+      "offset_mm": [
+       0.32,
+       0.34
+      ],
+      "high_pixels": 151
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.2 mm at z 0.1238"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "7d6fdda6ef058c9f704183964f17c483945eb967ea4d7d9c838021d24ee2b3de"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_2_3",
+     "t": 3.025,
+     "aim_m": [
+      0.00032,
+      0.00034
+     ],
+     "hash": "e98cb2b23428539fd0cc5765375e8e696cc191aefa8592195be9f4385245f52d"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_2_3",
+     "t": 4.772,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 19.86 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "5bd7086bd574b7dd8a9be42a74a9092da0ff7479b0cdd0103f64f8eb12ab4211"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_2_3",
+     "t": 4.772,
+     "image": {
+      "pixels": 250,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "0f19fc0e892972032e654d2b240eb4c222bce2686a27837d2f31cf638a297c7e"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_2_3",
+     "t": 7.809,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "2eeae8a13431bdd671f6cd4d672dce9591b6f3894c7a6b73f7eca400c3863450"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_1_4",
+     "t": 8.506,
+     "image": {
+      "pixels": 249,
+      "status": "occupied",
+      "cap_top_z": 0.124,
+      "cap_diam_mm": 21.4,
+      "offset_mm": [
+       0.62,
+       0.34
+      ],
+      "high_pixels": 144
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.4 mm at z 0.124"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "84c32091803185248a649cf8a156d1336a03d9e71c168a7c38b352f08ec4db89"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_1_4",
+     "t": 8.506,
+     "aim_m": [
+      0.00062,
+      0.00034
+     ],
+     "hash": "d9e86a305d56c886fb3ccacdf1573d8750adb0e4e8ee8964db5d78b45c64f570"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_1_4",
+     "t": 9.841,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.32 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "7dd1bade2744531bbe787e625a3025e06f0139cbbf8f85eeb962de2cc94ad0c2"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      2,
+      3
+     ],
+     "tube": "tube_r15_src_2_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.7 mm, centre offset 0.6 mm"
+      ]
+     },
+     "t": 9.841,
+     "hash": "a6e39582f8ed052356c73f3d546c27a8883fb309cd3bbd16e7322e4f31602477"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_1_4",
+     "t": 9.841,
+     "image": {
+      "pixels": 248,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "12173ef37d3d4a31c5a65b94361f4eb091982cac55809c26316c8ae59bac7f71"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_1_4",
+     "t": 12.851,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "da3d0a23c6d431508606ad6f6160f14add02b75de8f9ac412a9dd17a184ca199"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_3_5",
+     "t": 13.554,
+     "image": {
+      "pixels": 252,
+      "status": "occupied",
+      "cap_top_z": 0.124,
+      "cap_diam_mm": 21.2,
+      "offset_mm": [
+       -0.85,
+       0.12
+      ],
+      "high_pixels": 151
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.2 mm at z 0.124"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "bbd34e1510ef5bb29f81fa62934861e21c6661f39ddaaca30af12da1bc74baf5"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_3_5",
+     "t": 13.554,
+     "aim_m": [
+      -0.00085,
+      0.00011999999999999999
+     ],
+     "hash": "f453a2fe0f07c109b9b1f60c127979a18f4a83a4eeaa5ded397d3366babe8f1a"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_3_5",
+     "t": 14.847,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.5 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "1daec61392c2a28c8d4490262cc522f5bf2ed32da55e0f9816dafd9c595b40c7"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      1,
+      4
+     ],
+     "tube": "tube_r15_src_1_4",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.3 mm"
+      ]
+     },
+     "t": 14.847,
+     "hash": "58eb74e32d363e221fbea91bd9d6c73459101a4856503b0f715a5e59e180f991"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_3_5",
+     "t": 14.847,
+     "image": {
+      "pixels": 248,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "ddf04b6f740bfda7fb2789da38ed32bb08085b761aed8bdc3991b95be89a85a2"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_3_5",
+     "t": 17.902,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "d99c4c10eef5a1b1ec68f829709d4691bf328441da27fe6f48edec81fdd77cb5"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_2_5",
+     "t": 18.587,
+     "image": {
+      "pixels": 248,
+      "status": "occupied",
+      "cap_top_z": 0.124,
+      "cap_diam_mm": 21.4,
+      "offset_mm": [
+       -0.95,
+       0.22
+      ],
+      "high_pixels": 148
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.4 mm at z 0.124"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "2b5597c209f9b295067d91e8271c9a9ddc2f884f11e080dcfb22091b218b064f"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_2_5",
+     "t": 18.587,
+     "aim_m": [
+      -0.00095,
+      0.00022
+     ],
+     "hash": "dbebe2cb8f4aec1240b264fa3a49809f392d71587265bb39d5337fd110d0accd"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_2_5",
+     "t": 19.938,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.5 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "e43af512ef0162b4fafbfedcf96b6d5d73ed78d748095df8e7872a9643a653d7"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      3,
+      5
+     ],
+     "tube": "tube_r15_src_3_5",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 19.938,
+     "hash": "52fe545548d05d1d2f22f955e9140c1b41212985c2e1bc8995c3a71019aa4697"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_2_5",
+     "t": 19.938,
+     "image": {
+      "pixels": 252,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "254057dccafc352e70c4f2fb305d62a832301aa390ffe43b12905ef9637d0bae"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_2_5",
+     "t": 22.982,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "4bbbe806fbdbc6e52b9e81b71beb0db02fa1b29328d7c7f7e04463f921270f22"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_2_4",
+     "t": 23.673,
+     "image": {
+      "pixels": 250,
+      "status": "occupied",
+      "cap_top_z": 0.1239,
+      "cap_diam_mm": 21.4,
+      "offset_mm": [
+       0.76,
+       -0.81
+      ],
+      "high_pixels": 149
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.4 mm at z 0.1239"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "0cc1a1d2ae9b20ace84835e76323642d2c67e5e4cba2a739f8ebd48001e2df84"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_2_4",
+     "t": 23.673,
+     "aim_m": [
+      0.00076,
+      -0.0008100000000000001
+     ],
+     "hash": "aceab06e0d30c87462d0f2c276517a9e973d7f53eadccee8b49e8a71be5e722d"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_2_4",
+     "t": 25.041,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.32 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "4d7f2a87e031352c417eac88af13c07649e897ce3a11ca0079215f1f38734002"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      2,
+      5
+     ],
+     "tube": "tube_r15_src_2_5",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.3 mm"
+      ]
+     },
+     "t": 25.041,
+     "hash": "9ea53f69623ba6336c82c82c3a0674afdcf740a793075ba88390953af55c900b"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_2_4",
+     "t": 25.041,
+     "image": {
+      "pixels": 245,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "2255f826dfeea843a8a7caf61f4d5ba11fb2b4aecef8037629c4d0989a63af5a"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_2_4",
+     "t": 28.081,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "39f222aa369090cf7258d9912aaf1c46a02df9ed4de620ac4f237a4988bfb851"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_3_1",
+     "t": 28.778,
+     "image": {
+      "pixels": 248,
+      "status": "occupied",
+      "cap_top_z": 0.124,
+      "cap_diam_mm": 21.5,
+      "offset_mm": [
+       -0.69,
+       -0.01
+      ],
+      "high_pixels": 162
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.5 mm at z 0.124"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "e095fa91c9ab1af17ff6bd300c427d0dac2b4b18c628dc05557ea7e8e9bf784d"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_3_1",
+     "t": 28.778,
+     "aim_m": [
+      -0.00069,
+      -1e-05
+     ],
+     "hash": "1a1658192600fc51b36008314be8b42394bc2cefe734b7c72f33475955ef4fb2"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_3_1",
+     "t": 30.145,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.32 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "0ab2b93e3e7cf567560a81c7fb25f329d60fdc98b9aa89b707ce27bfea12b312"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      2,
+      4
+     ],
+     "tube": "tube_r15_src_2_4",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.1 mm"
+      ]
+     },
+     "t": 30.145,
+     "hash": "aad2000f82ab45bf4488315621d07278abcdc1c9e608639d9d21c5c06ee43fb8"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_3_1",
+     "t": 30.145,
+     "image": {
+      "pixels": 247,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "f688af148e9731e5abb9bd9a3dde1e06caad8892f0e7a32cd321847d9bd1954d"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_3_1",
+     "t": 33.257,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "58dc41c4cd406df0c6708f5d15b57768698e671473859ef435c9e8d3fa333d58"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_0_2",
+     "t": 33.948,
+     "image": {
+      "pixels": 254,
+      "status": "occupied",
+      "cap_top_z": 0.124,
+      "cap_diam_mm": 21.2,
+      "offset_mm": [
+       0.91,
+       0.7
+      ],
+      "high_pixels": 146
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.2 mm at z 0.124"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "f4623e7a07fc1cdc9f7c05a84e9b7045d857b2a7d5633a202b29cb32854d50eb"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_0_2",
+     "t": 33.948,
+     "aim_m": [
+      0.00091,
+      0.0007
+     ],
+     "hash": "659e1ebe448e3801fcd47659db6e0a3cd2442e6928b1212291a32d1bbeb3d9fd"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_0_2",
+     "t": 35.294,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.53 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "3ec39f7d1b495db1db1a2b803939c7899332c41283264ac1e5d5e9efc8059f91"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      3,
+      1
+     ],
+     "tube": "tube_r15_src_3_1",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 35.294,
+     "hash": "4a505a48bec70666a499dd32dde656c946909281e2bc36ef22f1d30ddbee1c73"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_0_2",
+     "t": 35.294,
+     "image": {
+      "pixels": 246,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "1d99438d5933ca5c99d234cb27385a9c179d59ccb487ffd2807d0dac3897a709"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_0_2",
+     "t": 38.511,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "5febfb6c99d46308cac046913597fb91bcc821b4a73ac87253b90cca7af929fb"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_1_1",
+     "t": 39.216,
+     "image": {
+      "pixels": 248,
+      "status": "occupied",
+      "cap_top_z": 0.1239,
+      "cap_diam_mm": 21.2,
+      "offset_mm": [
+       0.9,
+       -1.12
+      ],
+      "high_pixels": 155
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.2 mm at z 0.1239"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "2157cb3fe8480efa1caef2bff8686a192ad28d2581ecaeb2a83e2c0a6f0910a5"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_1_1",
+     "t": 39.216,
+     "aim_m": [
+      0.0009,
+      -0.0011200000000000001
+     ],
+     "hash": "167b1e37d0206054b0b47ddd45109bf565315d50387790a3396b930de62239bf"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_1_1",
+     "t": 40.552,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 20.32 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "796334040ad3fb650c975c4db740e75964212d4935121363f086b23c0ba412b8"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      0,
+      2
+     ],
+     "tube": "tube_r15_src_0_2",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 40.552,
+     "hash": "83fa710dda9a53f9e1bcacb79858fc588194e9c456bc82438fc57acf2af34732"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_1_1",
+     "t": 40.552,
+     "image": {
+      "pixels": 248,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "44fe4b38228ea79461bd17373ab5b0558e4f7ca1a6bf4a3917c9bbfa755cfcf1"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_1_1",
+     "t": 43.786,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "e10a1e327da6af835174c8a9b865522c6bc9e5a7dc12702f8d3b790181fb3851"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_0_3",
+     "t": 44.489,
+     "image": {
+      "pixels": 249,
+      "status": "occupied",
+      "cap_top_z": 0.1238,
+      "cap_diam_mm": 21.1,
+      "offset_mm": [
+       0.11,
+       0.53
+      ],
+      "high_pixels": 145
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.1 mm at z 0.1238"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "e73ecd14642cdec260cd703e522875fd37f96aa5d76c830a5339f1fc17b2731d"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_0_3",
+     "t": 44.489,
+     "aim_m": [
+      0.00011,
+      0.00053
+     ],
+     "hash": "b9912e1438859ff7a8ed44c1a9fe215dab3ef48cbb19cbe10e3e699ac58517b7"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_0_3",
+     "t": 47.802,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 19.86 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "3ba6a6ba8288076843c49ca246483c622cf80c7ecc1add90b28017847ef7cea0"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      1,
+      1
+     ],
+     "tube": "tube_r15_src_1_1",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.3 mm"
+      ]
+     },
+     "t": 47.802,
+     "hash": "ae98635eee3ffed38a9ec89c4d5c96262f52bca3d1f88f013570451784ffec76"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_0_3",
+     "t": 47.802,
+     "image": {
+      "pixels": 249,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "54eff535b467644565b2981fa3cf041839d6173b291dd0974fed47f9e14b76fb"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_0_3",
+     "t": 50.862,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "f90ad86af01e76f24ff23b4a65cee5576c88ca0e24a0a5063a1629bd9fc1c5bb"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r15_src_3_3",
+     "t": 51.572,
+     "image": {
+      "pixels": 248,
+      "status": "occupied",
+      "cap_top_z": 0.1237,
+      "cap_diam_mm": 21.3,
+      "offset_mm": [
+       0.75,
+       0.81
+      ],
+      "high_pixels": 153
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 21.3 mm at z 0.1237"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "3dabbf4689b2c71f35ffa4fb6f842d9430ead6413a3e967d9323e24e69392ed8"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r15_src_3_3",
+     "t": 51.572,
+     "aim_m": [
+      0.00075,
+      0.0008100000000000001
+     ],
+     "hash": "7e8ef68caf741d4e0f44c05192d2c24cc8cc43ce4720d28ad9f46d30a35d773e"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r15_src_3_3",
+     "t": 52.862,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 19.86 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "27030c87c9bfb500971f3c0232e7b2a4c23b849f0767b5d578d7d38ff029e894"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      0,
+      3
+     ],
+     "tube": "tube_r15_src_0_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.7 mm, centre offset 0.1 mm"
+      ]
+     },
+     "t": 52.862,
+     "hash": "b30786eb4c4e679befcd0a79c51b18b4c89f2b46f1ced2a8d2b9d6e24269e84c"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r15_src_3_3",
+     "t": 52.862,
+     "image": {
+      "pixels": 247,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "39913cd5158164c93249d30333db282d7ada02f7f873898a99260435299a4b97"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r15_src_3_3",
+     "t": 55.936,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "00b6c1a0797c99af1bb8771279b1de68c345a4f3e75188bb84bee758a8c7a4d1"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r15_dst",
+     "slot": [
+      3,
+      3
+     ],
+     "tube": "tube_r15_src_3_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.8 mm, centre offset 0.3 mm"
+      ]
+     },
+     "t": 59.502,
+     "hash": "e84498ce275e5cbf83ece3c67abe5d64e794158dbb959cf72ce3a8ff49efc982"
+    }
+   ],
+   "trips": [],
+   "slip_log": null
+  },
+  "T016-50 clean 0": {
+   "study": "T016-50",
+   "run": "benchmark/runs/20261208-1623-T016-50",
+   "seed_base": 20261215,
+   "supervised": true,
+   "kind": "clean",
+   "index": 0,
+   "switches": {
+    "supervised": true,
+    "carry_low": true,
+    "low_route": true,
+    "fast": true,
+    "settle_to_rest": true,
+    "seated_offset_euclid": true,
+    "reseat_aim_max_mm": 6.0,
+    "sink_force_check": true,
+    "clean_source": "r50_src",
+    "clean_per_job": 10,
+    "ranges.slip_graded": true,
+    "ranges.grip_force_check": true,
+    "ranges.grip_put_back": true
+   },
+   "setup_check": {
+    "status": "matched",
+    "diffs": {}
+   },
+   "replay_check": {
+    "status": "matched",
+    "matched": true,
+    "diffs": {},
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "fields_not_in_record": []
+   },
+   "replay_wall_s": 33.2,
+   "key_numbers": {
+    "transfers": 10,
+    "classes": [
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "cycle_s": [
+     5.907,
+     6.82,
+     6.922,
+     6.721,
+     6.871,
+     6.705,
+     6.711,
+     6.652,
+     6.774,
+     6.784
+    ]
+   },
+   "outcome_text": null,
+   "sim_end_s": 72.817,
+   "snapshots": 8739,
+   "memory": [
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_src",
+     "measured": {
+      "status": "ok",
+      "method": "caps",
+      "n": 24,
+      "offset_mm": [
+       -0.41,
+       -0.83
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "b2442d7e8c8db2e68b6369e410031fb94aba934e0f32dfa583227d07c21eef1e"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_dst",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 7097,
+      "offset_mm": [
+       0.15,
+       -0.84
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "f37154cbfc7b672f8a9fa9cac71bf1786c1be877a479334d0bbbd84b118aebff"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r15_aux",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 7129,
+      "offset_mm": [
+       -0.45,
+       -0.11
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "b2f44ba7d05ab11ca71c15ae9a061730f4161e6b7f2db652c0395d14c3577989"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_src",
+     "measured": {
+      "status": "ok",
+      "method": "caps",
+      "n": 12,
+      "offset_mm": [
+       -0.2,
+       0.71
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "93defe42b74e7aed42622bfc008f4fd03ae638ecaf92aa41139153a2a822d792"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_dst",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 5881,
+      "offset_mm": [
+       0.45,
+       0.34
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "8c928c54193efa5968d2964f0b0e4e2953ce399071cbcd10038ed6b436413524"
+    },
+    {
+     "checkpoint": "rack_offset",
+     "rack": "r50_aux",
+     "measured": {
+      "status": "ok",
+      "method": "grid",
+      "n": 5885,
+      "offset_mm": [
+       0.83,
+       -0.0
+      ]
+     },
+     "verdict": "corrected",
+     "applied": true,
+     "t": 3.025,
+     "hash": "4325efdc98ddc874354602a0281280b360026cf83584c31ff2ee9b2077270ccd"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_2_0",
+     "t": 3.025,
+     "image": {
+      "pixels": 493,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 34.0,
+      "offset_mm": [
+       0.56,
+       0.38
+      ],
+      "high_pixels": 354
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.0 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "8bb5160ee1c19dff2b6e951fd787a3696a48ca6e9366a6d10ef00f23c3f46ceb"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_2_0",
+     "t": 3.025,
+     "aim_m": [
+      0.0005600000000000001,
+      0.00038
+     ],
+     "hash": "b562d913e03cc3b3da9c94c3203a2c19d7ad6f7e024321bed760da85ac791553"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_2_0",
+     "t": 4.489,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.78 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "3c3d1e930988a7a26bd3af69f947191733cca435a46ae798fce7244a53438bb3"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_2_0",
+     "t": 4.489,
+     "image": {
+      "pixels": 487,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "aa54066ea815830562351b082109a1418a961165f3d4836a9874f182d34a4ddb"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_2_0",
+     "t": 8.201,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "e07993c521c1271e0a1b3bd0c88eb645aaf61566d0b33286e97e3007f7e441a0"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_0_1",
+     "t": 8.932,
+     "image": {
+      "pixels": 492,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 34.1,
+      "offset_mm": [
+       -0.16,
+       -0.11
+      ],
+      "high_pixels": 344
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.1 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "a622b51d12bc15ee00fbccdc89070d73e8e105d0c8e9a958c28954474a6efaac"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_0_1",
+     "t": 8.932,
+     "aim_m": [
+      -0.00016,
+      -0.00011
+     ],
+     "hash": "66cb5f49d42a093b383bd000edc1383754fc5c82dd11e2196cf87f2f38887429"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_0_1",
+     "t": 11.14,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.69 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "ac6d79071de9dddbbbaaa2b4c64c20894c45e9b809f6bba6dd9e92f743d9f419"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      2,
+      0
+     ],
+     "tube": "tube_r50_src_2_0",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.1 mm"
+      ]
+     },
+     "t": 11.14,
+     "hash": "ed2a60a21f4383fc44eff9b0f930b0f7c3b6df33049ecc58d35f8ead7de4e7ab"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_0_1",
+     "t": 11.14,
+     "image": {
+      "pixels": 491,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "c08a59cae100548aa10cb40842fd0341d7dec0f1a707ef57a27c93d5a40790b6"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_0_1",
+     "t": 15.029,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "1d8f03a81bbaa7f4a5640189c46874c5e7eeacf8ce4896e69ae256c7b1ff40c7"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_0_2",
+     "t": 15.752,
+     "image": {
+      "pixels": 493,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 34.2,
+      "offset_mm": [
+       -1.09,
+       0.78
+      ],
+      "high_pixels": 334
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.2 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "c82995ee4735ff09a97bc36d59d782ec7f596fc4b2ebd7c2e75c90b475c0c673"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_0_2",
+     "t": 15.752,
+     "aim_m": [
+      -0.00109,
+      0.00078
+     ],
+     "hash": "61ea9c3c926cd50f6c11a6248bc271131b9f95da89ddbf0987fdaafcd04e13b2"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_0_2",
+     "t": 18.078,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.78 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "6fb4add9289123fe6885d7bcb467873b2cc797861f76b31909af4e41f2bfedaa"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      0,
+      1
+     ],
+     "tube": "tube_r50_src_0_1",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.0 mm"
+      ]
+     },
+     "t": 18.078,
+     "hash": "6a9d88ec282165d4bf2f95e528470d94bd362ed57e46b629865c11131b83400d"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_0_2",
+     "t": 18.078,
+     "image": {
+      "pixels": 492,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "a1ff40fe8cd4e7b75f31c5b60af45c27a38daaa73f80fbe944c963e03f2a6891"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_0_2",
+     "t": 21.961,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "ad1082a150fb6ae96194826200e2c7e5c17a0a7b028dfa0b7e0aee304e4f4f9c"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_2_2",
+     "t": 22.674,
+     "image": {
+      "pixels": 495,
+      "status": "occupied",
+      "cap_top_z": 0.1189,
+      "cap_diam_mm": 34.1,
+      "offset_mm": [
+       0.07,
+       0.01
+      ],
+      "high_pixels": 334
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.1 mm at z 0.1189"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "aa7d2ad00d51932196c4ab2ecd132a3c0e2444315322445ad6e9237eb675e99a"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_2_2",
+     "t": 22.674,
+     "aim_m": [
+      7.000000000000001e-05,
+      1e-05
+     ],
+     "hash": "b264a10b7af474fcbec92342a8b6c2bc04fab483e7d6ae7bc0076d370915b190"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_2_2",
+     "t": 24.924,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.69 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "359e683ccffbeb4f2f34581f9c2f940e27056da161b5d78f0fe8365186eadf59"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      0,
+      2
+     ],
+     "tube": "tube_r50_src_0_2",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.1 mm"
+      ]
+     },
+     "t": 24.924,
+     "hash": "53273f452391ada735071cdd1c89f3e536f94c26ef6d81cb79a129f3d8cb3075"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_2_2",
+     "t": 24.924,
+     "image": {
+      "pixels": 493,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "b6dbf33ab70105e998f142d7406a3fddaf0fb87e369ab2727bacf0993ea7a7d6"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_2_2",
+     "t": 28.684,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "c7dcb8d5b297c006b95f9ea7204d40b4f5af0cdf07e3c7a50b9bc77eb15a1745"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_0_3",
+     "t": 29.395,
+     "image": {
+      "pixels": 493,
+      "status": "occupied",
+      "cap_top_z": 0.1189,
+      "cap_diam_mm": 34.5,
+      "offset_mm": [
+       0.12,
+       0.98
+      ],
+      "high_pixels": 324
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.5 mm at z 0.1189"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "22ecb0d11819936ad0c4c596c498832397dab693b2019aa8579daca07dfd8539"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_0_3",
+     "t": 29.395,
+     "aim_m": [
+      0.00011999999999999999,
+      0.00098
+     ],
+     "hash": "115ff17a1af5235f666ae97e843d79f9b89ed45476e6ee37c64fc52551d8cf8b"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_0_3",
+     "t": 31.671,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.17 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "90910280880a4548991d693780e55692ec5aa8d6aad37f72bad07e1f1c336e87"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      2,
+      2
+     ],
+     "tube": "tube_r50_src_2_2",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 31.671,
+     "hash": "e56c5b3baf9317c555c39fba8cdd63077a31a0026156c9e69a9ac38a64a48467"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_0_3",
+     "t": 31.671,
+     "image": {
+      "pixels": 494,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "52d2195ea75c8529c11490404017c5809499e3f1f01758a0c905daa4f7569f45"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_0_3",
+     "t": 35.557,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "4aa4f3147c076941658d270b0b662dcb36b638a2a0ec287da0cc45d34e1ad1a5"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_2_1",
+     "t": 36.266,
+     "image": {
+      "pixels": 494,
+      "status": "occupied",
+      "cap_top_z": 0.1189,
+      "cap_diam_mm": 34.2,
+      "offset_mm": [
+       -0.23,
+       -0.54
+      ],
+      "high_pixels": 351
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.2 mm at z 0.1189"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "a118556b3023fd8d1d548e58f55a80bf1c440d5d10dc9f9eaf85fa7a3dcfb280"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_2_1",
+     "t": 36.266,
+     "aim_m": [
+      -0.00023,
+      -0.00054
+     ],
+     "hash": "1b5904603dc299e11eb9fac14af24db9f6ca4cd026cc19f9b99352fcb4e87ec4"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_2_1",
+     "t": 38.519,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.21 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "907479a4ce6355b68945fec750d4228dd96a6277ff698f7c2e774deca5bbe549"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      0,
+      3
+     ],
+     "tube": "tube_r50_src_0_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.0 mm"
+      ]
+     },
+     "t": 38.519,
+     "hash": "1b747990fe8f3f280d5a2fc88d6f628e21e548cfeac130b2870080ad32a57487"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_2_1",
+     "t": 38.519,
+     "image": {
+      "pixels": 495,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "71fb58b764ca6f8c63b1cb85f67a93a20dbdf2bff54ff58196ac20f5d585e4a7"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_2_1",
+     "t": 42.245,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "c03e9fffe5718da720c32482ff9bdb672327a5d3ec14b63251920c0e22915b40"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_1_0",
+     "t": 42.971,
+     "image": {
+      "pixels": 494,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 34.2,
+      "offset_mm": [
+       -0.36,
+       0.3
+      ],
+      "high_pixels": 359
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.2 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "86cbe34eea9ed3d6967449eb23c672b9e898577cb3a06fa063f66b50dcd1c7de"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_1_0",
+     "t": 42.971,
+     "aim_m": [
+      -0.00035999999999999997,
+      0.0003
+     ],
+     "hash": "0467a08c957964036813f9bab761650cf7c4af026d032661774819f55ab7d008"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_1_0",
+     "t": 45.157,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.69 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "129f9a0656910945308a3fb396ed5117290e1d37682ec37da98f025c82bcf90a"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      2,
+      1
+     ],
+     "tube": "tube_r50_src_2_1",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 45.157,
+     "hash": "3e26b13c660246cb556800ca4002cb606facbb37e377002c1d0cdf897e8a2de9"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_1_0",
+     "t": 45.157,
+     "image": {
+      "pixels": 491,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "9fd05325a3450f45b1c677ba35322d87f3880285f98933b57f330de35fe03f34"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_1_0",
+     "t": 48.95,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "6acb5b8faae6efaa4e32601ca301dab12f9fdb720cdc1f0d37207769435b0244"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_2_3",
+     "t": 49.682,
+     "image": {
+      "pixels": 491,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 33.9,
+      "offset_mm": [
+       -0.61,
+       0.62
+      ],
+      "high_pixels": 321
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 33.9 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "97ef701bc03a09801a427e8ac6b71ffe9be90b4e2be93c18536a8cd85662e620"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_2_3",
+     "t": 49.682,
+     "aim_m": [
+      -0.00061,
+      0.00062
+     ],
+     "hash": "d8c091ce30434dc31194f561fab643d382ec9ccb3d8b1e497df67909e8e677b8"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_2_3",
+     "t": 51.864,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.78 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "6da0bb821c2c1d548f4d2a718cb3368f31360c6ba74f8cae55b460c7f77f7c01"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      1,
+      0
+     ],
+     "tube": "tube_r50_src_1_0",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.3 mm"
+      ]
+     },
+     "t": 51.864,
+     "hash": "f0eb0d19c93ebbb2ac74709ec01de37b85ebee04cab720de5674a656accf8285"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_2_3",
+     "t": 51.864,
+     "image": {
+      "pixels": 492,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "4bba1afa9ecd1cccafe7e2d067ca045a85f20ed589853d0ee1d686a32ae796d0"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_2_3",
+     "t": 55.631,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "18f87baa67e284eff3a48a6e2992dbf24ad93e349e1a829f7ef364527dcbab91"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_1_3",
+     "t": 56.334,
+     "image": {
+      "pixels": 493,
+      "status": "occupied",
+      "cap_top_z": 0.1189,
+      "cap_diam_mm": 34.3,
+      "offset_mm": [
+       0.48,
+       -0.42
+      ],
+      "high_pixels": 326
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.3 mm at z 0.1189"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "244c4c916a90640176d04cc1c8b99ed45144fb208bd3d113a472c17721cc062d"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_1_3",
+     "t": 56.334,
+     "aim_m": [
+      0.00047999999999999996,
+      -0.00041999999999999996
+     ],
+     "hash": "ce08a52fd2d53e35a8085d631088f439a35fc039be0dc38aafb0e87345a1efd3"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_1_3",
+     "t": 58.581,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.69 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "9039ed5c3d6f519a8f864db36419423a051d2092c2f82034219fe1fea23fa728"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      2,
+      3
+     ],
+     "tube": "tube_r50_src_2_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.1 mm"
+      ]
+     },
+     "t": 58.581,
+     "hash": "c332cb01c02a5ebbb3597064e1f98005759a4842b0133d1c07e61b2ca737a48c"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_1_3",
+     "t": 58.581,
+     "image": {
+      "pixels": 493,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "f0ec9e0ddc0ad6e8124f12b4c4ba86ee065125db9a5c4b4a16d1bbcdbab5f768"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_1_3",
+     "t": 62.404,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "b561c09778b8a29b3f3eebe61eabb6940194ff8e003569c0237581463ac950fb"
+    },
+    {
+     "checkpoint": "pre_pick",
+     "tube": "tube_r50_src_1_1",
+     "t": 63.108,
+     "image": {
+      "pixels": 492,
+      "status": "occupied",
+      "cap_top_z": 0.119,
+      "cap_diam_mm": 34.1,
+      "offset_mm": [
+       0.37,
+       -0.76
+      ],
+      "high_pixels": 344
+     },
+     "fused": {
+      "state": "present",
+      "reasons": [
+       "cap 34.1 mm at z 0.119"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_pick",
+      "decision": "continue",
+      "state": "present"
+     },
+     "hash": "516555c0d2e685ce30039e26844aab1a3ce2db455ba1dcc4e2762b7d460b28c2"
+    },
+    {
+     "checkpoint": "grasp_aim",
+     "tube": "tube_r50_src_1_1",
+     "t": 63.108,
+     "aim_m": [
+      0.00037,
+      -0.00076
+     ],
+     "hash": "3aa9ec364bdb052aaca3936301193cd3c252b09ab6910b21afef9eb131dba7d8"
+    },
+    {
+     "checkpoint": "grasp",
+     "tube": "tube_r50_src_1_1",
+     "t": 65.366,
+     "attempt": 1,
+     "fused": {
+      "state": "retained",
+      "reasons": [
+       "finger gap 33.78 mm"
+      ]
+     },
+     "guard": {
+      "checkpoint": "grasp",
+      "decision": "continue",
+      "state": "retained"
+     },
+     "hash": "5b9800e9c97de298ab8a5ac16ec01945a19a5f3a3ec99e0d8881e761d50ce9f0"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      1,
+      3
+     ],
+     "tube": "tube_r50_src_1_3",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.6 mm, centre offset 0.2 mm"
+      ]
+     },
+     "t": 65.366,
+     "hash": "ac2ae94b5ebb279c17a08f1b2bc15676a42770d1a2c6c940926c95c75a1d50f5"
+    },
+    {
+     "checkpoint": "pre_place",
+     "tube": "tube_r50_src_1_1",
+     "t": 65.366,
+     "image": {
+      "pixels": 493,
+      "status": "empty",
+      "high_pixels": 0
+     },
+     "fused": {
+      "state": "retained_destination_free",
+      "reasons": [
+       "destination slot empty"
+      ]
+     },
+     "guard": {
+      "checkpoint": "pre_place",
+      "decision": "continue",
+      "state": "retained_destination_free"
+     },
+     "hash": "bf81f428b1b488895e369296e68e9c54ec3dcd1ef6d453dc937f464f6c39d75a"
+    },
+    {
+     "checkpoint": "release",
+     "tube": "tube_r50_src_1_1",
+     "t": 69.17,
+     "fused": {
+      "state": "released_ok",
+      "reasons": []
+     },
+     "guard": {
+      "checkpoint": "release",
+      "decision": "continue",
+      "state": "released_ok"
+     },
+     "hash": "158cc747d57a8551ff9c683a8e9c95850c9fb33181fd703d5edff09453d2abf2"
+    },
+    {
+     "checkpoint": "audit",
+     "rack": "r50_dst",
+     "slot": [
+      1,
+      1
+     ],
+     "tube": "tube_r50_src_1_1",
+     "fused": {
+      "state": "seated",
+      "reasons": [
+       "cap top -0.5 mm, centre offset 0.0 mm"
+      ]
+     },
+     "t": 72.817,
+     "hash": "8b71647d19fcadf20357498f17d003e2575a3e10ba966576055dccfa214f8d85"
+    }
+   ],
+   "trips": [],
+   "slip_log": null
+  }
+ },
+ "wall_s": 63.0
+}

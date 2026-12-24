@@ -1,0 +1,142 @@
+[
+ {
+  "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100",
+  "item": "bottle100",
+  "kind": "clean",
+  "index": 0,
+  "seed_base": 39700000,
+  "chosen": "the first job in the record with every transfer placed and no re-seat, recovery, check trip or gate failure (152 of 200 jobs are such)",
+  "check": {
+   "status": "matched",
+   "diffs": {},
+   "fields_compared": [
+    "item",
+    "index",
+    "conditions",
+    "picks",
+    "rack_offsets",
+    "offsets_again",
+    "transfers",
+    "layout"
+   ],
+   "fields_not_in_record": []
+  },
+  "setup_check": {
+   "status": "matched",
+   "diffs": {},
+   "fields": [
+    "fast_settings",
+    "settings"
+   ]
+  },
+  "replay_wall_s": 24.7,
+  "record": {},
+  "transfers": [
+   {
+    "tube": "tube_b100_src_0_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 1.35,
+    "robot_cycle_s": 9.608
+   },
+   {
+    "tube": "tube_b100_src_0_1",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 1.13,
+    "robot_cycle_s": 10.568
+   },
+   {
+    "tube": "tube_b100_src_1_1",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.99,
+    "robot_cycle_s": 10.709
+   },
+   {
+    "tube": "tube_b100_src_0_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.72,
+    "robot_cycle_s": 10.054
+   },
+   {
+    "tube": "tube_b100_src_1_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 1.18,
+    "robot_cycle_s": 10.229
+   }
+  ]
+ },
+ {
+  "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250",
+  "item": "bottle250",
+  "kind": "clean",
+  "index": 0,
+  "seed_base": 39700000,
+  "chosen": "the first job in the record with every transfer placed and no re-seat, recovery, check trip or gate failure (156 of 200 jobs are such)",
+  "check": {
+   "status": "matched",
+   "diffs": {},
+   "fields_compared": [
+    "item",
+    "index",
+    "conditions",
+    "picks",
+    "rack_offsets",
+    "offsets_again",
+    "transfers",
+    "layout"
+   ],
+   "fields_not_in_record": []
+  },
+  "setup_check": {
+   "status": "matched",
+   "diffs": {},
+   "fields": [
+    "fast_settings",
+    "settings"
+   ]
+  },
+  "replay_wall_s": 26.9,
+  "record": {},
+  "transfers": [
+   {
+    "tube": "tube_b250_src_0_1",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.35,
+    "robot_cycle_s": 11.594
+   },
+   {
+    "tube": "tube_b250_src_0_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 1.2,
+    "robot_cycle_s": 10.517
+   },
+   {
+    "tube": "tube_b250_src_1_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.63,
+    "robot_cycle_s": 12.131
+   },
+   {
+    "tube": "tube_b250_src_1_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.64,
+    "robot_cycle_s": 10.845
+   },
+   {
+    "tube": "tube_b250_src_1_1",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.61,
+    "robot_cycle_s": 11.817
+   }
+  ]
+ }
+]

@@ -1,0 +1,573 @@
+{
+ "run": {
+  "command": "python tools/t035_demo_check.py browser benchmark/runs/20261222-0334-T054/demo benchmark/runs/20261222-0334-T054/browser",
+  "cwd": ".worktrees/coord",
+  "commit": "69aecf47ee7ab9ba1c0dd6b5358e5a6de9ad7fc9",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": null,
+  "official": false
+ },
+ "demo": ".worktrees/coord/benchmark/runs/20261222-0334-T054/demo",
+ "size": {
+  "total_bytes": 2913724,
+  "total_mb": 2.91,
+  "under_limit": true,
+  "manifest_ok": true,
+  "mismatch": [],
+  "unlisted": [],
+  "by_file": {
+   "app.css": 14812,
+   "app.js": 68056,
+   "data-15.js": 1267038,
+   "data-50.js": 279922,
+   "data-bottle100.js": 128061,
+   "data-bottle250.js": 137665,
+   "data-cell.js": 563005,
+   "data-cryo2.js": 352145,
+   "demo-manifest.json": 7318,
+   "demo.js": 12633,
+   "engine.js": 49352,
+   "index.html": 888,
+   "report-css.js": 2541,
+   "robot-model-licence.txt": 2994,
+   "style.css": 13141,
+   "view3d.js": 14153
+  }
+ },
+ "sessions": {
+  "file": {
+   "window": [
+    1440,
+    900
+   ],
+   "base": "file",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "view": "pass",
+    "pause": "pass",
+    "stop": "pass",
+    "swap": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass",
+    "items": "pass",
+    "hook": "pass",
+    "layout": "pass"
+   },
+   "problems": [],
+   "taps": 52,
+   "screenshots": [
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/01-hook-default.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/02-job-15.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/03-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/04-live.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/05-paused.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/06-report-15.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/07-job-50.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/08-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/09-swap.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/10-live.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/11-report-50.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/12-job-cryo2.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/13-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/14-live.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/15-live-look-after-place.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/16-paused.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/17-report-cryo2.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/18-job-bottle250.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/19-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/20-swap.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/file/21-report-bottle250.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 900,
+     "s": 1.125,
+     "sw": 1440,
+     "sh": 900,
+     "ok": true
+    },
+    "started_without_stream": true,
+    "contrast_scan": [
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "light",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "dark",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "paused",
+      "scheme": "light",
+      "texts": 68,
+      "low": []
+     },
+     {
+      "screen": "paused",
+      "scheme": "dark",
+      "texts": 68,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 76,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 76,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 56,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 56,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 59,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 59,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "light",
+      "texts": 60,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "dark",
+      "texts": 60,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 181,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 181,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 63,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 63,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 63,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 63,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "light",
+      "texts": 67,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "dark",
+      "texts": 67,
+      "low": []
+     },
+     {
+      "screen": "paused",
+      "scheme": "light",
+      "texts": 70,
+      "low": []
+     },
+     {
+      "screen": "paused",
+      "scheme": "dark",
+      "texts": 70,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 55,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 55,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 122,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 122,
+      "low": []
+     }
+    ],
+    "dialog_contrast": [
+     {
+      "scheme": "light",
+      "min": 11.97
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 11.97
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     }
+    ],
+    "report_contrast": [
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     }
+    ],
+    "resources": 13
+   }
+  },
+  "web": {
+   "window": [
+    390,
+    844
+   ],
+   "base": "static web folder",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "view": "pass",
+    "pause": "pass",
+    "stop": "pass",
+    "swap": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass",
+    "items": "pass",
+    "hook": "pass",
+    "layout": "pass"
+   },
+   "problems": [],
+   "taps": 32,
+   "screenshots": [
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/01-hook-default.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/02-job-50.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/03-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/04-swap.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/05-report-50.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/06-job-15.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/07-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/08-live.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/09-view-turned.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/10-report-15.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/11-job-bottle100.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/12-check.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/13-live-look-after-place.png",
+    ".worktrees/coord/benchmark/runs/20261222-0334-T054/browser/web/14-report-bottle100.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 300,
+     "w": 390,
+     "h": 243.75,
+     "s": 0.3046875,
+     "sw": 390,
+     "sh": 844,
+     "ok": true
+    },
+    "started_without_stream": true,
+    "contrast_scan": [
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 56,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 56,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 59,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 59,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 61,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 61,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 62,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "light",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "live",
+      "scheme": "dark",
+      "texts": 66,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 181,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 181,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "light",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "job",
+      "scheme": "dark",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "light",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "check",
+      "scheme": "dark",
+      "texts": 52,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "light",
+      "texts": 84,
+      "low": []
+     },
+     {
+      "screen": "report",
+      "scheme": "dark",
+      "texts": 84,
+      "low": []
+     }
+    ],
+    "report_contrast": [
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     },
+     {
+      "scheme": "light",
+      "min": 17.92
+     },
+     {
+      "scheme": "dark",
+      "min": 14.11
+     }
+    ],
+    "resources": 26
+   }
+  }
+ },
+ "wall_s_indicative": 203.5,
+ "all_pass": true
+}

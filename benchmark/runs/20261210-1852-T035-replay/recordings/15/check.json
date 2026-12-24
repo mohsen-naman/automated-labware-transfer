@@ -1,0 +1,229 @@
+{
+ "phase": "job",
+ "question": {
+  "id": 1,
+  "kind": "ready",
+  "message": null,
+  "buttons": [
+   "start",
+   "back"
+  ],
+  "check": {
+   "phase": "rest",
+   "t_job_s": 0.0,
+   "wall": "10:00:00",
+   "result": "pass",
+   "items": [
+    {
+     "name": "racks",
+     "result": "pass",
+     "detail": "Source 15 mL and Destination 15 mL found in their places",
+     "phase": "rest"
+    },
+    {
+     "name": "tube_size",
+     "result": "pass",
+     "detail": "24 caps measured: all 15 mL",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "tubes_to_move",
+     "result": "pass",
+     "detail": "24 of 24 chosen slots hold a tube",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "destination_slots",
+     "result": "pass",
+     "detail": "24 of 24 free",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "gripper",
+     "result": "pass",
+     "detail": "open, 85 mm",
+     "phase": "rest"
+    },
+    {
+     "name": "arm",
+     "result": "pass",
+     "detail": "at its resting pose",
+     "phase": "rest"
+    }
+   ]
+  }
+ },
+ "state": "checking",
+ "job": {
+  "format": "tube-transfer-job/1",
+  "job_id": "J-DEMO-15",
+  "created": "2026-12-10T10:00:00",
+  "tube_size_ml": 15,
+  "from_rack": "r15_src",
+  "to_rack": "r15_dst",
+  "tubes": "all",
+  "slot_map": "same",
+  "order": "rows",
+  "loads": 1,
+  "operator": "Demo"
+ },
+ "src": "r15_src",
+ "dst": "r15_dst",
+ "racks": {
+  "src": {
+   "A1": "full",
+   "A2": "full",
+   "A3": "full",
+   "A4": "full",
+   "A5": "full",
+   "A6": "full",
+   "B1": "full",
+   "B2": "full",
+   "B3": "full",
+   "B4": "full",
+   "B5": "full",
+   "B6": "full",
+   "C1": "full",
+   "C2": "full",
+   "C3": "full",
+   "C4": "full",
+   "C5": "full",
+   "C6": "full",
+   "D1": "full",
+   "D2": "full",
+   "D3": "full",
+   "D4": "full",
+   "D5": "full",
+   "D6": "full"
+  },
+  "dst": {
+   "A1": "empty",
+   "A2": "empty",
+   "A3": "empty",
+   "A4": "empty",
+   "A5": "empty",
+   "A6": "empty",
+   "B1": "empty",
+   "B2": "empty",
+   "B3": "empty",
+   "B4": "empty",
+   "B5": "empty",
+   "B6": "empty",
+   "C1": "empty",
+   "C2": "empty",
+   "C3": "empty",
+   "C4": "empty",
+   "C5": "empty",
+   "C6": "empty",
+   "D1": "empty",
+   "D2": "empty",
+   "D3": "empty",
+   "D4": "empty",
+   "D5": "empty",
+   "D6": "empty"
+  },
+  "marks": {
+   "src": {},
+   "dst": {}
+  },
+  "chosen": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6",
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6"
+  ]
+ },
+ "current": null,
+ "progress": {
+  "done": 0,
+  "moved": 0,
+  "total": 24,
+  "load": 1,
+  "loads": 1
+ },
+ "clock": "10:00:00",
+ "t_job_s": 0.0,
+ "working_s": 0.0,
+ "waited_s": 0.0,
+ "left": {
+  "s": 127.2,
+  "min": 2,
+  "finish": "10:02",
+  "mean_s": 5.3,
+  "from": "nominal",
+  "tubes": 24
+ },
+ "messages": [],
+ "prechecks": [
+  {
+   "phase": "rest",
+   "t_job_s": 0.0,
+   "wall": "10:00:00",
+   "result": "pass",
+   "items": [
+    {
+     "name": "racks",
+     "result": "pass",
+     "detail": "Source 15 mL and Destination 15 mL found in their places",
+     "phase": "rest"
+    },
+    {
+     "name": "tube_size",
+     "result": "pass",
+     "detail": "24 caps measured: all 15 mL",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "tubes_to_move",
+     "result": "pass",
+     "detail": "24 of 24 chosen slots hold a tube",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "destination_slots",
+     "result": "pass",
+     "detail": "24 of 24 free",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "gripper",
+     "result": "pass",
+     "detail": "open, 85 mm",
+     "phase": "rest"
+    },
+    {
+     "name": "arm",
+     "result": "pass",
+     "detail": "at its resting pose",
+     "phase": "rest"
+    }
+   ]
+  }
+ ]
+}

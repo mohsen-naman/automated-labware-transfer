@@ -1,0 +1,8 @@
+# T027, run by the ALT Coordinator in .worktrees/coord on branch coord/T027 (from main 72ccf1d)
+# Line written by step 2 of the task file:
+t014_render_compare.py benchmark/runs/20261210-0110-T027 --clips v2_missing,v2_slip_lift,v2_slip_carry,v2_moved,v2_dne [--check-only]
+
+# Exact commands run (output redirected to the logs instead of tee; same output):
+.venv/bin/python tools/t014_render_compare.py benchmark/runs/20261210-0110-T027 --clips v2_missing,v2_slip_lift,v2_slip_carry,v2_moved,v2_dne --check-only > benchmark/runs/20261210-0110-T027/check_log.txt 2>&1
+.venv/bin/python tools/t014_render_compare.py benchmark/runs/20261210-0110-T027 --clips v2_missing,v2_slip_lift,v2_slip_carry,v2_moved,v2_dne > benchmark/runs/20261210-0110-T027/render_log.txt 2>&1
+# Render: started 01:14:00, ended 02:59:01 on 10 Dec 2026, exit 0

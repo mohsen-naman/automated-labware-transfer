@@ -1,0 +1,223 @@
+{
+  "build": {
+    "ok": true,
+    "value": {
+      "nq": 266,
+      "nv": 230,
+      "nu": 7,
+      "nbody": 65,
+      "ngeom": 284,
+      "tubes": 36,
+      "compile_s": 0.264,
+      "timestep_s": 0.001,
+      "steps_per_s": 3919,
+      "realtime_factor": 3.9
+    },
+    "seconds": 0.39
+  },
+  "settle": {
+    "ok": true,
+    "value": {
+      "max_xy_drift_mm": 0.0,
+      "worst_tube": "tube_r15_src_2_0",
+      "max_tilt_deg": 0.01,
+      "tubes_tilted_over_5deg": 0
+    },
+    "seconds": 0.26
+  },
+  "renders": {
+    "ok": true,
+    "value": [
+      "camera_overview.png",
+      "camera_front.png",
+      "camera_top.png"
+    ],
+    "seconds": 0.43
+  },
+  "reach": {
+    "ok": true,
+    "value": {
+      "r15_src": {
+        "reachable": 24,
+        "slots": 24,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.087,
+        "worst_rot_err": 1e-05
+      },
+      "r15_dst": {
+        "reachable": 24,
+        "slots": 24,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.096,
+        "worst_rot_err": 0.00033
+      },
+      "r15_aux": {
+        "reachable": 24,
+        "slots": 24,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.099,
+        "worst_rot_err": 0.00025
+      },
+      "r50_src": {
+        "reachable": 12,
+        "slots": 12,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.09,
+        "worst_rot_err": 0.0
+      },
+      "r50_dst": {
+        "reachable": 12,
+        "slots": 12,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.086,
+        "worst_rot_err": 1e-05
+      },
+      "r50_aux": {
+        "reachable": 12,
+        "slots": 12,
+        "unreachable_slots": [],
+        "worst_pos_err_mm": 0.06,
+        "worst_rot_err": 0.00093
+      }
+    },
+    "seconds": 1.31
+  },
+  "gripper_calibration": {
+    "ok": true,
+    "value": [
+      {
+        "ctrl": 0,
+        "inner_gap_mm": 85.14
+      },
+      {
+        "ctrl": 25,
+        "inner_gap_mm": 77.82
+      },
+      {
+        "ctrl": 50,
+        "inner_gap_mm": 70.11
+      },
+      {
+        "ctrl": 75,
+        "inner_gap_mm": 62.03
+      },
+      {
+        "ctrl": 100,
+        "inner_gap_mm": 53.64
+      },
+      {
+        "ctrl": 125,
+        "inner_gap_mm": 44.98
+      },
+      {
+        "ctrl": 150,
+        "inner_gap_mm": 36.11
+      },
+      {
+        "ctrl": 175,
+        "inner_gap_mm": 27.06
+      },
+      {
+        "ctrl": 200,
+        "inner_gap_mm": 17.89
+      },
+      {
+        "ctrl": 225,
+        "inner_gap_mm": 8.66
+      },
+      {
+        "ctrl": 250,
+        "inner_gap_mm": 0.5
+      }
+    ],
+    "seconds": 1.72
+  },
+  "grasp_15ml_full": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r15_src_1_2",
+      "fill": 1.0,
+      "open_ctrl": 175.2,
+      "rise_mm": -0.0,
+      "slip_mm": 20.29,
+      "tilt_deg": 0.0,
+      "max_neighbour_move_mm": 18.27,
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 2114,
+      "first": [
+        "forearm_link",
+        "r15_src",
+        0.501
+      ],
+      "pass": 0.0,
+      "image": "grasp_15ml_full.png"
+    },
+    "seconds": 1.74
+  },
+  "grasp_15ml_empty": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r15_src_1_3",
+      "fill": 0.0,
+      "open_ctrl": 175.2,
+      "rise_mm": 0.0,
+      "slip_mm": 8.78,
+      "tilt_deg": 0.01,
+      "max_neighbour_move_mm": 10.44,
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 2163,
+      "first": [
+        "forearm_link",
+        "r15_src",
+        0.501
+      ],
+      "pass": 0.0,
+      "image": "grasp_15ml_empty.png"
+    },
+    "seconds": 1.85
+  },
+  "grasp_50ml_full": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r50_src_1_1",
+      "fill": 1.0,
+      "open_ctrl": 139.0,
+      "rise_mm": -0.0,
+      "slip_mm": 16.08,
+      "tilt_deg": 19.15,
+      "max_neighbour_move_mm": 44.38,
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 2700,
+      "first": [
+        "upper_arm_link",
+        "tube_r50_src_0_3",
+        0.501
+      ],
+      "pass": 0.0,
+      "image": "grasp_50ml_full.png"
+    },
+    "seconds": 2.44
+  },
+  "grasp_50ml_empty": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r50_src_1_2",
+      "fill": 0.0,
+      "open_ctrl": 139.0,
+      "rise_mm": 0.3,
+      "slip_mm": 6.83,
+      "tilt_deg": 41.53,
+      "max_neighbour_move_mm": 157.61,
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 2700,
+      "first": [
+        "upper_arm_link",
+        "tube_r50_src_0_3",
+        0.501
+      ],
+      "pass": 0.0,
+      "image": "grasp_50ml_empty.png"
+    },
+    "seconds": 2.49
+  }
+}

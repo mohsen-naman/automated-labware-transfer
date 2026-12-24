@@ -1,0 +1,7 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-20261222-033454,1,1,15,Source 15 mL,A1,Destination 15 mL,A1,Destination 15 mL,A1,moved,3.2,5.4,,,"placed, corrected"
+J-20261222-033454,2,1,15,Source 15 mL,A2,Destination 15 mL,A2,Destination 15 mL,A2,moved,8.6,5.0,,,"placed, corrected"
+J-20261222-033454,3,1,15,Source 15 mL,B3,Destination 15 mL,B3,Destination 15 mL,B3,moved,13.6,4.9,,,"placed, corrected"
+J-20261222-033454,4,1,15,Source 15 mL,B5,Destination 15 mL,B5,Source 15 mL,B5,not moved,26.6,0.0,,Job stopped before this tube.,
+J-20261222-033454,5,1,15,Source 15 mL,C2,Destination 15 mL,C2,Source 15 mL,C2,not moved,26.6,0.0,,Job stopped before this tube.,
+J-20261222-033454,6,1,15,Source 15 mL,D4,Destination 15 mL,D4,Source 15 mL,D4,not moved,26.6,0.0,,Job stopped before this tube.,

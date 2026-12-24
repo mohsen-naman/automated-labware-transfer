@@ -1,0 +1,49 @@
+{
+ "clip": "v2_moved",
+ "file": "v2_moved.mp4",
+ "sha256": "c6c2ee9eeb77f33a5d419052de88ae19393de23b3aa400219c81cd1d77c94c98",
+ "bytes": 2538045,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "r50_dst turned 90 degrees after 8 of 12 placements (V2 moved 13): found again, the next tubes placed in its new position.",
+ "sides": [
+  {
+   "label": "checks off: replayed and checked, not shown (D55)",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "moved",
+   "case": 13,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed with correction",
+    "actions": null,
+    "seat_xy_err_mm": 1.12,
+    "max_neighbour_move_mm": null,
+    "robot_contact_steps": null
+   }
+  },
+  {
+   "label": "full system: shown",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "moved",
+   "case": 13,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed with correction",
+    "actions": null,
+    "seat_xy_err_mm": 1.12,
+    "max_neighbour_move_mm": null,
+    "robot_contact_steps": null
+   }
+  }
+ ]
+}

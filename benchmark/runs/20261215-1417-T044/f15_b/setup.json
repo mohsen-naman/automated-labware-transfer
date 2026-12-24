@@ -1,0 +1,19 @@
+{
+ "mode": "d455",
+ "split": "test",
+ "seed_base": 38000000,
+ "range": [
+  67,
+  133
+ ],
+ "frames_per_camera": 1,
+ "v4_checkpoint": ".worktrees/coord/supervisor/agent_id_model.pt",
+ "v4_sha256": "51ce2b961a3799e7eb8261146665be3a5e88fa8a276be7b95c7877d92ce0b71b",
+ "v5_checkpoint": ".worktrees/coord/supervisor/agent_id_v5_model.pt",
+ "v5_sha256": "fde76fc2b3aa983662b51fc5be7ba90281d2705e850ae417c55167f9d7721b76",
+ "torch_threads": 1,
+ "input": "k1",
+ "full": [
+  "rack15"
+ ]
+}

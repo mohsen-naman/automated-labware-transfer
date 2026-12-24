@@ -1,0 +1,8 @@
+[ok] hero: 36 of 36 transfers placed and seated; 56.7 s of video, 8.0 MB, wall 241.6 s
+[ok] spare_slot: placed in spare slot; 15.0 s of video, 1.7 MB, wall 24.8 s
+[ok] slip_regrasp: placed after put_back and regrasp; 14.2 s of video, 1.6 MB, wall 23.0 s
+[ok] shifted_rack: placed with correction; 8.9 s of video, 1.0 MB, wall 13.7 s
+
+4/4 clips rendered
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

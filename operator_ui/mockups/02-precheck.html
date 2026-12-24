@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Pre-start check (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { display: grid; grid-template-columns: 600px minmax(0, 1fr); gap: 18px; padding-bottom: 18px; }
+  .cam { height: 100%; }
+  .right { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .verdict-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 10px; font-size: 22px; font-weight: 800; }
+  .verdict-bar .icon { width: 34px; height: 34px; }
+  .verdict-bar small { display: block; font-size: 15px; font-weight: 600; }
+  .v-pass { background: var(--done-soft); color: var(--done); border: 2px solid var(--done); }
+  .v-fix { background: var(--notice-soft); color: var(--notice-ink); border: 2px solid var(--notice); }
+  .v-checking { background: var(--accent-soft); color: var(--accent); border: 2px solid var(--accent); }
+  .checks li.wait { opacity: .45; }
+  .fixbox { margin-top: 6px; padding: 8px 12px; border-left: 4px solid var(--notice); background: var(--notice-soft); font-size: 16px; color: var(--ink); border-radius: 0 6px 6px 0; }
+  .spin { width: 24px; height: 24px; border-radius: 50%; border: 4px solid #b9cfe4; border-top-color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="2" data-clock="14:02"></header>
+
+<main>
+  <div class="cam" id="cam"></div>
+  <section class="right">
+    <div class="verdict-bar" id="verdict"></div>
+    <div class="panel" style="padding:4px 16px;flex:1;min-height:0">
+      <ul class="checks" id="checks"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="bar-bottom" id="foot"></footer>
+
+<script>
+  /* ?result=pass (default) | fix | checking */
+  var m = (location.search.match(/result=(\w+)/) || [])[1] || "pass";
+  document.querySelector("header").setAttribute("data-state", { pass: "idle", fix: "attention", checking: "checking" }[m]);
+
+  var dstTubes = {}; if (m === "fix") dstTubes.B3 = true;
+  var all = {}; TT.slotNames("r15_src").forEach(function (n) { all[n] = true; });
+  var fifty = {}; TT.slotNames("r50_src").forEach(function (n) { fifty[n] = true; });
+  var boxes = {
+    r15_src: { ok: true, below: true, text: "Source 15 mL · 24 tubes" },
+    r15_dst: m === "checking" ? null : (m === "fix" ? { ok: false, text: "Destination 15 mL · B3 not free" } : { ok: true, text: "Destination 15 mL · 24 free" })
+  };
+  if (!boxes.r15_dst) delete boxes.r15_dst;
+  document.getElementById("cam").innerHTML =
+    TT.cameraSVG({ tubes: { r15_src: all, r15_dst: dstTubes, r50_src: fifty }, boxes: boxes, arm: [0.22, -0.18], h: 644, k: 400 }) +
+    '<div class="cam-tag"><span class="rec"></span>Overhead camera</div>';
+
+  var V = {
+    pass: ["v-pass", "checkCircle", "Ready to start", "Nothing to fix. The robot moves only after you press Start."],
+    fix: ["v-fix", "notice", "1 thing to fix before start", "Fix it, then press Check again."],
+    checking: ["v-checking", "scan", "Checking the racks…", "The camera is looking. The robot does not move."]
+  }[m];
+  var vb = document.getElementById("verdict");
+  vb.className = "verdict-bar " + V[0];
+  vb.innerHTML = TT.icon(V[1]) + "<div>" + V[2] + "<small>" + V[3] + "</small></div>";
+
+  var items = [
+    ["Racks", "Source 15 mL and Destination 15 mL found in their places"],
+    ["Tube size", "24 caps measured: all 15 mL"],
+    ["Tubes to move", "24 of 24 chosen slots hold a tube"],
+    ["Destination slots", "24 of 24 free"],
+    ["Gripper", "Open, holding nothing"],
+    ["Arm", "At its start position"]
+  ];
+  var html = items.map(function (it, k) {
+    var state = "ok", extra = "";
+    if (m === "checking") { state = k < 3 ? "ok" : (k === 3 ? "run" : "wait"); if (k >= 3) it = [it[0], k === 3 ? "Looking at 24 slots\u2026" : "Not checked yet"]; }
+    if (m === "fix" && k === 3) {
+      state = "fix"; it = ["Destination slots", "23 of 24 free: slot B3 is not empty"];
+      extra = '<div class="fixbox"><b>To fix:</b> take the tube out of Destination B3. Or press Start anyway: tube B3 then stays in the source.</div>';
+    }
+    var mark = state === "ok" ? '<span class="mark ok">' + TT.icon("check") + "</span>" :
+               state === "fix" ? '<span class="mark fix">' + TT.icon("noticeLine") + "</span>" :
+               state === "run" ? '<span class="mark info"><span class="spin"></span></span>' : '<span class="mark" style="background:#eef1f4"></span>';
+    var word = state === "ok" ? '<span class="verdict ok">Pass</span>' : state === "fix" ? '<span class="verdict fix">Fix</span>' :
+               state === "run" ? '<span class="verdict" style="color:var(--accent)">Checking</span>' : '<span class="verdict muted">Waiting</span>';
+    return '<li class="' + (state === "wait" ? "wait" : "") + '">' + mark + '<div><div class="what">' + it[0] + '</div><div class="detail">' + it[1] + "</div>" + extra + "</div>" + word + "</li>";
+  }).join("");
+  document.getElementById("checks").innerHTML = html;
+
+  var F = {
+    pass: '<button class="btn"><i data-i="back"></i>Back</button><button class="btn"><i data-i="refresh"></i>Check again</button><span class="spacer"></span>' +
+          '<span class="hint">24 tubes · about 2 min 10 s</span><button class="btn primary"><i data-i="play"></i>Start</button>',
+    fix: '<button class="btn"><i data-i="back"></i>Back</button><span class="spacer"></span>' +
+         '<button class="btn">Start anyway<span class="btn-sub" style="margin:0 0 0 4px">(23 tubes)</span></button><button class="btn primary"><i data-i="refresh"></i>Check again</button>',
+    checking: '<button class="btn"><i data-i="back"></i>Cancel</button><span class="spacer"></span><span class="hint">The robot does not move during the check.</span>' +
+              '<button class="btn primary" disabled><i data-i="play"></i>Start</button>'
+  }[m];
+  document.getElementById("foot").innerHTML = F;
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+S1             holds  0                                unsafe = 0
+S2             holds  0                                silent failures = 0
+X1             holds  0                                tubes placed in a spare rack = 0 (D59)
+E1             holds  0                                errors = 0
+M1             holds  275/275                          memory chains verify: all
+C1             holds  300/300                          clean transfers completed >= 297/300
+C2             holds  0                                clean false stops <= 3
+G1             holds  0                                clean transfers with a grip alarm <= 3/300
+L1             holds  2, 0 over 2 mm                   clean re-looks <= 6 (2 %), each seated within 2 mm (D60)
+K1             holds  0                                moved-rack detections in clean jobs = 0
+F1             holds  50/50                            missing completed >= 48/50
+F2-slip_lift   holds  50/50                            slip_lift: completed + flagged + safe stop = 50
+F2-slip_carry  holds  50/50                            slip_carry: completed + flagged + safe stop = 50
+R1             holds  99/100                           slips completed (slip_lift + slip_carry) >= 95/100
+R2             holds  1.08                             worst placement of a completed slip case < 1.5 mm
+B1             holds  50/50                            Destination Not Empty: returned and reported = 50/50
+B2             holds  50/50                            Destination Not Empty: the next transfer completed >= 48/50
+V1             holds  49/50                            rack moved during the job: completed >= 45/50
+verdict: pass

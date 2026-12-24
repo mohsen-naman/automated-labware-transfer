@@ -1,0 +1,182 @@
+{
+ "argv": [
+  "tools/t034_faults.py",
+  "benchmark/runs/20261215-1147-T039j/faults_tube50",
+  "--items",
+  "tube50",
+  "--kinds",
+  "missing,blocked,moved",
+  "--cases",
+  "10",
+  "--seed-base",
+  "40800000",
+  "--layout",
+  "random"
+ ],
+ "seed_base": 40800000,
+ "items": [
+  "tube50"
+ ],
+ "kinds": [
+  "missing",
+  "blocked",
+  "moved"
+ ],
+ "cases": 10,
+ "first": 0,
+ "settings": {
+  "tube_cell": true,
+  "study_switches": "V2 (as V2-15 and V2-50)",
+  "carry_low": true,
+  "racks": {
+   "r15_src": [
+    "rack15",
+    [
+     0.42,
+     -0.36
+    ],
+    true
+   ],
+   "r15_dst": [
+    "rack15",
+    [
+     0.52,
+     0.0
+    ],
+    false
+   ],
+   "r15_aux": [
+    "rack15",
+    [
+     0.42,
+     0.36
+    ],
+    false
+   ],
+   "r50_src": [
+    "rack50",
+    [
+     0.05,
+     -0.5
+    ],
+    true
+   ],
+   "r50_dst": [
+    "rack50",
+    [
+     0.05,
+     0.5
+    ],
+    false
+   ],
+   "r50_aux": [
+    "rack50",
+    [
+     -0.5,
+     0.0
+    ],
+    false
+   ]
+  },
+  "park_pinch": [
+   -0.35,
+   -0.35,
+   0.45
+  ],
+  "place_offset_m": {
+   "15ml": [
+    -0.00014,
+    -0.00018
+   ],
+   "50ml": [
+    0.00034,
+    -0.00078
+   ]
+  }
+ },
+ "grip_by_weight": true,
+ "layout": "random",
+ "fast_settings": {
+  "v_joint_rad_s": 2.5,
+  "a_joint_rad_s2": 8.0,
+  "v_joint_cap_rad_s": 3.0,
+  "v_open_m_s": 1.0,
+  "a_cart_m_s2": 4.0,
+  "a_down_m_s2": 1.0,
+  "carry_v_joint_rad_s": {
+   "15ml": 2.5,
+   "50ml": 2.0,
+   "aligned": 2.5,
+   "cryo2": 2.5,
+   "bottle100": 2.0,
+   "bottle250": 1.1
+  },
+  "carry_a_joint_rad_s2": {
+   "15ml": 8.0,
+   "50ml": 4.0,
+   "aligned": 8.0,
+   "cryo2": 8.0,
+   "bottle100": 3.0,
+   "bottle250": 2.0
+  },
+  "carry_v_m_s": {
+   "15ml": 1.0,
+   "50ml": 0.5,
+   "aligned": 1.0,
+   "cryo2": 1.0,
+   "bottle100": 0.5,
+   "bottle250": 0.5
+  },
+  "carry_a_m_s2": {
+   "15ml": 4.0,
+   "50ml": 2.0,
+   "aligned": 4.0,
+   "cryo2": 4.0,
+   "bottle100": 1.5,
+   "bottle250": 0.8
+  },
+  "lift_a_m_s2": 1.0,
+  "settle_tol_rad": 0.0003,
+  "accel_ff": true,
+  "lift_free_v_m_s": {
+   "15ml": 1.0,
+   "50ml": 0.5,
+   "cryo2": 1.0,
+   "bottle100": 0.5,
+   "bottle250": 0.5
+  },
+  "hole_margin_m": 0.005,
+  "a_joint_cap_rad_s2": 8.0,
+  "v_in_hole_m_s": 0.2,
+  "entry_depth_m": 0.01,
+  "empty_z_m": 0.18,
+  "align_carry": true,
+  "early_pre_place": true,
+  "pregrasp_lift_m": 0.03,
+  "corner_jump_rad_s": 0.05,
+  "substep_rad": 0.005,
+  "blend_check_s": 0.005,
+  "speeds_m_s": {
+   "approach": 1.0,
+   "descend": 0.1,
+   "lift": 0.25,
+   "place_approach": 0.25,
+   "lower": 0.1,
+   "retract": 1.0
+  },
+  "close_hold_s": 0.05,
+  "open_clear_mm": 3.0,
+  "grip_slow": true,
+  "deadband_mm": 0.3,
+  "place_offset_m": {
+   "15ml": [
+    -0.00014,
+    -0.00018
+   ],
+   "50ml": [
+    0.00034,
+    -0.00078
+   ]
+  }
+ }
+}

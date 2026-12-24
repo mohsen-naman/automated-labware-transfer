@@ -1,0 +1,5 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-20261217-054843,1,1,2 mL cryovial,Source vial rack,A1,Destination vial rack,A1,Destination vial rack,A1,moved,seated,5.5,8.0,,,"placed, corrected"
+J-20261217-054843,2,1,2 mL cryovial,Source vial rack,A3,Destination vial rack,A3,Destination vial rack,A3,moved,seated,13.4,7.1,,,"placed, corrected"
+J-20261217-054843,3,1,2 mL cryovial,Source vial rack,C2,Destination vial rack,C2,Destination vial rack,C2,moved,seated,20.5,7.1,,,"placed, corrected"
+J-20261217-054843,4,1,2 mL cryovial,Source vial rack,C5,Destination vial rack,C5,Destination vial rack,C5,moved,seated,36.1,7.1,,,"placed, corrected"

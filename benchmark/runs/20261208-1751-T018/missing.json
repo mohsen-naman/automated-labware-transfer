@@ -1,0 +1,51 @@
+{
+ "clip": "missing",
+ "file": "missing.mp4",
+ "sha256": "d6301c67a074562d6eb1ea21ad29360918eb3e146dd6649cb19196c62fe4af22",
+ "bytes": 1172636,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL tube removed. Off: silent failure, 'placed' with no tube; on: source empty, skipped.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "missing",
+   "case": 1,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 782.64,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "missing",
+   "case": 1,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "skipped: source empty",
+    "actions": [
+     "skip"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

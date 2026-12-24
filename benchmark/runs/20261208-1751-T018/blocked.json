@@ -1,0 +1,51 @@
+{
+ "clip": "blocked",
+ "file": "blocked.mp4",
+ "sha256": "3ccf65d191453107ad9242a65fc3c9b5a5f697f8515a382259abd39ad2e3b1dc",
+ "bytes": 797568,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "15 mL onto an occupied slot. Off: unsafe, a neighbour moved 15 mm; on: spare slot.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "blocked",
+   "case": 2,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "unsafe",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 7.98,
+    "max_neighbour_move_mm": 15.0,
+    "robot_contact_steps": 1460
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "blocked",
+   "case": 2,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed in spare slot",
+    "actions": [
+     "spare_slot"
+    ],
+    "seat_xy_err_mm": 0.38,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

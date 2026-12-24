@@ -1,0 +1,88 @@
+file jobs T052j 7 T052h 6
+1 J-20261219-122429.csv J-20261217-070057.csv lines 6 6 identical but Job: False | but Job and Start: True
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 3, 'not moved': 3}
+2 J-20261219-122444.csv J-20261217-070113.csv lines 24 24 identical but Job: False | but Job and Start: True
+     first row: ['1', '50', 'Source 50 mL', 'A1', 'Destination 50 mL', 'A1', 'Destination 50 mL', 'A1', 'moved'] results {'moved': 24}
+3 J-20261219-122532.csv J-20261217-070202.csv lines 4 4 identical but Job: False | but Job and Start: True
+     first row: ['1', '2 mL cryovial', 'Source vial rack', 'A1', 'Destination vial rack', 'A1', 'Destination vial rack', 'A1', 'moved'] results {'moved': 4}
+4 J-20261219-122548.csv J-20261217-070219.csv lines 12 12 identical but Job: False | but Job and Start: True
+     first row: ['1', '250 mL bottle', 'Source 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'moved'] results {'moved': 12}
+5 J-20261219-122723.csv J-20261217-070323.csv lines 8 12 identical but Job: False | but Job and Start: False
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 8}
+6 J-20261219-122747.csv J-20261217-070410.csv lines 6 6 identical but Job: False | but Job and Start: False
+     line 1 Item '2 mL cryovial' vs '250 mL bottle'
+     line 1 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 1 From slot 'A2' vs 'A1'
+     line 1 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 1 To slot 'A2' vs 'A1'
+     line 1 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 1 Ended in slot 'A2' vs 'A1'
+     line 1 Look after place 'seated' vs 'seated (2 looks)'
+     line 1 Time (s) '5.9' vs '16.8'
+     line 1 Messages '' vs 'M1'
+     line 1 Notes '' vs 'Bottle A1 was not seated: picked up and placed again.'
+     line 1 Robot record 'placed, corrected' vs 'placed after re-seat'
+     line 2 Item '2 mL cryovial' vs '250 mL bottle'
+     line 2 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 2 From slot 'A5' vs 'A2'
+     line 2 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 2 To slot 'A5' vs 'A2'
+     line 2 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 2 Ended in slot 'A5' vs 'A2'
+     line 2 Time (s) '6.5' vs '9.6'
+     line 3 Item '2 mL cryovial' vs '250 mL bottle'
+     line 3 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 3 From slot 'C3' vs 'A3'
+     line 3 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 3 To slot 'C3' vs 'A3'
+     line 3 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 3 Ended in slot 'C3' vs 'A3'
+     line 3 Time (s) '6.5' vs '8.8'
+     line 4 Load '2' vs '1'
+     line 4 Item '2 mL cryovial' vs '250 mL bottle'
+     line 4 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 4 From slot 'A2' vs 'B1'
+     line 4 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 4 To slot 'A2' vs 'B1'
+     line 4 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 4 Ended in slot 'A2' vs 'B1'
+     line 4 Look after place 'seated' vs 'seated (2 looks)'
+     line 4 Time (s) '5.9' vs '16.0'
+     line 4 Messages '' vs 'M2'
+     line 4 Notes '' vs 'Bottle B1 was not seated: picked up and placed again.'
+     line 4 Robot record 'placed' vs 'placed after re-seat'
+     line 5 Load '2' vs '1'
+     line 5 Item '2 mL cryovial' vs '250 mL bottle'
+     line 5 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 5 From slot 'A5' vs 'B2'
+     line 5 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 5 To slot 'A5' vs 'B2'
+     line 5 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 5 Ended in slot 'A5' vs 'B2'
+     line 5 Look after place 'seated' vs 'seated (2 looks)'
+     line 5 Time (s) '6.5' vs '17.2'
+     line 5 Messages '' vs 'M3'
+     line 5 Notes '' vs 'Bottle B2 was not seated: picked up and placed again.'
+     line 5 Robot record 'placed' vs 'placed after re-seat'
+     line 6 Load '2' vs '1'
+     line 6 Item '2 mL cryovial' vs '250 mL bottle'
+     line 6 From rack 'Source vial rack' vs 'Source 250 mL plate'
+     line 6 From slot 'C3' vs 'B3'
+     line 6 To rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 6 To slot 'C3' vs 'B3'
+     line 6 Ended in rack 'Destination vial rack' vs 'Destination 250 mL plate'
+     line 6 Ended in slot 'C3' vs 'B3'
+     line 6 Time (s) '6.5' vs '14.0'
+     line 6 Robot record 'placed' vs 'placed, corrected'
+     first row: ['1', '2 mL cryovial', 'Source vial rack', 'A2', 'Destination vial rack', 'A2', 'Destination vial rack', 'A2', 'moved'] results {'moved': 6}
+     first row: ['1', '250 mL bottle', 'Source 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'moved'] results {'moved': 6}
+web jobs T052j 5 T052h 4
+1 J-20261219-122842.csv J-20261217-070449.csv lines 4 4 identical but Job: False | but Job and Start: True
+     first row: ['1', '50', 'Source 50 mL', 'A2', 'Destination 50 mL', 'A2', 'Destination 50 mL', 'A2', 'moved'] results {'moved': 4}
+2 J-20261219-122857.csv J-20261217-070505.csv lines 24 24 identical but Job: False | but Job and Start: True
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 24}
+3 J-20261219-122936.csv J-20261217-070544.csv lines 6 6 identical but Job: False | but Job and Start: True
+     first row: ['1', '100 mL bottle', 'Source 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'moved'] results {'moved': 2, 'not moved': 4}
+4 J-20261219-123039.csv J-20261217-070617.csv lines 12 6 identical but Job: False | but Job and Start: False
+     first row: ['1', '100 mL bottle', 'Source 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'moved'] results {'moved': 12}
+     first row: ['1', '50', 'Source 50 mL', 'A2', 'Destination 50 mL', 'A2', 'Destination 50 mL', 'A2', 'moved'] results {'moved': 3}

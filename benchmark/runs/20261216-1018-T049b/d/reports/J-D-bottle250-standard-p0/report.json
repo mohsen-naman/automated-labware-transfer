@@ -1,0 +1,476 @@
+{
+  "format": "tube-transfer-report/1",
+  "job": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-D-bottle250-standard-p0",
+    "created": "2026-12-16T10:45:39",
+    "item": "bottle250",
+    "from_rack": "b250_src",
+    "to_rack": "b250_dst",
+    "tubes": "all",
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 1,
+    "operator": "Check"
+  },
+  "item": {
+    "type": "bottle250",
+    "label": "250 mL bottle",
+    "word": "bottle",
+    "words": "bottles",
+    "holder": "plate"
+  },
+  "holders": {
+    "b250_src": {
+      "name": "Source 250 mL plate",
+      "naming": "letters"
+    },
+    "b250_dst": {
+      "name": "Destination 250 mL plate",
+      "naming": "letters"
+    }
+  },
+  "cell": "Cell 1",
+  "settings": "V2",
+  "started": "2026-12-16T10:45:41",
+  "finished": "2026-12-16T10:46:55.638",
+  "end": "done",
+  "precheck": [
+    {
+      "phase": "rest",
+      "t_job_s": 0.0,
+      "wall": "10:45:41",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+          "phase": "rest"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "0 caps measured: all 250 mL bottles",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "0 of 6 chosen slots hold a bottle",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "6 of 6 free",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "not_seen",
+          "result": "later",
+          "detail": "hidden by the arm, checked from the look pose after Start",
+          "slots": [
+            "A1",
+            "A2",
+            "A3",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "phase": "rest"
+        },
+        {
+          "name": "gripper",
+          "result": "pass",
+          "detail": "open, 85 mm",
+          "phase": "rest"
+        },
+        {
+          "name": "arm",
+          "result": "pass",
+          "detail": "at its resting pose",
+          "phase": "rest"
+        }
+      ]
+    },
+    {
+      "phase": "look",
+      "t_job_s": 2.795,
+      "wall": "10:45:43",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+          "phase": "look"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "6 caps measured: all 250 mL bottles",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "6 of 6 chosen slots hold a bottle",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "6 of 6 free",
+          "slots": [],
+          "phase": "look"
+        }
+      ]
+    }
+  ],
+  "swaps": [],
+  "summary": {
+    "planned": 6,
+    "moved": 6,
+    "not_moved": 0,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 0,
+    "info": 0,
+    "tube_time_s": 70.19,
+    "job_s": 74.638,
+    "working_s": 74.573,
+    "waited_s": 0.065
+  },
+  "tubes": [
+    {
+      "line": 1,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "A1"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "A1"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "A1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 2.79,
+      "cell_time_s": 11.71,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "A1"
+          ],
+          "robot_cycle_s": 11.707,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": true
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "A2"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "A2"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "A2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 14.5,
+      "cell_time_s": 11.6,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "A2"
+          ],
+          "robot_cycle_s": 11.596,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "A3"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "A3"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "A3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 26.1,
+      "cell_time_s": 10.8,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "A3"
+          ],
+          "robot_cycle_s": 10.799,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "B1"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "B1"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "B1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 36.9,
+      "cell_time_s": 13.14,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "B1"
+          ],
+          "robot_cycle_s": 13.136,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": true
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "B2"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "B2"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "B2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 50.03,
+      "cell_time_s": 11.5,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "B2"
+          ],
+          "robot_cycle_s": 11.498,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "load": 1,
+      "from": {
+        "rack": "b250_src",
+        "slot": "B3"
+      },
+      "to": {
+        "rack": "b250_dst",
+        "slot": "B3"
+      },
+      "final": {
+        "rack": "b250_dst",
+        "slot": "B3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 61.53,
+      "cell_time_s": 11.45,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "b250_dst",
+            "B3"
+          ],
+          "robot_cycle_s": 11.452,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    }
+  ],
+  "messages": [],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "10:45:41",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 0.065,
+      "wall": "10:45:41",
+      "state": "running"
+    },
+    {
+      "t_job_s": 2.795,
+      "wall": "10:45:43",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 2.795,
+      "wall": "10:45:43",
+      "state": "running"
+    },
+    {
+      "t_job_s": 14.702,
+      "wall": "10:45:55",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "A1",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 26.298,
+      "wall": "10:46:07",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "A2",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 37.097,
+      "wall": "10:46:18",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "A3",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 50.233,
+      "wall": "10:46:31",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "B1",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 61.731,
+      "wall": "10:46:42",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "B2",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 73.183,
+      "wall": "10:46:54",
+      "robot": "look after place",
+      "rack": "b250_dst",
+      "slot": "B3",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 74.638,
+      "wall": "10:46:55",
+      "state": "done"
+    }
+  ],
+  "final_error": null,
+  "development": null
+}

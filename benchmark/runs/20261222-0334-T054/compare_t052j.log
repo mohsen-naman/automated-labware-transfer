@@ -1,0 +1,21 @@
+file jobs T054 4 T052j 7
+1 J-20261222-033454.csv J-20261219-122429.csv lines 6 6 identical but Job: False | but Job and Start: True
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 3, 'not moved': 3}
+2 J-20261222-033509.csv J-20261219-122444.csv lines 24 24 identical but Job: False | but Job and Start: True
+     first row: ['1', '50', 'Source 50 mL', 'A1', 'Destination 50 mL', 'A1', 'Destination 50 mL', 'A1', 'moved'] results {'moved': 24}
+3 J-20261222-033557.csv J-20261219-122532.csv lines 4 4 identical but Job: False | but Job and Start: True
+     first row: ['1', '2 mL cryovial', 'Source vial rack', 'A1', 'Destination vial rack', 'A1', 'Destination vial rack', 'A1', 'moved'] results {'moved': 4}
+4 J-20261222-033613.csv J-20261219-122548.csv lines 12 12 identical but Job: False | but Job and Start: True
+     first row: ['1', '250 mL bottle', 'Source 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'moved'] results {'moved': 12}
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 8}
+     first row: ['1', '2 mL cryovial', 'Source vial rack', 'A2', 'Destination vial rack', 'A2', 'Destination vial rack', 'A2', 'moved'] results {'moved': 6}
+     first row: ['1', '250 mL bottle', 'Source 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'Destination 250 mL plate', 'A1', 'moved'] results {'moved': 6}
+web jobs T054 3 T052j 5
+1 J-20261222-033703.csv J-20261219-122842.csv lines 4 4 identical but Job: False | but Job and Start: True
+     first row: ['1', '50', 'Source 50 mL', 'A2', 'Destination 50 mL', 'A2', 'Destination 50 mL', 'A2', 'moved'] results {'moved': 4}
+2 J-20261222-033718.csv J-20261219-122857.csv lines 24 24 identical but Job: False | but Job and Start: True
+     first row: ['1', '15', 'Source 15 mL', 'A1', 'Destination 15 mL', 'A1', 'Destination 15 mL', 'A1', 'moved'] results {'moved': 24}
+3 J-20261222-033756.csv J-20261219-122936.csv lines 6 6 identical but Job: False | but Job and Start: True
+     first row: ['1', '100 mL bottle', 'Source 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'moved'] results {'moved': 2, 'not moved': 4}
+     first row: ['1', '100 mL bottle', 'Source 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'Destination 100 mL plate', 'A1', 'moved'] results {'moved': 12}
+     first row: ['1', '50', 'Source 50 mL', 'A2', 'Destination 50 mL', 'A2', 'Destination 50 mL', 'A2', 'moved'] results {'moved': 3}

@@ -1,0 +1,17 @@
+{
+ "format": "labware-layout/1",
+ "name": "Bad: off the spots",
+ "cell": "items",
+ "holders": {
+  "c2_src": "built-in",
+  "c2_dst": "built-in",
+  "b100_src": "built-in",
+  "b100_dst": [
+   0.4,
+   -0.36
+  ],
+  "b250_src": "built-in",
+  "b250_dst": "built-in"
+ },
+ "saved": "2026-12-16T10:42:12"
+}

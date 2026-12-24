@@ -1,0 +1,15 @@
+{
+ "clip": "cryo2_blocked",
+ "file": "cryo2_blocked.mp4",
+ "sha256": "410a540460caf8b64ecd394ef26af4b8cfed6ec6a94684c59bd8548ce776e10c",
+ "bytes": 3601506,
+ "evidence": "rendered media from a replayed simulation run (D49)",
+ "what": "the 2 mL cryovial's destination slot is already taken: the camera sees it before the carry, the robot returns the 2 mL cryovial to its own slot, notifies the operator and places the next one",
+ "run": ".worktrees/coord-b/benchmark/runs/20261214-1211-T039e/faults_cryo2",
+ "item": "cryo2",
+ "kind": "blocked",
+ "case": 0,
+ "seed_base": 39900000,
+ "replay_check": "matched",
+ "setup_check": "matched"
+}

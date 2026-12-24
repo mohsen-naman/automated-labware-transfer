@@ -1,0 +1,99 @@
+[
+ {
+  "run": ".worktrees/coord-b/benchmark/runs/20261211-1339-T039c/faults_bottle250",
+  "item": "bottle250",
+  "kind": "moved",
+  "index": 0,
+  "seed_base": 39600000,
+  "chosen": "the run's first moved case of class completed, every item placed and seated",
+  "check": {
+   "status": "matched",
+   "diffs": {},
+   "fields_compared": [
+    "item",
+    "kind",
+    "index",
+    "params",
+    "conditions",
+    "class",
+    "word",
+    "transfers",
+    "moved_at_s",
+    "relocations",
+    "offsets_again",
+    "deferrals",
+    "placed",
+    "placed_seated",
+    "seat_xy_err_mm_max",
+    "robot_time_s",
+    "memory_chain_ok",
+    "rack_check_min_share",
+    "rack_moved_detections",
+    "rack_checks_hidden",
+    "rack_checks_n",
+    "relocations_n",
+    "layout"
+   ],
+   "fields_not_in_record": []
+  },
+  "setup_check": {
+   "status": "matched",
+   "diffs": {},
+   "fields": [
+    "fast_settings",
+    "grip_by_weight",
+    "settings"
+   ]
+  },
+  "replay_wall_s": 36.7,
+  "record": {
+   "class": "completed",
+   "placed": 6,
+   "placed_seated": 6
+  },
+  "transfers": [
+   {
+    "tube": "tube_b250_src_1_2",
+    "outcome": "placed with correction",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.73,
+    "robot_cycle_s": 10.82
+   },
+   {
+    "tube": "tube_b250_src_0_2",
+    "outcome": "placed after re-seat",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.72,
+    "robot_cycle_s": 15.791
+   },
+   {
+    "tube": "tube_b250_src_1_1",
+    "outcome": "placed with correction",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.84,
+    "robot_cycle_s": 10.897
+   },
+   {
+    "tube": "tube_b250_src_1_0",
+    "outcome": "placed with correction",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.86,
+    "robot_cycle_s": 12.059
+   },
+   {
+    "tube": "tube_b250_src_0_0",
+    "outcome": "placed with correction",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.7,
+    "robot_cycle_s": 7.913
+   },
+   {
+    "tube": "tube_b250_src_0_1",
+    "outcome": "placed with correction",
+    "placed_ok": null,
+    "seat_xy_err_mm": 0.3,
+    "robot_cycle_s": 10.301
+   }
+  ]
+ }
+]

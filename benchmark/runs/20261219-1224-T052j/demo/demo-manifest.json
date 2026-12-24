@@ -1,0 +1,792 @@
+{
+ "format": "tube-transfer-demo/1",
+ "run": {
+  "command": "python operator_ui/demo/build.py benchmark/runs/20261211-1051-T035-demo/library,.worktrees/coord-b/benchmark/runs/20261215-2010-T045/library-items benchmark/runs/20261211-1051-T035-demo/cell.json,.worktrees/coord-b/benchmark/runs/20261215-2010-T045/cell-items.json benchmark/runs/20261219-1224-T052j/demo --official --own T035,T052 --layouts benchmark/runs/20261218-1147-T052i/layouts-items,benchmark/runs/20261218-1147-T052i/layouts-tubes --drop-layouts tubes-layout-1",
+  "cwd": ".worktrees/coord",
+  "commit": "969d5705af21fdce9a90bcdf2ebd1bbbc4d1e1e2",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": [
+   35310000,
+   45350000,
+   52700000,
+   52900000
+  ],
+  "official": true
+ },
+ "library": {
+  "dir": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/library",
+  "manifest_sha256": "7d38ecaae00a98967cec473fe3924f293181f8d0af8715fe9bf8a0aa4c52dba7",
+  "run": {
+   "command": "python operator_ui/demo/record_library.py benchmark/runs/20261211-1051-T035-demo/library --seed-base 35310000 --official --procs 6",
+   "cwd": ".worktrees/coord",
+   "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+   "dirty": false,
+   "dirty_files": [],
+   "seed_base": 35310000,
+   "official": true
+  },
+  "sizes": [
+   15,
+   50
+  ],
+  "states": {
+   "15L1": 53,
+   "15L2": 106,
+   "50L1": 21,
+   "50L2": 40
+  },
+  "edges": {
+   "15L1": 618,
+   "15L2": 1316,
+   "50L1": 106,
+   "50L2": 251
+  },
+  "max_branches": {
+   "15L1": 3,
+   "15L2": 3,
+   "50L1": 2,
+   "50L2": 2
+  }
+ },
+ "libraries": [
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/library",
+   "manifest_sha256": "7d38ecaae00a98967cec473fe3924f293181f8d0af8715fe9bf8a0aa4c52dba7",
+   "run": {
+    "command": "python operator_ui/demo/record_library.py benchmark/runs/20261211-1051-T035-demo/library --seed-base 35310000 --official --procs 6",
+    "cwd": ".worktrees/coord",
+    "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 35310000,
+    "official": true
+   },
+   "sizes": [
+    15,
+    50
+   ],
+   "states": {
+    "15L1": 53,
+    "15L2": 106,
+    "50L1": 21,
+    "50L2": 40
+   },
+   "edges": {
+    "15L1": 618,
+    "15L2": 1316,
+    "50L1": 106,
+    "50L2": 251
+   },
+   "max_branches": {
+    "15L1": 3,
+    "15L2": 3,
+    "50L1": 2,
+    "50L2": 2
+   }
+  },
+  {
+   "dir": ".worktrees/coord-b/benchmark/runs/20261215-2010-T045/library-items",
+   "manifest_sha256": "b4b3c016f08b1075e62b20dfcae9f11933ff7331fa56ebb2dab4b43c916e01bc",
+   "run": {
+    "command": "python operator_ui/demo/record_library.py benchmark/runs/20261215-2010-T045/library-items --seed-base 45350000 --official --procs 3 --sizes cryo2,bottle100,bottle250",
+    "cwd": ".worktrees/coord-b",
+    "commit": "b1da1d9f08f10ad60857b169ea037dc341d77e25",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 45350000,
+    "official": true
+   },
+   "sizes": [
+    "cryo2",
+    "bottle100",
+    "bottle250"
+   ],
+   "states": {
+    "cryo2L1": 20,
+    "cryo2L2": 38,
+    "bottle100L1": 9,
+    "bottle100L2": 16,
+    "bottle250L1": 10,
+    "bottle250L2": 18
+   },
+   "edges": {
+    "cryo2L1": 111,
+    "cryo2L2": 239,
+    "bottle100L1": 22,
+    "bottle100L2": 53,
+    "bottle250L1": 24,
+    "bottle250L2": 59
+   },
+   "max_branches": {
+    "cryo2L1": 2,
+    "cryo2L2": 2,
+    "bottle100L1": 2,
+    "bottle100L2": 2,
+    "bottle250L1": 2,
+    "bottle250L2": 2
+   }
+  },
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/lib-layout-1",
+   "manifest_sha256": "44a7e497a8e4db61f1ca14f1a73aeea0e4ce5ca2d7b06486a0ddc9dd0a863cb5",
+   "run": {
+    "command": "python .worktrees/coord/operator_ui/demo/record_library.py .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/lib-layout-1 --seed-base 52900000 --sizes cryo2,bottle100,bottle250 --loads 1,2 --procs 3 --layout .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/layout-layout-1.json --own T035,T052 --official",
+    "cwd": ".worktrees/coord",
+    "commit": "0ba9547b10e87524e11975045fa0d71169be167a",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 52900000,
+    "official": true
+   },
+   "sizes": [
+    "cryo2",
+    "bottle100",
+    "bottle250"
+   ],
+   "states": {
+    "cryo2L1": 13,
+    "cryo2L2": 24,
+    "bottle100L1": 13,
+    "bottle100L2": 24,
+    "bottle250L1": 13,
+    "bottle250L2": 36
+   },
+   "edges": {
+    "cryo2L1": 78,
+    "cryo2L2": 155,
+    "bottle100L1": 32,
+    "bottle100L2": 77,
+    "bottle250L1": 28,
+    "bottle250L2": 114
+   },
+   "max_branches": {
+    "cryo2L1": 1,
+    "cryo2L2": 1,
+    "bottle100L1": 3,
+    "bottle100L2": 3,
+    "bottle250L1": 3,
+    "bottle250L2": 6
+   }
+  },
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/lib-layout-2",
+   "manifest_sha256": "8c4625dae2c8738b7c018a7f58564131d2b40aecea237a043bdad0bd91c8e9cd",
+   "run": {
+    "command": "python .worktrees/coord/operator_ui/demo/record_library.py .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/lib-layout-2 --seed-base 52900000 --sizes cryo2,bottle100,bottle250 --loads 1,2 --procs 3 --layout .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/layout-layout-2.json --own T035,T052 --official",
+    "cwd": ".worktrees/coord",
+    "commit": "0ba9547b10e87524e11975045fa0d71169be167a",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 52900000,
+    "official": true
+   },
+   "sizes": [
+    "cryo2",
+    "bottle100",
+    "bottle250"
+   ],
+   "states": {
+    "cryo2L1": 13,
+    "cryo2L2": 24,
+    "bottle100L1": 9,
+    "bottle100L2": 17,
+    "bottle250L1": 19,
+    "bottle250L2": 44
+   },
+   "edges": {
+    "cryo2L1": 78,
+    "cryo2L2": 155,
+    "bottle100L1": 22,
+    "bottle100L2": 56,
+    "bottle250L1": 40,
+    "bottle250L2": 137
+   },
+   "max_branches": {
+    "cryo2L1": 1,
+    "cryo2L2": 1,
+    "bottle100L1": 2,
+    "bottle100L2": 2,
+    "bottle250L1": 4,
+    "bottle250L2": 5
+   }
+  },
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-tubes/lib-tubes-layout-2",
+   "manifest_sha256": "1563aa8aaa97eb5b2f2cbd8c36a6c183618895ee99a1a8cb67454d116362b617",
+   "run": {
+    "command": "python .worktrees/coord/operator_ui/demo/record_library.py .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-tubes/lib-tubes-layout-2 --seed-base 52700000 --sizes 15,50 --loads 1,2 --procs 3 --layout .worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-tubes/layout-tubes-layout-2.json --own T035,T052 --official",
+    "cwd": ".worktrees/coord",
+    "commit": "0ba9547b10e87524e11975045fa0d71169be167a",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 52700000,
+    "official": true
+   },
+   "sizes": [
+    15,
+    50
+   ],
+   "states": {
+    "15L1": 96,
+    "15L2": 200,
+    "50L1": 28,
+    "50L2": 56
+   },
+   "edges": {
+    "15L1": 772,
+    "15L2": 2449,
+    "50L1": 158,
+    "50L2": 356
+   },
+   "max_branches": {
+    "15L1": 7,
+    "15L2": 7,
+    "50L1": 3,
+    "50L2": 3
+   }
+  }
+ ],
+ "types": [
+  "15",
+  "50",
+  "cryo2",
+  "bottle100",
+  "bottle250"
+ ],
+ "cell": {
+  "sha256": "0448714e89a61793075c8dd7c1f6828c2395d6eb4ec992f5c087cc06e8bd858e",
+  "mesh_faces": {
+   "in": 185489,
+   "out": 39910
+  }
+ },
+ "cells": [
+  {
+   "file": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/cell.json",
+   "sha256": "0448714e89a61793075c8dd7c1f6828c2395d6eb4ec992f5c087cc06e8bd858e"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261215-2010-T045/cell-items.json",
+   "sha256": "b6cfff408086f33c6cb6bff2f3ffdb28ad6fb267937f4751058e02f508f304f1"
+  },
+  {
+   "file": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/cell-layout-1.json",
+   "sha256": "3843ec5f80f912256f3a32a6e7be0f6c86ce94b81c662a27ce6aaada6eb1bf32"
+  },
+  {
+   "file": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items/cell-layout-2.json",
+   "sha256": "b6f3e9293eaaed2615542d91ee523bc6750269619f2063d269ae5f7040240510"
+  },
+  {
+   "file": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-tubes/cell-tubes-layout-2.json",
+   "sha256": "56431fd96559c9d818dffd906e83230bcb370cfed3ca6a8a82a125f7f70fb23b"
+  }
+ ],
+ "lanes": {
+  "15L1": {
+   "edges": 618,
+   "states": 53,
+   "body_deg_before_correction": 46.62,
+   "descend_turns_differ": []
+  },
+  "15L2": {
+   "edges": 1316,
+   "states": 106,
+   "body_deg_before_correction": 48.84,
+   "descend_turns_differ": []
+  },
+  "50L1": {
+   "edges": 106,
+   "states": 21,
+   "body_deg_before_correction": 3.43,
+   "descend_turns_differ": []
+  },
+  "50L2": {
+   "edges": 251,
+   "states": 40,
+   "body_deg_before_correction": 3.42,
+   "descend_turns_differ": []
+  },
+  "15@tubes-layout-2L1": {
+   "edges": 772,
+   "states": 96,
+   "body_deg_before_correction": 2.78,
+   "descend_turns_differ": []
+  },
+  "15@tubes-layout-2L2": {
+   "edges": 2449,
+   "states": 200,
+   "body_deg_before_correction": 2.8,
+   "descend_turns_differ": [
+    "P<B3/-1>A1",
+    "P<B3/-1>A2",
+    "P<B3/-1>A3",
+    "P<B3/-1>A4",
+    "P<B3/-1>B1",
+    "P<B3/-1>B2",
+    "P<B3/-1>B3",
+    "P<B5/-2>A1",
+    "P<B5/-2>A2",
+    "P<B5/-2>A3",
+    "P<B5/-2>A4",
+    "P<B5/-2>B1",
+    "P<B5/-2>B2",
+    "P<B5/-2>B3",
+    "P<B6/-2>A1",
+    "P<B6/-2>A2",
+    "P<B6/-2>A3",
+    "P<B6/-2>A4",
+    "P<B6/-2>B1",
+    "P<B6/-2>B2",
+    "P<B6/-2>B3",
+    "P<C1/-1@0-1>A1",
+    "P<C1/-1@0-1>A2",
+    "P<C1/-1@0-1>A3",
+    "P<C1/-1@0-1>A4",
+    "P<C1/-1@0-1>B1",
+    "P<C1/-1@0-1>B2",
+    "P<C1/-1@0-1>B3",
+    "P<C1/-1@0-1>C1",
+    "P<C2/-1>A1",
+    "P<C2/-1>A2",
+    "P<C2/-1>A3",
+    "P<C2/-1>A4",
+    "P<C2/-1>B1",
+    "P<C2/-1>B2",
+    "P<C2/-1>B3",
+    "P<C2/-1>C1",
+    "P<C2/-1>C2",
+    "P<C6/-2>A1",
+    "P<C6/-2>A2",
+    "P<C6/-2>A3",
+    "P<C6/-2>A4",
+    "P<C6/-2>B1",
+    "P<C6/-2>B2",
+    "P<C6/-2>B3",
+    "P<C6/-2>C1",
+    "P<C6/-2>C2",
+    "P<D1/-1@0-1>A1",
+    "P<D1/-1@0-1>A2",
+    "P<D1/-1@0-1>A3",
+    "P<D1/-1@0-1>A4",
+    "P<D1/-1@0-1>B1",
+    "P<D1/-1@0-1>B2",
+    "P<D1/-1@0-1>B3",
+    "P<D1/-1@0-1>C1",
+    "P<D1/-1@0-1>C2",
+    "P<D1/-1@0-1>D1",
+    "A5/-2>B3",
+    "A6/-2>B3",
+    "P<C3/-2>A1",
+    "P<C3/-2>A2",
+    "P<C3/-2>A3",
+    "P<C3/-2>A4",
+    "P<C3/-2>B1",
+    "P<C3/-2>B2",
+    "P<C3/-2>B3",
+    "P<C3/-2>C1",
+    "P<C3/-2>C2",
+    "P<C4/-2>A1",
+    "P<C4/-2>A2",
+    "P<C4/-2>A3",
+    "P<C4/-2>A4",
+    "P<C4/-2>B1",
+    "P<C4/-2>B2",
+    "P<C4/-2>B3",
+    "P<C4/-2>C1",
+    "P<C4/-2>C2",
+    "P<C5/-2>A1",
+    "P<C5/-2>A2",
+    "P<C5/-2>A3",
+    "P<C5/-2>A4",
+    "P<C5/-2>B1",
+    "P<C5/-2>B2",
+    "P<C5/-2>B3",
+    "P<C5/-2>C1",
+    "P<C5/-2>C2",
+    "P<D4/-2>A1",
+    "P<D4/-2>A2",
+    "P<D4/-2>A3",
+    "P<D4/-2>A4",
+    "P<D4/-2>B1",
+    "P<D4/-2>B2",
+    "P<D4/-2>B3",
+    "P<D4/-2>C1",
+    "P<D4/-2>C2",
+    "P<D4/-2>D1",
+    "P<D5/-2>A1",
+    "P<D5/-2>A2",
+    "P<D5/-2>A3",
+    "P<D5/-2>A4",
+    "P<D5/-2>B1",
+    "P<D5/-2>B2",
+    "P<D5/-2>B3",
+    "P<D5/-2>C1",
+    "P<D5/-2>C2",
+    "P<D5/-2>D1",
+    "P<D6/-2>A1",
+    "P<D6/-2>A2",
+    "P<D6/-2>A3",
+    "P<D6/-2>A4",
+    "P<D6/-2>B1",
+    "P<D6/-2>B2",
+    "P<D6/-2>B3",
+    "P<D6/-2>C1",
+    "P<D6/-2>C2",
+    "P<D6/-2>D1",
+    "P<D3/-2>A1",
+    "P<D3/-2>A2",
+    "P<D3/-2>A3",
+    "P<D3/-2>A4",
+    "P<D3/-2>B1",
+    "P<D3/-2>B2",
+    "P<D3/-2>B3",
+    "P<D3/-2>C1",
+    "P<D3/-2>C2",
+    "P<D3/-2>D1",
+    "P<D2/-2>A1",
+    "P<D2/-2>A2",
+    "P<D2/-2>A3",
+    "P<D2/-2>A4",
+    "P<D2/-2>B1",
+    "P<D2/-2>B2",
+    "P<D2/-2>B3",
+    "P<D2/-2>C1",
+    "P<D2/-2>C2",
+    "P<D2/-2>D1"
+   ]
+  },
+  "50@tubes-layout-2L1": {
+   "edges": 158,
+   "states": 28,
+   "body_deg_before_correction": 3.37,
+   "descend_turns_differ": []
+  },
+  "50@tubes-layout-2L2": {
+   "edges": 356,
+   "states": 56,
+   "body_deg_before_correction": 3.46,
+   "descend_turns_differ": []
+  },
+  "cryo2L1": {
+   "edges": 111,
+   "states": 20,
+   "body_deg_before_correction": 2.75,
+   "descend_turns_differ": []
+  },
+  "cryo2L2": {
+   "edges": 239,
+   "states": 38,
+   "body_deg_before_correction": 3.17,
+   "descend_turns_differ": []
+  },
+  "bottle100L1": {
+   "edges": 22,
+   "states": 9,
+   "body_deg_before_correction": 1.18,
+   "descend_turns_differ": []
+  },
+  "bottle100L2": {
+   "edges": 53,
+   "states": 16,
+   "body_deg_before_correction": 0.91,
+   "descend_turns_differ": []
+  },
+  "bottle250L1": {
+   "edges": 24,
+   "states": 10,
+   "body_deg_before_correction": 0.92,
+   "descend_turns_differ": []
+  },
+  "bottle250L2": {
+   "edges": 59,
+   "states": 18,
+   "body_deg_before_correction": 1.06,
+   "descend_turns_differ": []
+  },
+  "cryo2@layout-1L1": {
+   "edges": 78,
+   "states": 13,
+   "body_deg_before_correction": 3.17,
+   "descend_turns_differ": []
+  },
+  "cryo2@layout-1L2": {
+   "edges": 155,
+   "states": 24,
+   "body_deg_before_correction": 3.07,
+   "descend_turns_differ": []
+  },
+  "bottle100@layout-1L1": {
+   "edges": 32,
+   "states": 13,
+   "body_deg_before_correction": 46.22,
+   "descend_turns_differ": [
+    "A2/0>B2",
+    "B1/0>B2",
+    "A3/0>B2",
+    "A3/-1>B2",
+    "B1/-1>B2",
+    "A2/-1>B2"
+   ]
+  },
+  "bottle100@layout-1L2": {
+   "edges": 77,
+   "states": 24,
+   "body_deg_before_correction": 46.22,
+   "descend_turns_differ": [
+    "A2/0>B2",
+    "B1/0>B2",
+    "A3/0>B2",
+    "B1/-1>B2",
+    "A3/-1>B2",
+    "A2/-1>B2"
+   ]
+  },
+  "bottle250@layout-1L1": {
+   "edges": 28,
+   "states": 13,
+   "body_deg_before_correction": 1.05,
+   "descend_turns_differ": []
+  },
+  "bottle250@layout-1L2": {
+   "edges": 114,
+   "states": 36,
+   "body_deg_before_correction": 1.06,
+   "descend_turns_differ": [
+    "P<A3/0>A1",
+    "P<A3/0>A2",
+    "P<A3/0>A3",
+    "P<B2/0>A1",
+    "P<B2/0>A2",
+    "P<B2/0>A3",
+    "P<B2/0>B1",
+    "P<A3/-1>A1",
+    "P<A3/-1>A2",
+    "P<A3/-1>A3",
+    "P<B2/-1>A1",
+    "P<B2/-1>A2",
+    "P<B2/-1>A3",
+    "P<B2/-1>B1",
+    "A1/0>A2",
+    "A1/0>A3",
+    "A1/0>B1",
+    "A1/0>B3",
+    "A2/0>A3",
+    "A2/0>B1",
+    "A2/0>B3",
+    "A3/0>B1",
+    "A3/0>B3",
+    "B1/0>B3",
+    "B2/0>B3",
+    "A3/1>B1",
+    "A3/1>B3",
+    "A2/1>A3",
+    "A2/1>B1",
+    "A2/1>B3",
+    "A1/1>A2",
+    "A1/1>A3",
+    "A1/1>B1",
+    "A1/1>B3",
+    "B2/0@0-1>B3",
+    "B1/1>B3",
+    "A1/2>A2",
+    "A1/2>A3",
+    "A1/2>B1",
+    "A1/2>B3",
+    "A3/2>B1",
+    "A3/2>B3",
+    "A2/2>A3",
+    "A2/2>B1",
+    "A2/2>B3",
+    "B1/2>B3",
+    "P<B2/1>A1",
+    "P<B2/1>A2",
+    "P<B2/1>B1",
+    "B2/-1@0-1>B3",
+    "B2/1@0-1>B3",
+    "A1/3>A2",
+    "A1/3>B1",
+    "A2/3>A3",
+    "A2/3>B1"
+   ]
+  },
+  "cryo2@layout-2L1": {
+   "edges": 78,
+   "states": 13,
+   "body_deg_before_correction": 2.73,
+   "descend_turns_differ": []
+  },
+  "cryo2@layout-2L2": {
+   "edges": 155,
+   "states": 24,
+   "body_deg_before_correction": 2.16,
+   "descend_turns_differ": []
+  },
+  "bottle100@layout-2L1": {
+   "edges": 22,
+   "states": 9,
+   "body_deg_before_correction": 88.33,
+   "descend_turns_differ": []
+  },
+  "bottle100@layout-2L2": {
+   "edges": 56,
+   "states": 17,
+   "body_deg_before_correction": 80.61,
+   "descend_turns_differ": []
+  },
+  "bottle250@layout-2L1": {
+   "edges": 40,
+   "states": 19,
+   "body_deg_before_correction": 1.15,
+   "descend_turns_differ": [
+    "A1/0>A2",
+    "A1/0>A3",
+    "A2/0>A3",
+    "A2/-1>A3"
+   ]
+  },
+  "bottle250@layout-2L2": {
+   "edges": 137,
+   "states": 44,
+   "body_deg_before_correction": 14.08,
+   "descend_turns_differ": [
+    "P<B3/0>A1",
+    "P<B3/0>A2",
+    "P<B3/0>A3",
+    "P<B3/-2@0+1>A1"
+   ]
+  }
+ },
+ "layouts": [
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-items",
+   "cell": "items",
+   "layouts_sha256": "20049136cf75467a5af27fd065a6630b7fce9a9bfe5f912e4405a6ac52e57ad0",
+   "summary_sha256": "1e3a57042d18b0516c87551f7897129cb93c6bb24189a698d06ea8d785f3a9b3",
+   "names": [
+    "Random layout 1",
+    "Random layout 2"
+   ],
+   "where": [
+    "Vials back and front right, 100 mL front and right, 250 mL back left and front left",
+    "Vials back right and back, 100 mL right and left, 250 mL front left and back left"
+   ],
+   "left_out": []
+  },
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261218-1147-T052i/layouts-tubes",
+   "cell": "tubes",
+   "layouts_sha256": "996233a514f9c3b5c03354e4ba73975cff7b1a9e5096c9e7a50565471862a003",
+   "summary_sha256": "3e7644f611693427f4afe62067a3a6e1730cb37b9fe232f2e2111e843a0572c7",
+   "names": [
+    "Random layout 1"
+   ],
+   "where": [
+    "15 mL back right and back left, 50 mL front right and right"
+   ],
+   "left_out": [
+    "tubes-layout-1"
+   ]
+  }
+ ],
+ "total_bytes": 6760866,
+ "files": {
+  "app.css": {
+   "bytes": 14812,
+   "sha256": "ff82efcccc543a73d9ad5c9423e8efa92ba53f0278a4af6bb09ccedf8293fb27"
+  },
+  "app.js": {
+   "bytes": 68056,
+   "sha256": "723d360e027bebf0db82633d083e5a2f96368a858c912c8d5439ed277d2847b3"
+  },
+  "data-15--tubes-layout-2.js": {
+   "bytes": 2258501,
+   "sha256": "18ce8cfa03371f54a5403d4d643d865b37d06dc7b2f61c92f7c4b3f5068a6011"
+  },
+  "data-15.js": {
+   "bytes": 1267038,
+   "sha256": "7029d961d40f64458461e0d2c018188f19d22e3a625e9fa49f998d9a320959cc"
+  },
+  "data-50--tubes-layout-2.js": {
+   "bytes": 346309,
+   "sha256": "ce7432d8e1f5b10ba532ddcc8a36e1b44ab5ce0c09c2edf506171d3067e49cd9"
+  },
+  "data-50.js": {
+   "bytes": 279922,
+   "sha256": "27315bb98352cb81e1b7d09286e14aad1cbe66e92bc57b5d53d68c908b871b4c"
+  },
+  "data-bottle100--layout-1.js": {
+   "bytes": 143998,
+   "sha256": "1e3dee228e6df16f76a7e3b95536a1b5b215d4705f3a5897588101c315e390df"
+  },
+  "data-bottle100--layout-2.js": {
+   "bytes": 185050,
+   "sha256": "06b6aefe1ef64197027df60f0c8162690a1ec3d518a6b394f7d306395b18a8a7"
+  },
+  "data-bottle100.js": {
+   "bytes": 128061,
+   "sha256": "db20793e86ae90afb24e96433bd49ef10f46bbcf640bdeaa9850c6f1755e348f"
+  },
+  "data-bottle250--layout-1.js": {
+   "bytes": 224970,
+   "sha256": "5fbeea3f7212df2cc819e2130aa137adf533277d1042ffa84eace501e3f8fef7"
+  },
+  "data-bottle250--layout-2.js": {
+   "bytes": 255438,
+   "sha256": "8288a9620ffbe3ebaa65c6d8e979e10dcd0dc435400f5ee657a153ef957712a2"
+  },
+  "data-bottle250.js": {
+   "bytes": 137665,
+   "sha256": "12fbdf098371c74ceca63046150dbbb6421fe69f14e919548184e17ddff6f2ba"
+  },
+  "data-cell.js": {
+   "bytes": 576609,
+   "sha256": "92e0b6c5ddab96add2aaf53c269a5067c480394c8836065a74eb5503a352a9eb"
+  },
+  "data-cryo2--layout-1.js": {
+   "bytes": 221274,
+   "sha256": "a1ce51ddfec4b4cf70f29838327bfb519fb8328834482b120b479fa92bf0cf91"
+  },
+  "data-cryo2--layout-2.js": {
+   "bytes": 203202,
+   "sha256": "68265fc70857674ffe2cf19c4603e3338babbd6575458672d44091f22e2cede3"
+  },
+  "data-cryo2.js": {
+   "bytes": 352145,
+   "sha256": "598f863ef6c4b3ace01038d85fcb706f37c9f0041a1b30460247da315be11870"
+  },
+  "data-layouts.js": {
+   "bytes": 1668,
+   "sha256": "6eee45fb728ea9443c559cafb1b17375e98b07aacbb7d36500b80d99d0c3b388"
+  },
+  "demo.js": {
+   "bytes": 12633,
+   "sha256": "fb2da5eafbae2c2770ce94ca1f3b313a294d5c2bcd6301eca72c5a0ba285ab5c"
+  },
+  "engine.js": {
+   "bytes": 49352,
+   "sha256": "d3f361d33a673af1ab3d6f3e788d7772bd09edf9a838d59983cb0a2e4ea40a56"
+  },
+  "index.html": {
+   "bytes": 1334,
+   "sha256": "1f31b6e42cb243fd17c3f9f2f8babb246038fe1752d60462c8e4ef2c6886fd42"
+  },
+  "report-css.js": {
+   "bytes": 2541,
+   "sha256": "03cb65723581935a80393afbddad8c2fa7c2b60b6f2cb0456d8848e16fa9eb0e"
+  },
+  "robot-model-licence.txt": {
+   "bytes": 2994,
+   "sha256": "09816f0b42f74fa4af48f2b4d26c6954f7951960792087cd7362b8eb7aa2a0ed"
+  },
+  "style.css": {
+   "bytes": 13141,
+   "sha256": "31481a29e560610d5ed0107348f329a44c4b3ded18cd9afbf394cc2de7a5bcb3"
+  },
+  "view3d.js": {
+   "bytes": 14153,
+   "sha256": "e8f3ff05fe5bede20861a7eba8914ed1b33944095ad41090de049c0fb67f1e4f"
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "format": "tube-transfer-recording/1",
+ "run": {
+  "command": "python operator_ui/record.py benchmark/runs/20261210-1852-T035-replay/recordings --seed-base 35200000 --official --sizes 15",
+  "cwd": ".worktrees/coord",
+  "commit": "a289c930876f8af2aadeceda4d97aad063f19dc6",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": 35200000,
+  "official": true
+ },
+ "size_ml": 15,
+ "job": {
+  "format": "tube-transfer-job/1",
+  "job_id": "J-DEMO-15",
+  "created": "2026-12-10T10:00:00",
+  "tube_size_ml": 15,
+  "from_rack": "r15_src",
+  "to_rack": "r15_dst",
+  "tubes": "all",
+  "slot_map": "same",
+  "order": "rows",
+  "loads": 1,
+  "operator": "Demo"
+ },
+ "seed": [
+  35200000,
+  1,
+  0
+ ],
+ "fps": 10,
+ "frames": 1336,
+ "duration_s": 133.6,
+ "encoder": "frames 1336",
+ "summary": {
+  "planned": 24,
+  "moved": 24,
+  "not_moved": 0,
+  "unconfirmed": 0,
+  "notices": 0,
+  "stops": 0,
+  "info": 0,
+  "tube_time_s": 122.59,
+  "job_s": 128.642,
+  "working_s": 128.642,
+  "waited_s": 0.0
+ },
+ "normal": true,
+ "problems": [],
+ "wall_s_indicative": 607.7,
+ "files": {
+  "live.mp4": {
+   "bytes": 4191511,
+   "sha256": "f46b876da87890ad60f80d85e4763d0ba97a45d94667001cf404bd30af99a0a4"
+  },
+  "timeline.json": {
+   "bytes": 378699,
+   "sha256": "c1a2bbe9e5a1b7477c9352adbc1be07ce0a745df113744d3f4d1de4b211ae27c"
+  },
+  "check.json": {
+   "bytes": 3838,
+   "sha256": "db8474451863d1693b7178ba736223712a74c6cb213c43a11d49415f7bedb781"
+  },
+  "report.json": {
+   "bytes": 19719,
+   "sha256": "a0911ecc25e58e05501c5567099fb236bc2e37eea78ee611550859dd95bae629"
+  },
+  "report.html": {
+   "bytes": 8039,
+   "sha256": "275d66a4044f906bd25a62ac9e2c488106dd24423bc46584ed9d1703120fbe2a"
+  },
+  "J-DEMO-15.csv": {
+   "bytes": 2881,
+   "sha256": "471b3acc965cc32c6d6276d555c2999f7468491e58ccbcc74419085dd49a8afd"
+  },
+  "verify.json": {
+   "bytes": 65,
+   "sha256": "99f6cd995fafae50c0e21f346f571186f93020454dd8308cef35181d9bb61da5"
+  }
+ }
+}

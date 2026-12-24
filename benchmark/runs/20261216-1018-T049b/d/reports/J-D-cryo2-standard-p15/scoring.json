@@ -1,0 +1,149 @@
+{
+ "scoring_only": true,
+ "rows": [
+  {
+   "line": 1,
+   "from": "A1",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A1"
+   },
+   "seat_xy_mm": 0.802,
+   "seat_z_mm": -0.588,
+   "tilt_deg": 0.006
+  },
+  {
+   "line": 2,
+   "from": "A2",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A2"
+   },
+   "seat_xy_mm": 0.193,
+   "seat_z_mm": -0.588,
+   "tilt_deg": 0.004
+  },
+  {
+   "line": 3,
+   "from": "A3",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A3"
+   },
+   "seat_xy_mm": 0.423,
+   "seat_z_mm": -0.587,
+   "tilt_deg": 0.005
+  },
+  {
+   "line": 4,
+   "from": "A4",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A4"
+   },
+   "seat_xy_mm": 0.741,
+   "seat_z_mm": -0.629,
+   "tilt_deg": 0.007
+  },
+  {
+   "line": 5,
+   "from": "A5",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A5"
+   },
+   "seat_xy_mm": 0.46,
+   "seat_z_mm": -0.605,
+   "tilt_deg": 0.006
+  },
+  {
+   "line": 6,
+   "from": "A6",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "A6"
+   },
+   "seat_xy_mm": 0.326,
+   "seat_z_mm": -0.574,
+   "tilt_deg": 0.004
+  },
+  {
+   "line": 7,
+   "from": "C1",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C1"
+   },
+   "seat_xy_mm": 0.659,
+   "seat_z_mm": -0.588,
+   "tilt_deg": 0.005
+  },
+  {
+   "line": 8,
+   "from": "C2",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C2"
+   },
+   "seat_xy_mm": 0.48,
+   "seat_z_mm": -0.608,
+   "tilt_deg": 0.005
+  },
+  {
+   "line": 9,
+   "from": "C3",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C3"
+   },
+   "seat_xy_mm": 0.16,
+   "seat_z_mm": -0.571,
+   "tilt_deg": 0.004
+  },
+  {
+   "line": 10,
+   "from": "C4",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C4"
+   },
+   "seat_xy_mm": 0.477,
+   "seat_z_mm": -0.588,
+   "tilt_deg": 0.005
+  },
+  {
+   "line": 11,
+   "from": "C5",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C5"
+   },
+   "seat_xy_mm": 0.421,
+   "seat_z_mm": -0.629,
+   "tilt_deg": 0.006
+  },
+  {
+   "line": 12,
+   "from": "C6",
+   "result": "not_moved",
+   "final": {
+    "rack": "c2_src",
+    "slot": "C6"
+   },
+   "seat_xy_mm": 0.61,
+   "seat_z_mm": -0.604,
+   "tilt_deg": 0.007
+  }
+ ]
+}

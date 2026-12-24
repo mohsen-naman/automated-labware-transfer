@@ -1,0 +1,7 @@
+S1: ok True same True window (1280, 800) taps 10   (227.8 s)
+S2: ok True same True window (1920, 1080) taps 11   (201.1 s)
+S3: ok True same True window (2560, 1440) taps 22   (175.2 s)
+S4: ok True same True window (1000, 700) taps 22   (123.1 s)
+S5: ok True same True window (1280, 800) taps 16   (65.4 s)
+S6: ok True same True window (1920, 1080) taps 9   (281.9 s)
+S6b: ok True same True window (1280, 800) taps 9   (205.3 s)

@@ -1,0 +1,5 @@
+git switch -c coord/T010 main
+RUN="benchmark/runs/20261207-1716-T010"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+/Applications/Blender.app/Contents/MacOS/Blender --version | head -1 | tee -a "$RUN/env_sync.txt"
+.venv/bin/python tools/t010_render_video.py "$RUN" 2>&1 | tee "$RUN/log.txt"

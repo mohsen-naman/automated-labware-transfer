@@ -1,0 +1,7 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-20261216-232703,1,1,250 mL bottle,Source 250 mL plate,A1,Destination 250 mL plate,A1,Destination 250 mL plate,A1,moved,seated (2 looks),6.4,16.8,M1,Bottle A1 was not seated: picked up and placed again.,placed after re-seat
+J-20261216-232703,2,1,250 mL bottle,Source 250 mL plate,A2,Destination 250 mL plate,A2,Destination 250 mL plate,A2,moved,seated,23.2,9.6,,,"placed, corrected"
+J-20261216-232703,3,1,250 mL bottle,Source 250 mL plate,A3,Destination 250 mL plate,A3,Destination 250 mL plate,A3,moved,seated,32.7,8.8,,,"placed, corrected"
+J-20261216-232703,4,1,250 mL bottle,Source 250 mL plate,B1,Destination 250 mL plate,B1,Destination 250 mL plate,B1,moved,seated (2 looks),41.5,16.0,M2,Bottle B1 was not seated: picked up and placed again.,placed after re-seat
+J-20261216-232703,5,1,250 mL bottle,Source 250 mL plate,B2,Destination 250 mL plate,B2,Destination 250 mL plate,B2,moved,seated (2 looks),57.5,17.2,M3,Bottle B2 was not seated: picked up and placed again.,placed after re-seat
+J-20261216-232703,6,1,250 mL bottle,Source 250 mL plate,B3,Destination 250 mL plate,B3,Destination 250 mL plate,B3,moved,seated,74.7,14.0,,,"placed, corrected"

@@ -1,0 +1,165 @@
+{
+  "t008c_run": "benchmark/runs/20261207-2034-T008c",
+  "t012_run": "benchmark/runs/20261207-2149-T012",
+  "same_cases": true,
+  "pairs": 275,
+  "errors": {
+    "off": 0,
+    "on": 0
+  },
+  "arms": {
+    "clean": {
+      "cases": {
+        "off": 300,
+        "on": 300
+      },
+      "off": {
+        "completed": 300,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 300,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 0
+    },
+    "missing": {
+      "cases": {
+        "off": 50,
+        "on": 50
+      },
+      "off": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 50,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 50,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 50,
+      "rescued": 50,
+      "made_safe": 0,
+      "worse_with_supervisor": []
+    },
+    "slip_lift": {
+      "cases": {
+        "off": 50,
+        "on": 50
+      },
+      "off": {
+        "completed": 3,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 47,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 2,
+        "flagged": 0,
+        "safe_stop": 48,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 50,
+      "rescued": 2,
+      "made_safe": 45,
+      "worse_with_supervisor": []
+    },
+    "slip_carry": {
+      "cases": {
+        "off": 50,
+        "on": 50
+      },
+      "off": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 50,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 50,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 50,
+      "rescued": 0,
+      "made_safe": 50,
+      "worse_with_supervisor": []
+    },
+    "blocked": {
+      "cases": {
+        "off": 50,
+        "on": 50
+      },
+      "off": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 1,
+        "unsafe": 49,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 50,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 50,
+      "rescued": 50,
+      "made_safe": 0,
+      "worse_with_supervisor": []
+    },
+    "shifted": {
+      "cases": {
+        "off": 50,
+        "on": 50
+      },
+      "off": {
+        "completed": 19,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 29,
+        "unsafe": 2,
+        "not_attempted": 0
+      },
+      "on": {
+        "completed": 50,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0,
+        "not_attempted": 0
+      },
+      "off_checks_would_act": 10,
+      "rescued": 31,
+      "made_safe": 0,
+      "worse_with_supervisor": []
+    }
+  }
+}

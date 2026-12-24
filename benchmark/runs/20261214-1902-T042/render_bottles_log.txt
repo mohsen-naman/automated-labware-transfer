@@ -1,0 +1,9 @@
+  replay bottle100 clean 0 (seed base 39700000): record matched, setup matched, 24.7 s; {'transfers': 5, 'placed_ok': 5, 'outcomes': ['placed with correction']}
+  replay bottle250 clean 0 (seed base 39700000): record matched, setup matched, 26.9 s; {'transfers': 5, 'placed_ok': 5, 'outcomes': ['placed with correction']}
+2/2 replays matched their records
+  bottles_job [bottle100 job 0]: 904 frames, 859 distinct states; upright 0.129 deg; view {'robot_closest_to_image_edge_px': 136.9, 'at_state': 27, 'robot_closest_to_camera_m': 1.839, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 115.2, 'states_with_a_rack_cut': 0, 'states_checked': 287, 'image': [1920, 1080]}
+  bottles_job [bottle250 job 0]: 981 frames, 936 distinct states; upright 0.144 deg; view {'robot_closest_to_image_edge_px': 136.9, 'at_state': 27, 'robot_closest_to_camera_m': 1.965, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 115.6, 'states_with_a_rack_cut': 0, 'states_checked': 312, 'image': [1920, 1080]}
+  bottles_job: ok 62.8 s video, 10.05 MB, 6661.0 s wall
+1/1 clips rendered, 1 usable, total 10.0 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

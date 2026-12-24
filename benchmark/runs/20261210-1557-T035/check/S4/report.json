@@ -1,0 +1,568 @@
+{
+  "format": "tube-transfer-report/1",
+  "job": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-T035-S4",
+    "created": "2026-12-10T14:02:00",
+    "tube_size_ml": 15,
+    "from_rack": "r15_src",
+    "to_rack": "r15_dst",
+    "tubes": [
+      {
+        "from": "A1",
+        "to": "A1"
+      },
+      {
+        "from": "A2",
+        "to": "A2"
+      },
+      {
+        "from": "A3",
+        "to": "A3"
+      },
+      {
+        "from": "A4",
+        "to": "A4"
+      },
+      {
+        "from": "A5",
+        "to": "A5"
+      },
+      {
+        "from": "A6",
+        "to": "A6"
+      },
+      {
+        "from": "B1",
+        "to": "B1"
+      },
+      {
+        "from": "B2",
+        "to": "B2"
+      }
+    ],
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 1,
+    "operator": "Operator 0142"
+  },
+  "cell": "Cell 1",
+  "settings": "V2",
+  "started": "2026-12-10T14:02:00",
+  "finished": "2026-12-10T14:03:50.097",
+  "end": "done",
+  "precheck": [
+    {
+      "phase": "rest",
+      "t_job_s": 0.0,
+      "wall": "14:02:00",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 15 mL and Destination 15 mL found in their places",
+          "phase": "rest"
+        },
+        {
+          "name": "tube_size",
+          "result": "pass",
+          "detail": "8 caps measured: all 15 mL",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "tubes_to_move",
+          "result": "pass",
+          "detail": "8 of 8 chosen slots hold a tube",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "8 of 8 free",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "gripper",
+          "result": "pass",
+          "detail": "open, 85 mm",
+          "phase": "rest"
+        },
+        {
+          "name": "arm",
+          "result": "pass",
+          "detail": "at its resting pose",
+          "phase": "rest"
+        }
+      ]
+    },
+    {
+      "phase": "look",
+      "t_job_s": 6.025,
+      "wall": "14:02:06",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 15 mL and Destination 15 mL found in their places",
+          "phase": "look"
+        },
+        {
+          "name": "tube_size",
+          "result": "pass",
+          "detail": "8 caps measured: all 15 mL",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "tubes_to_move",
+          "result": "pass",
+          "detail": "8 of 8 chosen slots hold a tube",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "8 of 8 free",
+          "slots": [],
+          "phase": "look"
+        }
+      ]
+    }
+  ],
+  "swaps": [],
+  "summary": {
+    "planned": 8,
+    "moved": 7,
+    "not_moved": 1,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 2,
+    "info": 0,
+    "tube_time_s": 40.2,
+    "job_s": 110.097,
+    "working_s": 53.097,
+    "waited_s": 57.0
+  },
+  "tubes": [
+    {
+      "line": 1,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A1"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A1"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "A1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 6.03,
+      "cell_time_s": 5.41,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "A1"
+          ],
+          "robot_cycle_s": 5.405
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A2"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A2"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "A2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 11.43,
+      "cell_time_s": 5.05,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "A2"
+          ],
+          "robot_cycle_s": 5.047
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A3"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A3"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "A3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 16.48,
+      "cell_time_s": 5.04,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "A3"
+          ],
+          "robot_cycle_s": 5.035
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A4"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A4"
+      },
+      "final": null,
+      "result": "not_moved",
+      "reason": "removed_by_operator",
+      "camera_after": null,
+      "start_s": 21.51,
+      "cell_time_s": 4.39,
+      "messages": [
+        "M1",
+        "M2"
+      ],
+      "note": "Taken out of the gripper by the operator after M1, M2.",
+      "stops": [
+        {
+          "message": "M1",
+          "holding": true,
+          "gripper_checks": [
+            {
+              "gap_mm": 19.86,
+              "camera_points_before": 111,
+              "camera_points_after": 110,
+              "camera_saw_tube_before": true,
+              "empty": false
+            },
+            {
+              "gap_mm": 0.4,
+              "camera_points_before": 111,
+              "camera_points_after": 0,
+              "camera_saw_tube_before": true,
+              "empty": true
+            }
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "outcome": "operator called: rack_moved",
+          "actions": [
+            "operator"
+          ],
+          "placed_at": null,
+          "robot_cycle_s": 4.386
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A5"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A5"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "A5"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 87.04,
+      "cell_time_s": 5.24,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "A5"
+          ],
+          "robot_cycle_s": 5.244
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "A6"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "A6"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "A6"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 92.28,
+      "cell_time_s": 4.88,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "A6"
+          ],
+          "robot_cycle_s": 4.878
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "B1"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "B1"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "B1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 97.16,
+      "cell_time_s": 5.18,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "B1"
+          ],
+          "robot_cycle_s": 5.184
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "load": 1,
+      "from": {
+        "rack": "r15_src",
+        "slot": "B2"
+      },
+      "to": {
+        "rack": "r15_dst",
+        "slot": "B2"
+      },
+      "final": {
+        "rack": "r15_dst",
+        "slot": "B2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 102.35,
+      "cell_time_s": 5.03,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r15_dst",
+            "B2"
+          ],
+          "robot_cycle_s": 5.025
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "M1",
+      "level": "stop",
+      "code": "rack_not_found_holding",
+      "line": 4,
+      "tube": "A4",
+      "where": {
+        "rack": "r15_dst",
+        "slot": "A4"
+      },
+      "title": "Destination 15 mL moved and could not be found; the robot holds tube A4",
+      "happened": "Destination 15 mL is not where the robot expected it, and the camera could not find it.",
+      "robot_did": "Stopped, holding tube A4. The arm is locked.",
+      "you_do": [
+        "Take tube A4 out of the gripper.",
+        "Put Destination 15 mL back in its place.",
+        "Press Tube removed."
+      ],
+      "buttons": [
+        "tube_removed",
+        "stop"
+      ],
+      "answer": "continue",
+      "outcome": "operator called: rack_moved",
+      "t_job_s": 25.898,
+      "wall": "14:02:25",
+      "waited_s": 29.0,
+      "answered_wall": "14:03:20"
+    },
+    {
+      "id": "M2",
+      "level": "stop",
+      "code": "gripper_not_empty",
+      "line": 4,
+      "tube": "A4",
+      "where": {
+        "rack": "r15_src",
+        "slot": "A4"
+      },
+      "title": "The gripper is not confirmed empty",
+      "happened": "The finger opening is 20 mm: something is still between the fingers.",
+      "robot_did": "The arm stays locked.",
+      "you_do": [
+        "Take the tube out of the gripper.",
+        "Press Tube removed, or Stop job."
+      ],
+      "buttons": [
+        "tube_removed",
+        "stop"
+      ],
+      "answer": "tube_removed",
+      "outcome": null,
+      "t_job_s": 51.198,
+      "wall": "14:02:51",
+      "waited_s": 25.0,
+      "answered_wall": "14:03:16"
+    }
+  ],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "14:02:00",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 3.0,
+      "wall": "14:02:03",
+      "state": "running"
+    },
+    {
+      "t_job_s": 6.025,
+      "wall": "14:02:06",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 6.025,
+      "wall": "14:02:06",
+      "state": "running"
+    },
+    {
+      "t_job_s": 25.898,
+      "wall": "14:02:25",
+      "state": "stopped"
+    },
+    {
+      "t_job_s": 76.498,
+      "wall": "14:03:16",
+      "operator": "tube_removed",
+      "message": "M1"
+    },
+    {
+      "t_job_s": 80.498,
+      "wall": "14:03:20",
+      "operator": "area_clear",
+      "message": "M1"
+    },
+    {
+      "t_job_s": 87.041,
+      "wall": "14:03:27",
+      "robot": "resumed slowly"
+    },
+    {
+      "t_job_s": 87.041,
+      "wall": "14:03:27",
+      "state": "running"
+    },
+    {
+      "t_job_s": 110.097,
+      "wall": "14:03:50",
+      "state": "done"
+    }
+  ],
+  "final_error": null
+}

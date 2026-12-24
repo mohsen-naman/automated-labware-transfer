@@ -1,0 +1,10 @@
+# T039j, ALT Coordinator B, .worktrees/coord-b on coord/T039j (from main a0103cd)
+git switch -c coord/T039j main
+RUN=benchmark/runs/20261215-1147-T039j; mkdir -p "$RUN"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+date > "$RUN/start_end.txt"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+for I in tube15 tube50; do
+  .venv/bin/python tools/t034_check.py "$RUN/clean_$I" --items $I --transfers 100 --seed-base 40700000 --layout random > "$RUN/clean_$I.log" 2>&1 &
+  .venv/bin/python tools/t034_faults.py "$RUN/faults_$I" --items $I --kinds missing,blocked,moved --cases 10 --seed-base 40800000 --layout random > "$RUN/faults_$I.log" 2>&1 &
+done; wait; date >> "$RUN/start_end.txt"

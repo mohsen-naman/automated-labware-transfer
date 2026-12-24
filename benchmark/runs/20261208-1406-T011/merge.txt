@@ -1,0 +1,2 @@
+merged 275 cases from 4 parts into .worktrees/coord-T011/benchmark/runs/20261208-1406-T011 (full run)
+clean: 300/300 succeeded, false stops 0; silent failures 0, unsafe 0, errors 0

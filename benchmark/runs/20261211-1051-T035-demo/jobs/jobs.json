@@ -1,0 +1,803 @@
+{
+ "seed_base": 35310000,
+ "job_seed": 35310777,
+ "official": true,
+ "run": {
+  "command": "python tools/t035_demo_check.py jobs benchmark/runs/20261211-1051-T035-demo/jobs --official --seed-base 35310000 --job-seed 35310777 --n 40 --items 30 --procs 6",
+  "cwd": ".worktrees/coord",
+  "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": 35310000,
+  "official": true
+ },
+ "jobs": [
+  {
+   "name": "j00",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j01",
+   "size": 50,
+   "slots": [
+    "A3",
+    "A4",
+    "B4",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": 4,
+   "stop": null
+  },
+  {
+   "name": "j02",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 16
+  },
+  {
+   "name": "j03",
+   "size": 50,
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j04",
+   "size": 15,
+   "slots": [
+    "A4",
+    "B1",
+    "B3",
+    "B6",
+    "C2",
+    "C6",
+    "D5"
+   ],
+   "loads": 2,
+   "pause": 4,
+   "stop": null
+  },
+  {
+   "name": "j05",
+   "size": 50,
+   "slots": [
+    "A2",
+    "A3",
+    "B1",
+    "B3",
+    "B4"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j06",
+   "size": 15,
+   "slots": [
+    "A2",
+    "C2",
+    "C3"
+   ],
+   "loads": 1,
+   "pause": 2,
+   "stop": null
+  },
+  {
+   "name": "j07",
+   "size": 50,
+   "slots": [
+    "A2",
+    "A3",
+    "A4",
+    "C2",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "j08",
+   "size": 15,
+   "slots": [
+    "A4",
+    "B4",
+    "D2"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j09",
+   "size": 50,
+   "slots": [
+    "A1",
+    "A2",
+    "A4",
+    "B2",
+    "B4"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "j10",
+   "size": 15,
+   "slots": [
+    "A2",
+    "A5",
+    "C6",
+    "D1"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j11",
+   "size": 50,
+   "slots": [
+    "A1",
+    "A2",
+    "A4",
+    "B2",
+    "B4",
+    "C3",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": 6,
+   "stop": null
+  },
+  {
+   "name": "j12",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "j13",
+   "size": 50,
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j14",
+   "size": 15,
+   "slots": "all",
+   "loads": 2,
+   "pause": 10,
+   "stop": null
+  },
+  {
+   "name": "j15",
+   "size": 50,
+   "slots": [
+    "B1",
+    "B4",
+    "C2",
+    "C3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j16",
+   "size": 15,
+   "slots": [
+    "A2",
+    "B6",
+    "C4",
+    "D5"
+   ],
+   "loads": 1,
+   "pause": 2,
+   "stop": null
+  },
+  {
+   "name": "j17",
+   "size": 50,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 8
+  },
+  {
+   "name": "j18",
+   "size": 15,
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j19",
+   "size": 50,
+   "slots": [
+    "A3",
+    "B2",
+    "B4"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 3
+  },
+  {
+   "name": "j20",
+   "size": 15,
+   "slots": [
+    "A1",
+    "A4",
+    "B4",
+    "C6"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j21",
+   "size": 50,
+   "slots": "all",
+   "loads": 1,
+   "pause": 9,
+   "stop": null
+  },
+  {
+   "name": "j22",
+   "size": 15,
+   "slots": [
+    "A4",
+    "B3",
+    "B4",
+    "D3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 4
+  },
+  {
+   "name": "j23",
+   "size": 50,
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j24",
+   "size": 15,
+   "slots": "all",
+   "loads": 2,
+   "pause": 16,
+   "stop": null
+  },
+  {
+   "name": "j25",
+   "size": 50,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j26",
+   "size": 15,
+   "slots": [
+    "A1",
+    "B4",
+    "B5"
+   ],
+   "loads": 1,
+   "pause": 2,
+   "stop": null
+  },
+  {
+   "name": "j27",
+   "size": 50,
+   "slots": [
+    "B1",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 7
+  },
+  {
+   "name": "j28",
+   "size": 15,
+   "slots": [
+    "C2",
+    "C6"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j29",
+   "size": 50,
+   "slots": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B3",
+    "C1",
+    "C4"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 10
+  },
+  {
+   "name": "j30",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j31",
+   "size": 50,
+   "slots": [
+    "A3",
+    "A4",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": 3,
+   "stop": null
+  },
+  {
+   "name": "j32",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 22
+  },
+  {
+   "name": "j33",
+   "size": 50,
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j34",
+   "size": 15,
+   "slots": [
+    "A2",
+    "A4",
+    "B6",
+    "C3",
+    "D1",
+    "D2"
+   ],
+   "loads": 2,
+   "pause": 4,
+   "stop": null
+  },
+  {
+   "name": "j35",
+   "size": 50,
+   "slots": [
+    "A4",
+    "B1",
+    "B4",
+    "C1",
+    "C3",
+    "C4"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j36",
+   "size": 15,
+   "slots": "all",
+   "loads": 1,
+   "pause": 8,
+   "stop": null
+  },
+  {
+   "name": "j37",
+   "size": 50,
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 12
+  },
+  {
+   "name": "j38",
+   "size": 15,
+   "slots": [
+    "A6",
+    "B5"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "j39",
+   "size": 50,
+   "slots": [
+    "B1",
+    "B2",
+    "B3",
+    "C2"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "i00",
+   "size": "cryo2",
+   "slots": [
+    "A4",
+    "A5",
+    "A6",
+    "C1",
+    "C2",
+    "C6"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i01",
+   "size": "bottle100",
+   "slots": "all",
+   "loads": 1,
+   "pause": 3,
+   "stop": null
+  },
+  {
+   "name": "i02",
+   "size": "bottle250",
+   "slots": [
+    "A2",
+    "B1"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "i03",
+   "size": "cryo2",
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i04",
+   "size": "bottle100",
+   "slots": "all",
+   "loads": 2,
+   "pause": 2,
+   "stop": null
+  },
+  {
+   "name": "i05",
+   "size": "bottle250",
+   "slots": [
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i06",
+   "size": "cryo2",
+   "slots": [
+    "C1",
+    "C3",
+    "C5",
+    "C6"
+   ],
+   "loads": 1,
+   "pause": 4,
+   "stop": null
+  },
+  {
+   "name": "i07",
+   "size": "bottle100",
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 5
+  },
+  {
+   "name": "i08",
+   "size": "bottle250",
+   "slots": [
+    "A1",
+    "A3",
+    "B3"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i09",
+   "size": "cryo2",
+   "slots": [
+    "C1",
+    "C3"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 4
+  },
+  {
+   "name": "i10",
+   "size": "bottle100",
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i11",
+   "size": "bottle250",
+   "slots": "all",
+   "loads": 1,
+   "pause": 5,
+   "stop": null
+  },
+  {
+   "name": "i12",
+   "size": "cryo2",
+   "slots": [
+    "A4",
+    "A6",
+    "C6"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 3
+  },
+  {
+   "name": "i13",
+   "size": "bottle100",
+   "slots": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i14",
+   "size": "bottle250",
+   "slots": "all",
+   "loads": 2,
+   "pause": 4,
+   "stop": null
+  },
+  {
+   "name": "i15",
+   "size": "cryo2",
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i16",
+   "size": "bottle100",
+   "slots": "all",
+   "loads": 1,
+   "pause": 2,
+   "stop": null
+  },
+  {
+   "name": "i17",
+   "size": "bottle250",
+   "slots": [
+    "A2",
+    "A3",
+    "B1",
+    "B2"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 2
+  },
+  {
+   "name": "i18",
+   "size": "cryo2",
+   "slots": [
+    "A1",
+    "A2",
+    "A4",
+    "A6",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i19",
+   "size": "bottle100",
+   "slots": [
+    "A1",
+    "B2"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": 3
+  },
+  {
+   "name": "i20",
+   "size": "bottle250",
+   "slots": [
+    "A2",
+    "B1",
+    "B3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i21",
+   "size": "cryo2",
+   "slots": [
+    "A1",
+    "A2",
+    "A6",
+    "C1",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "loads": 1,
+   "pause": 5,
+   "stop": null
+  },
+  {
+   "name": "i22",
+   "size": "bottle100",
+   "slots": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": 5
+  },
+  {
+   "name": "i23",
+   "size": "bottle250",
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i24",
+   "size": "cryo2",
+   "slots": [
+    "A1",
+    "A2",
+    "A3",
+    "A5",
+    "C1",
+    "C3",
+    "C4",
+    "C6"
+   ],
+   "loads": 2,
+   "pause": 7,
+   "stop": null
+  },
+  {
+   "name": "i25",
+   "size": "bottle100",
+   "slots": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "loads": 1,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i26",
+   "size": "bottle250",
+   "slots": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "loads": 1,
+   "pause": 3,
+   "stop": null
+  },
+  {
+   "name": "i27",
+   "size": "cryo2",
+   "slots": "all",
+   "loads": 1,
+   "pause": null,
+   "stop": 7
+  },
+  {
+   "name": "i28",
+   "size": "bottle100",
+   "slots": [
+    "A1",
+    "A2",
+    "B3"
+   ],
+   "loads": 2,
+   "pause": null,
+   "stop": null
+  },
+  {
+   "name": "i29",
+   "size": "bottle250",
+   "slots": "all",
+   "loads": 2,
+   "pause": null,
+   "stop": 8
+  }
+ ]
+}

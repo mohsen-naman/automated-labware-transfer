@@ -1,0 +1,29 @@
+library states {'15L1': 53, '15L2': 106, '50L1': 21, '50L2': 40} edges {'15L1': 618, '15L2': 1316, '50L1': 106, '50L2': 251} max_branches {'15L1': 3, '15L2': 3, '50L1': 2, '50L2': 2} log []
+library-items states {'cryo2L1': 13, 'cryo2L2': 24, 'bottle100L1': 7, 'bottle100L2': 12, 'bottle250L1': 7, 'bottle250L2': 12} edges {'cryo2L1': 78, 'cryo2L2': 155, 'bottle100L1': 21, 'bottle100L2': 41, 'bottle250L1': 21, 'bottle250L2': 41} max_branches {'cryo2L1': 1, 'cryo2L2': 1, 'bottle100L1': 1, 'bottle100L2': 1, 'bottle250L1': 1, 'bottle250L2': 1} log []
+Fri Dec 11 12:37:54 CET 2026
+# 2
+exit 0
+exported 21 robot bodies, 28 meshes, faces 185489 -> 39910, fk check [7.796303550071736e-16, 7.796303550071736e-16] m, 1.53 MB
+# 2b
+exit 0
+exported 21 robot bodies, 28 meshes, faces 185489 -> 39910, fk check [7.796303550071736e-16, 7.796303550071736e-16, 7.796303550071736e-16] m, 1.55 MB
+# 3
+exit 0
+demo built in .worktrees/coord/benchmark/runs/20261211-1051-T035-demo/demo: 15 files, 2.60 MB; {"15L1": {"edges": 618, "states": 53, "body_deg_before_correction": 46.62, "descend_turns_differ": []}, "15L2": {"edges": 1316, "states": 106, "body_deg_before_correction": 48.84, "descend_turns_differ": []}, "50L1": {"edges": 106, "states": 21, "body_deg_before_correction": 3.43, "descend_turns_differ": []}, "50L2": {"edges": 251, "states": 40, "body_deg_before_correction": 3.42, "descend_turns_differ": []}, "cryo2L1": {"edges": 78, "states": 13, "body_deg_before_correction": 2.49, "descend_turns_differ": []}, "cryo2L2": {"edges": 155, "states": 24, "body_deg_before_correction": 2.25, "descend_turns_differ": []}, "bottle100L1": {"edges": 21, "states": 7, "body_deg_before_correction": 1.32, "descend_turns_differ": []}, "bottle100L2": {"edges": 41, "states": 12, "body_deg_before_correction": 1.36, "descend_turns_differ": []}, "bottle250L1": {"edges": 21, "states": 7, "body_deg_before_correction": 1.17, "descend_turns_differ": []}, "bottle250L2": {"edges": 41, "states": 12, "body_deg_before_correction": 1.88, "descend_turns_differ": []}}
+Fri Dec 11 12:38:09 CET 2026
+# 4
+exit 0
+70
+[   953 s] i27 exit 0: WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+[   963 s] i28 exit 0: WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+[   969 s] i29 exit 0: WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+Fri Dec 11 12:54:18 CET 2026
+# 5
+exit 0
+Fri Dec 11 12:54:26 CET 2026
+# 6
+exit 0
+file: ran pass fit pass taps pass targets pass job_screen pass check pass live pass view pass pause pass stop pass swap pass report pass downloads pass local pass words pass items pass hook pass
+web: ran pass fit pass taps pass targets pass job_screen pass check pass live pass view pass pause pass stop pass swap pass report pass downloads pass local pass words pass items pass hook pass
+size 2.61 MB (limit 20.0), manifest ok; all pass: True
+Fri Dec 11 12:57:29 CET 2026

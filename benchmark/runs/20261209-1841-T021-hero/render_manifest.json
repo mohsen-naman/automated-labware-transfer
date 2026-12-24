@@ -1,0 +1,446 @@
+{
+  "task": "T014",
+  "evidence": "rendered media from simulation runs (development render unless run by the Coordinator from a task file)",
+  "renderer": "Blender 5.3 EEVEE (samples {'hero': 24, 'overview': 16, 'closeup': 16}) from replayed poses (D49); encoded H.264 by Blender",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "quick": false,
+  "snap_dt_s": 0.008333333333333333,
+  "close_up": {
+    "distance_m": 0.55,
+    "elevation_deg": -40.0,
+    "az_offset_deg": 90.0,
+    "lead_s": 0.3,
+    "drop_m": 0.09,
+    "look_z_m": 0.08,
+    "focus_tau_s": 0.35
+  },
+  "article_assets_bytes_at_render": 13139984,
+  "clips": {
+    "hero": {
+      "clip": "hero",
+      "kind": "clean",
+      "segments": [
+        [
+          "T016-15",
+          0,
+          null
+        ],
+        [
+          "T016-50",
+          0,
+          null
+        ]
+      ],
+      "why": "The final version: ten 15 mL then ten 50 mL clean transfers by the full system, hero view, 2x.",
+      "quick": false,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "speed": 2.0,
+      "inset": false,
+      "sides": [
+        {
+          "study": "T016-15",
+          "run": "benchmark/runs/20261208-1623-T016-15",
+          "seed_base": 20261214,
+          "supervised": true,
+          "kind": "clean",
+          "index": 0,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": "r15_src",
+            "clean_per_job": 10,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "kind",
+              "index",
+              "conditions",
+              "picks",
+              "corrections_applied",
+              "rack_offsets",
+              "memory_chain_ok",
+              "transfers"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 27.5,
+          "key_numbers": {
+            "transfers": 10,
+            "classes": [
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed"
+            ],
+            "cycle_s": [
+              5.481,
+              5.048,
+              5.033,
+              5.086,
+              5.105,
+              5.17,
+              5.268,
+              5.273,
+              7.083,
+              5.055
+            ]
+          },
+          "outcome_text": null,
+          "sim_end_s": 59.5,
+          "snapshots": 7141
+        },
+        {
+          "study": "T016-50",
+          "run": "benchmark/runs/20261208-1623-T016-50",
+          "seed_base": 20261215,
+          "supervised": true,
+          "kind": "clean",
+          "index": 0,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": "r50_src",
+            "clean_per_job": 10,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "kind",
+              "index",
+              "conditions",
+              "picks",
+              "corrections_applied",
+              "rack_offsets",
+              "memory_chain_ok",
+              "transfers"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 33.0,
+          "key_numbers": {
+            "transfers": 10,
+            "classes": [
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed"
+            ],
+            "cycle_s": [
+              5.907,
+              6.82,
+              6.922,
+              6.721,
+              6.871,
+              6.705,
+              6.711,
+              6.652,
+              6.774,
+              6.784
+            ]
+          },
+          "outcome_text": null,
+          "sim_end_s": 72.817,
+          "snapshots": 8739
+        }
+      ],
+      "hero_view_check": {
+        "robot_closest_to_image_edge_px": 135.9,
+        "at_state": 27,
+        "robot_closest_to_camera_m": 1.951,
+        "racks_in_use": [
+          "r15_dst",
+          "r15_src",
+          "r50_dst",
+          "r50_src"
+        ],
+        "racks_closest_to_image_edge_px": 137.3,
+        "states_with_a_rack_cut": 0,
+        "states_checked": 663,
+        "image": [
+          1920,
+          1080
+        ]
+      },
+      "start_still": {
+        "file": "hero_start.jpg",
+        "frame": 0,
+        "segment": [
+          "T016-15",
+          0,
+          null
+        ],
+        "sim_t": 0.001,
+        "size": [
+          1920,
+          1080
+        ],
+        "overlay": false,
+        "bytes": 243405,
+        "sha256": "51f8a1111b95c008d2545ff543d01401dcb377c64cc8d711d35750e3f39a56f8"
+      },
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 2078,
+      "frames_full_clip": 2078,
+      "video_s": 69.3,
+      "video_s_full_clip": 69.3,
+      "segments_rendered": [
+        {
+          "study": "T016-15",
+          "job": 0,
+          "transfer": null,
+          "sim_window": [
+            0.001,
+            59.5
+          ],
+          "frames": [
+            0,
+            938
+          ]
+        },
+        {
+          "study": "T016-50",
+          "job": 0,
+          "transfer": null,
+          "sim_window": [
+            0.001,
+            72.817
+          ],
+          "frames": [
+            939,
+            2077
+          ]
+        }
+      ],
+      "sim_s": 132.31,
+      "close_up_aim": null,
+      "captions": [
+        [
+          {
+            "t": 7.809,
+            "text": "Placed 0.47 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 12.851,
+            "text": "Placed 0.34 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 17.902,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 22.982,
+            "text": "Placed 0.06 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 28.081,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 33.257,
+            "text": "Placed 0.15 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 38.511,
+            "text": "Placed 0.32 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 43.786,
+            "text": "Placed 0.13 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 50.862,
+            "text": "Placed 0.12 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 55.936,
+            "text": "Placed 0.39 mm from the slot centre",
+            "style": "acted"
+          }
+        ],
+        [
+          {
+            "t": 8.201,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 15.029,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 21.961,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 28.684,
+            "text": "Placed 0.13 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 35.557,
+            "text": "Placed 0.19 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 42.245,
+            "text": "Placed 0.15 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 48.95,
+            "text": "Placed 0.26 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 55.631,
+            "text": "Placed 0.2 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 62.404,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 69.17,
+            "text": "Placed 0.12 mm from the slot centre",
+            "style": "acted"
+          }
+        ]
+      ],
+      "file": "hero.mp4",
+      "bytes": 10793947,
+      "sha256": "33efcba7afe71b1f8b951c357d2cd1a5cb29e5a817f5e21cc9f5bb92688e9408",
+      "poster": "hero_poster.jpg",
+      "poster_sha256": "f07566daa73c884fa4a002284f162c6d3c790d2fe7d4c3a6ce1044ea0a5e1735",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 1500,
+      "over_d24_clip_limit": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1920,
+            1080
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.6,
+          "render_s": 10682.8,
+          "s_per_frame": 21.494,
+          "samples": 24
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1920,
+            1080
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.6,
+          "render_s": 10696.6,
+          "s_per_frame": 21.522,
+          "samples": 24
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1920,
+            1080
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.6,
+          "render_s": 10696.8,
+          "s_per_frame": 21.523,
+          "samples": 24
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1920,
+            1080
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.5,
+          "render_s": 10684.1,
+          "s_per_frame": 21.497,
+          "samples": 24
+        }
+      ],
+      "wall_s": 10945.6
+    }
+  },
+  "total_bytes": 10793947
+}

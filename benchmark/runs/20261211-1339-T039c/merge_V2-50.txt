@@ -1,0 +1,2 @@
+merged 100 cases from 3 parts into .worktrees/coord/benchmark/runs/20261211-1339-T039c/V2-50 (full run)
+clean: 1000/1000 succeeded, false stops 0; silent failures 0, unsafe 0, errors 0

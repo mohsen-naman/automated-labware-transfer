@@ -1,0 +1,25 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-T035-S6,1,1,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,6.0,5.8,,,"placed, corrected"
+J-T035-S6,2,1,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,11.8,6.7,,,"placed, corrected"
+J-T035-S6,3,1,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,18.6,6.7,,,"placed, corrected"
+J-T035-S6,4,1,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,25.3,6.7,,,"placed, corrected"
+J-T035-S6,5,1,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,32.0,6.6,,,"placed, corrected"
+J-T035-S6,6,1,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,38.6,6.5,,,"placed, corrected"
+J-T035-S6,7,1,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,45.2,6.6,,,"placed, corrected"
+J-T035-S6,8,1,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,51.8,6.6,,,"placed, corrected"
+J-T035-S6,9,1,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,58.3,6.5,,,"placed, corrected"
+J-T035-S6,10,1,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,64.8,6.4,,,"placed, corrected"
+J-T035-S6,11,1,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,71.2,6.4,,,"placed, corrected"
+J-T035-S6,12,1,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,77.6,6.5,,,"placed, corrected"
+J-T035-S6,13,2,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,177.2,5.8,,,placed
+J-T035-S6,14,2,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,183.0,6.7,,,placed
+J-T035-S6,15,2,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,189.7,6.7,,,placed
+J-T035-S6,16,2,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,196.4,6.7,,,placed
+J-T035-S6,17,2,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,203.1,6.6,,,placed
+J-T035-S6,18,2,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,209.8,6.5,,,placed
+J-T035-S6,19,2,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,216.3,6.6,,,placed
+J-T035-S6,20,2,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,222.9,6.6,,,placed
+J-T035-S6,21,2,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,229.5,6.5,,,placed
+J-T035-S6,22,2,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,235.9,6.4,,,placed
+J-T035-S6,23,2,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,242.3,6.4,,,placed
+J-T035-S6,24,2,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,248.7,6.5,,,placed

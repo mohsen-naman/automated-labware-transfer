@@ -1,0 +1,156 @@
+{
+  "clean": {
+    "planned": 300,
+    "transfers": 300,
+    "succeeded": 299,
+    "success_ci95": [
+      0.9814,
+      0.9994
+    ],
+    "false_stops": 0,
+    "false_stop_ci95": [
+      0.0,
+      0.0126
+    ],
+    "classes": {
+      "completed": 299,
+      "flagged": 0,
+      "safe_stop": 0,
+      "silent_failure": 1,
+      "unsafe": 0,
+      "not_attempted": 0
+    },
+    "audit_seated_agrees": 292,
+    "cycle_s": {
+      "mean": 14.448,
+      "p50": 14.432,
+      "p95": 17.116,
+      "max": 17.629
+    },
+    "memory_chain_ok": true,
+    "checks_would_act": 0
+  },
+  "faults": {
+    "missing": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 50,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.0,
+        0.0714
+      ],
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "slip_lift": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 47,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 2,
+        "unsafe": 1
+      },
+      "completed_ci95": [
+        0.8378,
+        0.9794
+      ],
+      "safe_or_completed": 47,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "slip_carry": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 40,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 10,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.6696,
+        0.8876
+      ],
+      "safe_or_completed": 40,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "blocked": {
+      "planned": 50,
+      "cases": 49,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 3,
+        "unsafe": 46
+      },
+      "completed_ci95": [
+        0.0,
+        0.0727
+      ],
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 49
+    },
+    "shifted": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 20,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 28,
+        "unsafe": 2
+      },
+      "completed_ci95": [
+        0.2761,
+        0.5382
+      ],
+      "safe_or_completed": 20,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 18
+    }
+  },
+  "errors": [
+    {
+      "kind": "blocked",
+      "index": 34,
+      "error": "SimulationReset: MuJoCo reset the simulation (bad acceleration, dof 80) during retract",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 531, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 347, in run_fault_case\n    f, q = t7.transfer(job, src, dst, follow_slot, q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 531, in transfer\n    ex.run(retract, cart_v(retract, tr.FINE_STEP, SPEED[\"retract\"]), \"retract\", timing)\n  File \".worktrees/coord/tools/t005_gates_check.py\", line 124, in run\n    self.seconds(waypoint_seconds(q_prev, q, v_max, c.model.opt.timestep))\n  File \".worktrees/coord/tools/t005_gates_check.py\", line 116, in seconds\n    self.step(max(1, int(round(s / self.cell.model.opt.timestep))))\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 140, in clocked\n    step(1)\n  File \".worktrees/coord/tools/t005_gates_check.py\", line 89, in step\n    raise SimulationReset(f\"MuJoCo reset the simulation (bad acceleration, dof \"\nt005_gates_check.SimulationReset: MuJoCo reset the simulation (bad acceleration, dof 80) during retract\n",
+      "wall_s": 13.2
+    }
+  ],
+  "rack_offsets": {
+    "measurements": 1644,
+    "error_mm": {
+      "mean": 0.22,
+      "p95": 0.41,
+      "max": 0.89
+    },
+    "corrections_applied": 0
+  },
+  "totals": {
+    "cases": 549,
+    "silent_failures": 94,
+    "unsafe": 49,
+    "errors": 1
+  },
+  "registered_run": true,
+  "wall_min": 148.7
+}

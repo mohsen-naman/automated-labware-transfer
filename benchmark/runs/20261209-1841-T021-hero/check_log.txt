@@ -1,0 +1,11 @@
+[hero]
+  replay T016-15 clean 0: matched, setup matched (28.5 s) {'transfers': 10, 'completed': 10}
+  replay T016-50 clean 0: matched, setup matched (33.2 s) {'transfers': 10, 'completed': 10}
+  frames: {'frames': 2078, 'rendered_per_view': 1988, 'views': {'hero': 1}, 'view_size': [1920, 1080], 'hero_view_check': {'robot_closest_to_image_edge_px': 135.9, 'at_state': 27, 'robot_closest_to_camera_m': 1.94, 'racks_in_use': ['r15_dst', 'r15_src', 'r50_dst', 'r50_src'], 'racks_closest_to_image_edge_px': 137.3, 'states_with_a_rack_cut': 0, 'states_checked': 1986, 'image': [1920, 1080]}}
+    frames 894-938  10 / 10 placed · worst 0.47 mm  [benchmark/runs/20261208-1623-T016-15/cases.jsonl, clean 0: transfers[].seated and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)]
+    frames 2033-2077  10 / 10 placed · worst 0.26 mm  [benchmark/runs/20261208-1623-T016-50/cases.jsonl, clean 0: transfers[].seated and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)]
+  on screen: 27 distinct strings, banned words: none
+
+2/2 replays matched their records
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

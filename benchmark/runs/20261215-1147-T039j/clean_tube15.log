@@ -1,0 +1,123 @@
+tube15 job 0: 10 transfers, 0 not placed ok, 127.2 s wall
+tube15 job 1: 10 transfers, 0 not placed ok, 115.5 s wall
+tube15 job 2: 10 transfers, 0 not placed ok, 112.1 s wall
+tube15 job 3: 10 transfers, 0 not placed ok, 97.4 s wall
+tube15 job 4: 10 transfers, 0 not placed ok, 125.8 s wall
+tube15 job 5: 10 transfers, 0 not placed ok, 114.5 s wall
+tube15 job 6: 10 transfers, 0 not placed ok, 121.8 s wall
+tube15 job 7: 10 transfers, 0 not placed ok, 124.9 s wall
+tube15 job 8: 10 transfers, 0 not placed ok, 142.6 s wall
+tube15 job 9: 10 transfers, 0 not placed ok, 120.4 s wall
+{
+ "tube15": {
+  "transfers": 100,
+  "placed_ok": 100,
+  "limit_xy_mm": 2.0,
+  "outcomes": {
+   "placed": 10,
+   "placed with correction": 90
+  },
+  "errors": [],
+  "seat_xy_err_mm": {
+   "n": 100,
+   "mean": 0.629,
+   "p95": 1.181,
+   "min": 0.01,
+   "max": 1.49
+  },
+  "seat_z_err_mm": {
+   "n": 100,
+   "mean": -0.595,
+   "p95": -0.52,
+   "min": -0.75,
+   "max": -0.52
+  },
+  "tilt_deg": {
+   "n": 100,
+   "mean": 0.018,
+   "p95": 0.07,
+   "min": 0.0,
+   "max": 0.14
+  },
+  "robot_cycle_s": {
+   "n": 100,
+   "mean": 5.505,
+   "p95": 6.82,
+   "min": 4.574,
+   "max": 7.023
+  },
+  "min_grip_force_frac": {
+   "n": 100,
+   "mean": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  },
+  "creep_mm": {
+   "n": 100,
+   "mean": 1.21,
+   "p95": 1.653,
+   "min": 0.298,
+   "max": 1.868
+  },
+  "creep_tilt_deg": {
+   "n": 100,
+   "mean": 0.089,
+   "p95": 0.169,
+   "min": 0.005,
+   "max": 0.249
+  },
+  "peak_lower_effort_nm": {
+   "n": 100,
+   "mean": 8.109,
+   "p95": 9.96,
+   "min": 7.58,
+   "max": 10.01
+  },
+  "grasp_gap_mm": {
+   "n": 100,
+   "mean": 20.195,
+   "p95": 20.5,
+   "min": 19.76,
+   "max": 20.5
+  },
+  "release_gap_mm": {
+   "n": 100,
+   "mean": 20.18,
+   "p95": 20.49,
+   "min": 19.83,
+   "max": 20.5
+  },
+  "gate_trips": 0,
+  "non_relook_actions": 0,
+  "relooks": 0,
+  "robot_contact_transfers": 0,
+  "nonpad_contact_transfers": 0,
+  "neighbour_over_2mm": 0,
+  "neighbour_move_mm": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "aligned": 100,
+  "look_move_s": null,
+  "audit": {
+   "seated": 100
+  },
+  "camera_err_mm": {
+   "n": 100,
+   "mean": 0.31,
+   "p95": 0.492,
+   "min": 0.036,
+   "max": 0.526
+  },
+  "camera_err_mean_xy_mm": [
+   -0.004,
+   0.111
+  ]
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

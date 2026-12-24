@@ -1,0 +1,14 @@
+{
+ "format": "labware-layout/1",
+ "name": "Offset bottle100",
+ "cell": "items",
+ "holders": {
+  "c2_src": "L-far",
+  "c2_dst": "F-far",
+  "b100_src": "BR-far",
+  "b100_dst": "R-far",
+  "b250_src": "FR-far",
+  "b250_dst": "BL-far"
+ },
+ "saved": "2026-12-16T10:42:37"
+}

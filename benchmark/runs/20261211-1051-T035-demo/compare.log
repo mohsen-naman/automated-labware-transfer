@@ -1,0 +1,71 @@
+j00 15 mL, all slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.58 path_mm 5.72
+j01 50 mL, 6 slots, 1 load(s), Pause before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.419 path_mm 4.32
+j02 15 mL, all slots, 1 load(s), Stop before 16: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.375 path_mm 2.54
+j03 50 mL, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.415 path_mm 4.27
+j04 15 mL, 7 slots, 2 load(s), Pause before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.349 path_mm 3.38
+j05 50 mL, 5 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.41 path_mm 4.18
+j06 15 mL, 3 slots, 1 load(s), Pause before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.56 path_mm 5.39
+j07 50 mL, 5 slots, 1 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.454 path_mm 3.75
+j08 15 mL, 3 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.352 path_mm 3.59
+j09 50 mL, 5 slots, 2 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.329 path_mm 2.41
+j10 15 mL, 4 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.569 path_mm 5.85
+j11 50 mL, 7 slots, 1 load(s), Pause before 6: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.36 path_mm 3.72
+j12 15 mL, all slots, 1 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.556 path_mm 4.87
+j13 50 mL, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.415 path_mm 4.27
+j14 15 mL, all slots, 2 load(s), Pause before 10: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.433 path_mm 4.28
+j15 50 mL, 4 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.337 path_mm 3.17
+j16 15 mL, 4 slots, 1 load(s), Pause before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.522 path_mm 5.32
+j17 50 mL, all slots, 1 load(s), Stop before 8: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.47 path_mm 4.34
+j18 15 mL, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.58 path_mm 5.72
+j19 50 mL, 3 slots, 2 load(s), Stop before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.309 path_mm 2.56
+j20 15 mL, 4 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.524 path_mm 5.09
+j21 50 mL, all slots, 1 load(s), Pause before 9: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.482 path_mm 4.97
+j22 15 mL, 4 slots, 1 load(s), Stop before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.301 path_mm 2.1
+j23 50 mL, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.415 path_mm 4.27
+j24 15 mL, all slots, 2 load(s), Pause before 16: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.523 path_mm 5.16
+j25 50 mL, all slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.234 path_mm 2.42
+j26 15 mL, 3 slots, 1 load(s), Pause before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.403 path_mm 3.67
+j27 50 mL, 7 slots, 1 load(s), Stop before 7: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.536 path_mm 5.05
+j28 15 mL, 2 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.566 path_mm 5.49
+j29 50 mL, 8 slots, 2 load(s), Stop before 10: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.451 path_mm 4.65
+j30 15 mL, all slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.58 path_mm 5.72
+j31 50 mL, 3 slots, 1 load(s), Pause before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.23 path_mm 2.38
+j32 15 mL, all slots, 1 load(s), Stop before 22: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.375 path_mm 2.54
+j33 50 mL, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.415 path_mm 4.27
+j34 15 mL, 6 slots, 2 load(s), Pause before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.516 path_mm 5.26
+j35 50 mL, 6 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.352 path_mm 3.63
+j36 15 mL, all slots, 1 load(s), Pause before 8: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.58 path_mm 5.72
+j37 50 mL, all slots, 1 load(s), Stop before 12: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.448 path_mm 4.18
+j38 15 mL, 2 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.436 path_mm 3.97
+j39 50 mL, 4 slots, 2 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.365 path_mm 2.85
+i00 cryo2, 6 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.392 path_mm 4.2
+i01 bottle100, all slots, 1 load(s), Pause before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.376 path_mm 2.73
+i02 bottle250, 2 slots, 1 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.577 path_mm 6.62
+i03 cryo2, all slots, 2 load(s): pass boundary_each_s 0.001 boundary_max_s 0.001 cycle_s 0.001 job_s 0.001 path_deg 0.411 path_mm 4.41
+i04 bottle100, all slots, 2 load(s), Pause before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.563 path_mm 4.09
+i05 bottle250, 5 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.265 path_mm 3.7
+i06 cryo2, 4 slots, 1 load(s), Pause before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.001 job_s 0.001 path_deg 0.397 path_mm 2.54
+i07 bottle100, all slots, 1 load(s), Stop before 5: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.513 path_mm 2.8
+i08 bottle250, 3 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.537 path_mm 7.5
+i09 cryo2, 2 slots, 2 load(s), Stop before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.367 path_mm 2.94
+i10 bottle100, all slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.359 path_mm 2.61
+i11 bottle250, all slots, 1 load(s), Pause before 5: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.291 path_mm 4.06
+i12 cryo2, 3 slots, 1 load(s), Stop before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.305 path_mm 3.47
+i13 bottle100, 6 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.359 path_mm 2.61
+i14 bottle250, all slots, 2 load(s), Pause before 4: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.287 path_mm 4.0
+i15 cryo2, all slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.001 job_s 0.001 path_deg 0.411 path_mm 4.41
+i16 bottle100, all slots, 1 load(s), Pause before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.563 path_mm 4.09
+i17 bottle250, 4 slots, 1 load(s), Stop before 2: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.577 path_mm 6.62
+i18 cryo2, 8 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.374 path_mm 2.52
+i19 bottle100, 2 slots, 2 load(s), Stop before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.583 path_mm 3.67
+i20 bottle250, 3 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.287 path_mm 4.0
+i21 cryo2, 8 slots, 1 load(s), Pause before 5: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.001 job_s 0.001 path_deg 0.37 path_mm 3.17
+i22 bottle100, 6 slots, 1 load(s), Stop before 5: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.513 path_mm 2.8
+i23 bottle250, all slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.518 path_mm 7.23
+i24 cryo2, 8 slots, 2 load(s), Pause before 7: pass boundary_each_s 0.001 boundary_max_s 0.001 cycle_s 0.001 job_s 0.001 path_deg 0.382 path_mm 3.37
+i25 bottle100, 5 slots, 1 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.242 path_mm 1.76
+i26 bottle250, 3 slots, 1 load(s), Pause before 3: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.47 path_mm 5.91
+i27 cryo2, all slots, 1 load(s), Stop before 7: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.551 path_mm 6.28
+i28 bottle100, 3 slots, 2 load(s): pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.497 path_mm 3.6
+i29 bottle250, all slots, 2 load(s), Stop before 8: pass boundary_each_s 0.0 boundary_max_s 0.0 cycle_s 0.0 job_s 0.0 path_deg 0.518 path_mm 7.23
+70 of 70 jobs pass; worst {'boundary_each_s': 0.001, 'boundary_max_s': 0.001, 'cycle_s': 0.001, 'job_s': 0.001, 'finish_s': 0.001, 'path_deg': 0.583, 'path_mm': 7.5}; all pass: True

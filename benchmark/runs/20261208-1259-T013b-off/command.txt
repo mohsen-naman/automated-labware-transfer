@@ -1,0 +1,3 @@
+RUN="benchmark/runs/20261208-1259-T013b-off"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+.venv/bin/python tools/t008_study.py "$RUN" --study T013b-off 2>&1 | tee "$RUN/log.txt"

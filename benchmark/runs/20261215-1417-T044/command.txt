@@ -1,0 +1,6 @@
+# T044 (protocol T037, Addendum T044), ALT Coordinator, .worktrees/coord on coord/T044 (from main 5116815)
+git switch -c coord/T044 main
+D=benchmark/runs/20261215-1417-T044; mkdir -p "$D"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; /Applications/Blender.app/Contents/MacOS/Blender --version 2>/dev/null | head -1; sw_vers; sysctl -n hw.ncpu; echo "load at start:"; uptime; } > "$D/env.txt" 2>&1
+git diff --stat 694c6b3 main -- supervisor/agent_id.py supervisor/agent_id_model.pt supervisor/agent_id_model.json tools/t024_*.py > "$D/code_check.txt" 2>&1; echo "exit $?" >> "$D/code_check.txt"
+bash $D/run.sh    # replays, then the four sets, 3 processes at a time, each merged before the next (see run.sh)

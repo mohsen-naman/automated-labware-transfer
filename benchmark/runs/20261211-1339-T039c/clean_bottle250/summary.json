@@ -1,0 +1,117 @@
+{
+ "bottle250": {
+  "transfers": 100,
+  "placed_ok": 100,
+  "limit_xy_mm": 2.0,
+  "outcomes": {
+   "placed after re-seat": 5,
+   "placed with correction": 95
+  },
+  "errors": [],
+  "seat_xy_err_mm": {
+   "n": 100,
+   "mean": 0.586,
+   "p95": 1.111,
+   "min": 0.2,
+   "max": 1.21
+  },
+  "seat_z_err_mm": {
+   "n": 100,
+   "mean": -0.597,
+   "p95": -0.55,
+   "min": -0.66,
+   "max": -0.55
+  },
+  "tilt_deg": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "robot_cycle_s": {
+   "n": 100,
+   "mean": 12.001,
+   "p95": 13.7,
+   "min": 10.064,
+   "max": 16.318
+  },
+  "min_grip_force_frac": {
+   "n": 100,
+   "mean": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  },
+  "creep_mm": {
+   "n": 100,
+   "mean": 0.547,
+   "p95": 0.972,
+   "min": 0.081,
+   "max": 0.995
+  },
+  "creep_tilt_deg": {
+   "n": 100,
+   "mean": 0.033,
+   "p95": 0.059,
+   "min": 0.003,
+   "max": 0.072
+  },
+  "peak_lower_effort_nm": {
+   "n": 100,
+   "mean": 4.698,
+   "p95": 5.142,
+   "min": 3.81,
+   "max": 8.69
+  },
+  "grasp_gap_mm": {
+   "n": 100,
+   "mean": 53.95,
+   "p95": 53.96,
+   "min": 53.94,
+   "max": 53.96
+  },
+  "release_gap_mm": {
+   "n": 100,
+   "mean": 53.95,
+   "p95": 53.96,
+   "min": 53.94,
+   "max": 53.96
+  },
+  "gate_trips": 0,
+  "non_relook_actions": 5,
+  "relooks": 0,
+  "robot_contact_transfers": 0,
+  "nonpad_contact_transfers": 0,
+  "neighbour_over_2mm": 0,
+  "neighbour_move_mm": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "aligned": 100,
+  "look_move_s": {
+   "n": 65,
+   "mean": 0.541,
+   "p95": 0.572,
+   "min": 0.511,
+   "max": 0.572
+  },
+  "audit": {
+   "seated": 100
+  },
+  "camera_err_mm": {
+   "n": 100,
+   "mean": 0.274,
+   "p95": 0.441,
+   "min": 0.082,
+   "max": 0.51
+  },
+  "camera_err_mean_xy_mm": [
+   -0.001,
+   0.266
+  ]
+ }
+}

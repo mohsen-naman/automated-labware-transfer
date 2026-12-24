@@ -1,0 +1,51 @@
+{
+ "clip": "slip_carry",
+ "file": "slip_carry.mp4",
+ "sha256": "a79e0c382dda4fd5367be0804b82301f29e4f03df42dac8d5b5c2718fc9402e3",
+ "bytes": 1839056,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL weak grip in the carry. Off: silent failure, 23.5 mm off; on: re-seat, 0.86 mm.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "slip_carry",
+   "case": 1,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 23.51,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "slip_carry",
+   "case": 1,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed with correction",
+    "actions": [
+     "reseat"
+    ],
+    "seat_xy_err_mm": 0.86,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

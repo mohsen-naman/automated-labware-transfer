@@ -1,0 +1,42 @@
+### Step 2: environment (Mon Dec  7 13:01:19 CET 2026)
+Using CPython 3.12.16
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 11 packages in 265ms
+Downloading numpy (4.8MiB)
+Downloading pillow (4.6MiB)
+Downloading pyopengl (3.0MiB)
+Downloading mujoco (6.9MiB)
+Downloading scipy (19.5MiB)
+ Downloaded pyopengl
+ Downloaded pillow
+ Downloaded numpy
+ Downloaded mujoco
+ Downloaded scipy
+Prepared 11 packages in 1.01s
+Installed 11 packages in 57ms
+ + absl-py==2.5.1
+ + etils==1.15.0
+ + fsspec==2026.9.0
+ + glfw==2.11.0
+ + mujoco==3.8.1
+ + numpy==2.2.6
+ + pillow==12.3.0
+ + pyopengl==3.1.10
+ + scipy==1.18.1
+ + typing-extensions==4.16.0
+ + zipp==4.1.2
+exit: 0
+
+### Step 3: check_env (Mon Dec  7 13:01:23 CET 2026)
+[ok] machine
+[ok] packages
+[ok] blender
+[ok] load_ur5e_scene
+[ok] load_2f85_scene
+[ok] mount_gripper_on_arm
+[ok] render_ur5e
+[ok] render_2f85
+
+8/8 checks passed
+exit: 0

@@ -1,0 +1,31 @@
+2026-12-22 06:18:18 CET
+commit 940de93d9d71d4295976686d5c038cfc3d10e2cd
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+Apple M4
+17179869184
+Python 3.12.16
+.worktrees/coord-b/.venv/bin/python: No module named pip
+51:BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
+System-wide memory free percentage: 79%
+Blender 5.3.0
+absl-py==2.5.1
+etils==1.15.0
+filelock==4.3.3
+fsspec==2026.9.0
+glfw==2.11.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+mpmath==1.3.0
+mujoco==3.8.1
+networkx==3.7
+numpy==2.2.6
+pillow==12.3.0
+PyOpenGL==3.1.10
+scipy==1.18.1
+setuptools==84.2.1
+sympy==1.14.0
+torch==2.13.0
+typing_extensions==4.16.0
+zipp==4.1.2

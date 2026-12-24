@@ -1,0 +1,147 @@
+{
+ "shot": "c1_reach",
+ "ok": true,
+ "why": "high side push-in from the arm's reach to the fingers on the cryovial",
+ "source": "T039f-cryo2",
+ "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 55,
+ "fps": 30,
+ "video_s": 1.833,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 0,
+ "item": "cryo",
+ "sim_window_s": [
+  4.45,
+  6.25
+ ],
+ "start": [
+  "phase",
+  0,
+  "transit",
+  0.45
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.85,
+     "az_out": 120,
+     "el": 40,
+     "fovy": 30,
+     "tmix": 0.3
+    }
+   ],
+   [
+    0.6,
+    {
+     "dist": 0.4,
+     "az_out": 105,
+     "el": 30,
+     "fovy": 26,
+     "tmix": 0.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.3,
+     "az_out": 100,
+     "el": 26,
+     "fovy": 24,
+     "tmix": 0.7
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "0",
+   "start",
+   "0.0"
+  ],
+  "target2": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   -0.2413,
+   0.8147,
+   0.6802
+  ],
+  "last_pos": [
+   0.2567,
+   0.6024,
+   0.194
+  ],
+  "first_dir": [
+   0.5676,
+   -0.5144,
+   -0.6428
+  ],
+  "last_dir": [
+   0.4194,
+   -0.795,
+   -0.4384
+  ],
+  "lowest_z": 0.1918,
+  "focus_m": [
+   0.3,
+   0.85
+  ]
+ },
+ "chained": false,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.57,
+  "at": [
+   41,
+   "tube_c2_src_4_2"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039f-cryo2",
+  "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+  "job": 0,
+  "seed_base": 40000000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "relook",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "14401e4",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "30602ca8d68d31cbedfb158b43bc9e3a41ea5f7aeeefdc3b9e65a1bb8a5fa01c"
+}

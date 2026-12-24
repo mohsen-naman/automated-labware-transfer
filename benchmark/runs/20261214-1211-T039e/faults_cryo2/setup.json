@@ -1,0 +1,323 @@
+{
+ "argv": [
+  "tools/t034_faults.py",
+  "benchmark/runs/20261214-1211-T039e/faults_cryo2",
+  "--items",
+  "cryo2",
+  "--kinds",
+  "missing,blocked,moved",
+  "--cases",
+  "10",
+  "--seed-base",
+  "39900000",
+  "--layout",
+  "default"
+ ],
+ "seed_base": 39900000,
+ "items": [
+  "cryo2"
+ ],
+ "kinds": [
+  "missing",
+  "blocked",
+  "moved"
+ ],
+ "cases": 10,
+ "first": 0,
+ "settings": {
+  "item_cell": true,
+  "racks": {
+   "c2_src": [
+    "rackSBS24",
+    [
+     0.3536,
+     0.3536
+    ],
+    true
+   ],
+   "c2_dst": [
+    "rackSBS24",
+    [
+     -0.4101,
+     -0.4101
+    ],
+    false
+   ],
+   "b100_src": [
+    "plateB100",
+    [
+     -0.3536,
+     0.3536
+    ],
+    true
+   ],
+   "b100_dst": [
+    "plateB100",
+    [
+     0.4101,
+     -0.4101
+    ],
+    false
+   ],
+   "b250_src": [
+    "plateB250",
+    [
+     0.0,
+     0.5
+    ],
+    true
+   ],
+   "b250_dst": [
+    "plateB250",
+    [
+     0.0,
+     -0.58
+    ],
+    false
+   ]
+  },
+  "park_pinch": [
+   -0.3,
+   -0.2,
+   0.45
+  ],
+  "grasp_yaw": {
+   "c2_src": 1.5707963267948966,
+   "c2_dst": 1.5707963267948966
+  },
+  "empty_z": 0.22,
+  "place_offset_m": {
+   "cryo2": [
+    0.0,
+    0.0
+   ],
+   "bottle100": [
+    -6e-05,
+    -7e-05
+   ],
+   "bottle250": [
+    -0.00015,
+    6e-05
+   ]
+  },
+  "place_offset_hand": [
+   "cryo2"
+  ],
+  "lift_a": {
+   "bottle250": 0.5
+  },
+  "d455_corner": true,
+  "payload": {
+   "bottle100": 0.2,
+   "bottle250": 0.415
+  },
+  "tool_substitutions": [
+   "t007.place_pieces: an item's own carry tier also when the route is aligned; a long drop-safe carry's legs at items.LONG_CARRY_A (step 10)",
+   "t007.lift_pieces: every lift piece's acceleration capped by items.ITEM_LIFT_A",
+   "fusion.fuse_seated: the centre limit per item (items.SEATED_LIMIT_MM)",
+   "t007.retreat, t007.retreat_keep_yaw: with an item in the hand, up to items.held_transit_z",
+   "recovery.tilt_action: the fewest axis-fit points per item (items.TILT_MIN_POINTS), no set-down for items.NO_SET_DOWN",
+   "t007.transfer: the regrasp angles per holder (items.regrasp_yaws) and the look move after a placement (items.LOOK_MOVE_M)",
+   "transfer.plan_lift, transfer.plan_place: a bottle's low lift and drop-safe carry (items.plan_lift_low, items.plan_place_low; D73); an item's own release height (items.ITEM_RELEASE_GAP, step 10)",
+   "cell_config.RACK_MARK = True, cell.SIDE_MARK_TYPES = the two plates: the plates carry their side tabs, the SBS rack none (step 6 c)",
+   "cell.mark_boxes: an item holder's mark is its side tab (cell.side_mark_box), so vision.rack_offset (MARK_CORNERS_EXCLUDED, set with RACK_MARK as for the marked tube racks) leaves it out at all four corners (step 6 c)",
+   "t007.relocate: an item holder is found by agent_id_v5 (holder finder, agree check, side tab), read only (step 6 c)",
+   "transfer.plan_pick: after a re-localisation, the whole drop-safe route is planned before the grasp; none yet: the transfer is deferred where the job loop allows it (step 7)",
+   "t007.Job.measure: a slot of a re-localised holder hidden from the overhead camera is looked at by the D455 corner camera, then (a source slot, nothing held) from a pose away from it (step 7)",
+   "t007.Job.measure, fusion.fuse_seated: an item's seated decision on its base (cap-top centre less its length times the cap top's normal), its tilt and its height, within items.SEATED_LIMIT_MM, LOOK_TILT_MAX_DEG and LOOK_Z_TOL_MM (step 8)",
+   "vision.rack_offset: an item holder's grid offset leaves out the grid its standing items hide in perspective, and its mirror (step 8) through the current estimate (step 9), on the grid's top face only (step 9, GRID_TOP_BAND_M)",
+   "t007.transfer: an item holder's offset is measured again (no move) before the next transfer that uses it, after an item left it or a return (step 9)",
+   "t007.transfer: at most 2 re-seats, each with its own look, before an operator call (step 9)",
+   "t007.fast_pick: after a re-localisation, the transit converges before the approach (step 8)",
+   "t007.transfer: a missed grasp looks at the source slot again and grasps once more (step 8)",
+   "after-place look: after a re-localisation, a bottle over 1.0 mm is re-seated once (step 8)",
+   "gates.GRIP_FORCE_FRAC: a bottle's own share (items.GRIP_FORCE_FRAC_ITEM) during its transfer (D75)",
+   "t007.put_back_lower: a bottle is let go only when seated back in its pocket, else kept held (step 5 a, g)",
+   "t007.straighten: a bottle with a weak grip in the carry is set down on the free table (step 5 h)",
+   "t007.retreat: a bottle kept held is not lifted (step 5 h)",
+   "t007.transfer: the after-place look (D74), the set-down, table search and re-pick of a bottle, the re-seat of an unclear placement or return (step 5 b, f, h, j)"
+  ],
+  "recovery": {
+   "pb_seated_m": 0.002,
+   "set_down_gap_m": 0.003,
+   "look2_pinch": [
+    0.1,
+    -0.25,
+    0.5
+   ],
+   "find_near_m": 0.4,
+   "set_down_lean_deg": 2.0,
+   "upright_lean_deg": 10.0,
+   "still_mm": 1.0,
+   "still_wait_s": 0.3,
+   "still_looks": 5,
+   "find_top_tol_m": 0.012,
+   "rim_stop_m": 0.01,
+   "reseat_return": true,
+   "grip_force_frac_item": {
+    "bottle100": 0.9,
+    "bottle250": 0.9
+   },
+   "look_move_rt": {
+    "cryo2": [
+     0.12,
+     -0.08
+    ],
+    "bottle100": [
+     0.12,
+     -0.08
+    ],
+    "bottle250": [
+     0.18,
+     -0.03
+    ]
+   }
+  },
+  "drop_safe": {
+   "items": [
+    "bottle100",
+    "bottle250"
+   ],
+   "clear_m": 0.015,
+   "margin_m": {
+    "bottle100": 0.06,
+    "bottle250": 0.06
+   },
+   "radius_m": [
+    0.25,
+    0.85
+   ],
+   "low_z": {
+    "b100_src": 0.132,
+    "b100_dst": 0.132,
+    "b250_src": 0.175,
+    "b250_dst": 0.175
+   }
+  },
+  "seated_limit_mm": {
+   "cryo2": 0.65,
+   "bottle100": 1.2,
+   "bottle250": 1.05
+  },
+  "tilt_min_points": {
+   "cryo2": 50
+  },
+  "no_set_down": [
+   "bottle250"
+  ],
+  "held_transit_z": {
+   "cryo2": 0.3,
+   "bottle100": 0.3025,
+   "bottle250": 0.3455
+  },
+  "regrasp_yaws": {
+   "c2_src": [
+    1.5707963267948966,
+    -1.5707963267948966
+   ],
+   "c2_dst": [
+    1.5707963267948966,
+    -1.5707963267948966
+   ],
+   "b100_src": null,
+   "b100_dst": null,
+   "b250_src": null,
+   "b250_dst": null
+  },
+  "look_move_m": {
+   "cryo2": 0.08,
+   "bottle100": 0.08,
+   "bottle250": 0.08
+  },
+  "carry_low": false
+ },
+ "grip_by_weight": true,
+ "layout": "default",
+ "fast_settings": {
+  "v_joint_rad_s": 2.5,
+  "a_joint_rad_s2": 8.0,
+  "v_joint_cap_rad_s": 3.0,
+  "v_open_m_s": 1.0,
+  "a_cart_m_s2": 4.0,
+  "a_down_m_s2": 1.0,
+  "carry_v_joint_rad_s": {
+   "15ml": 2.5,
+   "50ml": 2.0,
+   "aligned": 2.5,
+   "cryo2": 2.5,
+   "bottle100": 2.0,
+   "bottle250": 1.1
+  },
+  "carry_a_joint_rad_s2": {
+   "15ml": 8.0,
+   "50ml": 4.0,
+   "aligned": 8.0,
+   "cryo2": 8.0,
+   "bottle100": 3.0,
+   "bottle250": 2.0
+  },
+  "carry_v_m_s": {
+   "15ml": 1.0,
+   "50ml": 0.5,
+   "aligned": 1.0,
+   "cryo2": 1.0,
+   "bottle100": 0.5,
+   "bottle250": 0.5
+  },
+  "carry_a_m_s2": {
+   "15ml": 4.0,
+   "50ml": 2.0,
+   "aligned": 4.0,
+   "cryo2": 4.0,
+   "bottle100": 1.5,
+   "bottle250": 0.8
+  },
+  "lift_a_m_s2": 1.0,
+  "settle_tol_rad": 0.0003,
+  "accel_ff": true,
+  "lift_free_v_m_s": {
+   "15ml": 1.0,
+   "50ml": 0.5,
+   "cryo2": 1.0,
+   "bottle100": 0.5,
+   "bottle250": 0.5
+  },
+  "hole_margin_m": 0.005,
+  "a_joint_cap_rad_s2": 8.0,
+  "v_in_hole_m_s": 0.2,
+  "entry_depth_m": 0.01,
+  "empty_z_m": 0.18,
+  "align_carry": true,
+  "early_pre_place": true,
+  "pregrasp_lift_m": 0.03,
+  "corner_jump_rad_s": 0.05,
+  "substep_rad": 0.005,
+  "blend_check_s": 0.005,
+  "speeds_m_s": {
+   "approach": 1.0,
+   "descend": 0.1,
+   "lift": 0.25,
+   "place_approach": 0.25,
+   "lower": 0.1,
+   "retract": 1.0
+  },
+  "close_hold_s": 0.05,
+  "open_clear_mm": 3.0,
+  "grip_slow": true,
+  "deadband_mm": 0.3,
+  "place_offset_m": {
+   "cryo2": [
+    0.0,
+    0.0
+   ],
+   "bottle100": [
+    -6e-05,
+    -7e-05
+   ],
+   "bottle250": [
+    -0.00015,
+    6e-05
+   ]
+  }
+ }
+}

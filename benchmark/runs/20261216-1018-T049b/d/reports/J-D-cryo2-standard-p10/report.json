@@ -1,0 +1,770 @@
+{
+  "format": "tube-transfer-report/1",
+  "job": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-D-cryo2-standard-p10",
+    "created": "2026-12-16T10:58:29",
+    "item": "cryo2",
+    "from_rack": "c2_src",
+    "to_rack": "c2_dst",
+    "tubes": "all",
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 1,
+    "operator": "Check"
+  },
+  "item": {
+    "type": "cryo2",
+    "label": "2 mL cryovial",
+    "word": "vial",
+    "words": "vials",
+    "holder": "rack"
+  },
+  "holders": {
+    "c2_src": {
+      "name": "Source vial rack",
+      "naming": "rows"
+    },
+    "c2_dst": {
+      "name": "Destination vial rack",
+      "naming": "rows"
+    }
+  },
+  "cell": "Cell 1",
+  "settings": "V2",
+  "started": "2026-12-16T10:58:33",
+  "finished": "2026-12-16T11:00:03.294",
+  "end": "done",
+  "precheck": [
+    {
+      "phase": "rest",
+      "t_job_s": 0.0,
+      "wall": "10:58:33",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source vial rack and Destination vial rack found in their places",
+          "phase": "rest"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "12 caps measured: all 2 mL cryovials",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "12 of 12 chosen slots hold a vial",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "gripper",
+          "result": "pass",
+          "detail": "open, 85 mm",
+          "phase": "rest"
+        },
+        {
+          "name": "arm",
+          "result": "pass",
+          "detail": "at its resting pose",
+          "phase": "rest"
+        }
+      ]
+    },
+    {
+      "phase": "look",
+      "t_job_s": 2.942,
+      "wall": "10:58:35",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source vial rack and Destination vial rack found in their places",
+          "phase": "look"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "12 caps measured: all 2 mL cryovials",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "12 of 12 chosen slots hold a vial",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "look"
+        }
+      ]
+    }
+  ],
+  "swaps": [],
+  "summary": {
+    "planned": 12,
+    "moved": 12,
+    "not_moved": 0,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 0,
+    "info": 0,
+    "tube_time_s": 85.61,
+    "job_s": 90.294,
+    "working_s": 90.082,
+    "waited_s": 0.212
+  },
+  "tubes": [
+    {
+      "line": 1,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A1"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A1"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 2.94,
+      "cell_time_s": 7.94,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A1"
+          ],
+          "robot_cycle_s": 7.94,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A2"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A2"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 10.88,
+      "cell_time_s": 7.12,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A2"
+          ],
+          "robot_cycle_s": 7.118,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A3"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A3"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 18.0,
+      "cell_time_s": 7.08,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A3"
+          ],
+          "robot_cycle_s": 7.083,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A4"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A4"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A4"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 25.08,
+      "cell_time_s": 7.05,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A4"
+          ],
+          "robot_cycle_s": 7.055,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A5"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A5"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A5"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 32.14,
+      "cell_time_s": 7.02,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A5"
+          ],
+          "robot_cycle_s": 7.022,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "A6"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "A6"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "A6"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 39.16,
+      "cell_time_s": 6.98,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "A6"
+          ],
+          "robot_cycle_s": 6.983,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C1"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C1"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 46.14,
+      "cell_time_s": 7.07,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C1"
+          ],
+          "robot_cycle_s": 7.074,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C2"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C2"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 53.22,
+      "cell_time_s": 7.04,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C2"
+          ],
+          "robot_cycle_s": 7.043,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C3"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C3"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 60.26,
+      "cell_time_s": 7.07,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C3"
+          ],
+          "robot_cycle_s": 7.066,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C4"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C4"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C4"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 67.33,
+      "cell_time_s": 7.09,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C4"
+          ],
+          "robot_cycle_s": 7.087,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C5"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C5"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C5"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 74.41,
+      "cell_time_s": 7.1,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C5"
+          ],
+          "robot_cycle_s": 7.096,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "load": 1,
+      "from": {
+        "rack": "c2_src",
+        "slot": "C6"
+      },
+      "to": {
+        "rack": "c2_dst",
+        "slot": "C6"
+      },
+      "final": {
+        "rack": "c2_dst",
+        "slot": "C6"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 81.51,
+      "cell_time_s": 7.04,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "c2_dst",
+            "C6"
+          ],
+          "robot_cycle_s": 7.044,
+          "after_place": {
+            "state": "seated",
+            "looks": 1,
+            "parked": false
+          },
+          "held_after": false
+        }
+      ]
+    }
+  ],
+  "messages": [],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "10:58:33",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 0.212,
+      "wall": "10:58:33",
+      "state": "running"
+    },
+    {
+      "t_job_s": 2.942,
+      "wall": "10:58:35",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 2.942,
+      "wall": "10:58:35",
+      "state": "running"
+    },
+    {
+      "t_job_s": 11.082,
+      "wall": "10:58:44",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A1",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 18.2,
+      "wall": "10:58:51",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A2",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 25.283,
+      "wall": "10:58:58",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A3",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 32.338,
+      "wall": "10:59:05",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A4",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 39.36,
+      "wall": "10:59:12",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A5",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 46.343,
+      "wall": "10:59:19",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "A6",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 53.417,
+      "wall": "10:59:26",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C1",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 60.46,
+      "wall": "10:59:33",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C2",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 67.526,
+      "wall": "10:59:40",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C3",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 74.613,
+      "wall": "10:59:47",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C4",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 81.709,
+      "wall": "10:59:54",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C5",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 88.753,
+      "wall": "11:00:01",
+      "robot": "look after place",
+      "rack": "c2_dst",
+      "slot": "C6",
+      "state": "seated"
+    },
+    {
+      "t_job_s": 90.022,
+      "wall": "11:00:03",
+      "robot": "looked again",
+      "rack": "c2_dst",
+      "turned_deg": -5.0
+    },
+    {
+      "t_job_s": 90.294,
+      "wall": "11:00:03",
+      "state": "done"
+    }
+  ],
+  "final_error": null,
+  "development": {
+    "holder_offset_m": {
+      "c2_dst": [
+        0.01,
+        0.0
+      ]
+    }
+  }
+}

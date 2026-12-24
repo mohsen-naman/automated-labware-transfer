@@ -1,0 +1,53 @@
+{
+ "clip": "v2_missing",
+ "file": "v2_missing.mp4",
+ "sha256": "77f91783a85e702f6879a6026b9af03131c6217ea23b5664ac28840a2287e9c3",
+ "bytes": 1856322,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL tube missing (V2 missing 1): the camera sees the empty slot, the robot skips it and takes the next tube.",
+ "sides": [
+  {
+   "label": "checks off: replayed and checked, not shown (D55)",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "missing",
+   "case": 1,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "skipped: source empty",
+    "actions": [
+     "skip"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "full system: shown",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "missing",
+   "case": 1,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "skipped: source empty",
+    "actions": [
+     "skip"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

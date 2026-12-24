@@ -1,0 +1,9 @@
+# T039e, ALT Coordinator, .worktrees/coord on coord/T039e (from main a45fdf1)
+git switch -c coord/T039e main
+RUN=benchmark/runs/20261214-1211-T039e; mkdir -p "$RUN"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+date > "$RUN/start_end.txt"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+.venv/bin/python tools/t034_check.py "$RUN/clean_cryo2" --items cryo2 --transfers 1000 --seed-base 39800000 --layout default > "$RUN/clean_cryo2.log" 2>&1 &
+.venv/bin/python tools/t034_faults.py "$RUN/faults_cryo2" --items cryo2 --kinds missing,blocked,moved --cases 10 --seed-base 39900000 --layout default > "$RUN/faults_cryo2.log" 2>&1 &
+wait; date >> "$RUN/start_end.txt"

@@ -1,0 +1,7 @@
+  replay cryo2 clean 0 (seed base 40000000): record matched, setup matched, 36.5 s; {'transfers': 10, 'placed_ok': 10, 'outcomes': ['placed with correction']}
+1/1 replays matched their records
+  cryo2_job [cryo2 job 0]: 1212 frames, 1167 distinct states; upright 0.552 deg; view {'robot_closest_to_image_edge_px': 116.0, 'at_state': 60, 'robot_closest_to_camera_m': 1.956, 'racks_in_use': ['c2_src', 'c2_dst'], 'racks_closest_to_image_edge_px': 378.3, 'states_with_a_rack_cut': 0, 'states_checked': 389, 'image': [1920, 1080]}
+  cryo2_job: ok 40.4 s video, 6.75 MB, 4320.9 s wall
+1/1 clips rendered, 1 usable, total 6.8 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

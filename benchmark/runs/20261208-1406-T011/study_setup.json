@@ -1,0 +1,138 @@
+{
+  "study": "T011",
+  "supervised": true,
+  "carry_low": true,
+  "low_route": true,
+  "fast": true,
+  "fast_settings": {
+    "v_joint_rad_s": 2.5,
+    "a_joint_rad_s2": 8.0,
+    "v_joint_cap_rad_s": 3.0,
+    "v_open_m_s": 1.0,
+    "a_cart_m_s2": 4.0,
+    "a_down_m_s2": 1.0,
+    "carry_v_joint_rad_s": {
+      "15ml": 2.5,
+      "50ml": 2.0,
+      "aligned": 2.5
+    },
+    "carry_a_joint_rad_s2": {
+      "15ml": 8.0,
+      "50ml": 4.0,
+      "aligned": 8.0
+    },
+    "carry_v_m_s": {
+      "15ml": 1.0,
+      "50ml": 0.5,
+      "aligned": 1.0
+    },
+    "carry_a_m_s2": {
+      "15ml": 4.0,
+      "50ml": 2.0,
+      "aligned": 4.0
+    },
+    "lift_a_m_s2": 1.0,
+    "settle_tol_rad": 0.0003,
+    "accel_ff": true,
+    "lift_free_v_m_s": {
+      "15ml": 1.0,
+      "50ml": 0.5
+    },
+    "hole_margin_m": 0.005,
+    "a_joint_cap_rad_s2": 8.0,
+    "v_in_hole_m_s": 0.2,
+    "entry_depth_m": 0.01,
+    "empty_z_m": 0.18,
+    "align_carry": true,
+    "early_pre_place": true,
+    "pregrasp_lift_m": 0.03,
+    "corner_jump_rad_s": 0.05,
+    "substep_rad": 0.005,
+    "blend_check_s": 0.005,
+    "speeds_m_s": {
+      "approach": 1.0,
+      "descend": 0.1,
+      "lift": 0.25,
+      "place_approach": 0.25,
+      "lower": 0.1,
+      "retract": 1.0
+    },
+    "close_hold_s": 0.05,
+    "open_clear_mm": 3.0,
+    "grip_slow": true,
+    "deadband_mm": 0.3,
+    "place_offset_m": {
+      "15ml": [
+        -0.00014,
+        -0.00018
+      ],
+      "50ml": [
+        0.00034,
+        -0.00078
+      ]
+    }
+  },
+  "breakdown": false,
+  "seated_offset_euclid": true,
+  "reseat_aim_max_mm": 6.0,
+  "sink_force_check": true,
+  "settle_to_rest": true,
+  "registered_run": true,
+  "seed_base": 20261213,
+  "clean_jobs": 25,
+  "clean_per_job": 12,
+  "clean_source": null,
+  "per_fault": 50,
+  "faults": [
+    "missing",
+    "slip_lift",
+    "slip_carry",
+    "blocked",
+    "shifted"
+  ],
+  "ranges": {
+    "tube_play_m": 0.001,
+    "rack_jitter_m": 0.001,
+    "friction_scale": [
+      0.6,
+      1.0
+    ],
+    "slip_window_s": [
+      0.1,
+      0.6
+    ],
+    "slip_onset_s": {
+      "slip_lift": [
+        0.0,
+        0.3
+      ],
+      "slip_carry": [
+        0.0,
+        0.5
+      ]
+    },
+    "shift_mm": [
+      2.0,
+      6.0
+    ],
+    "slip_graded": true,
+    "grip_force_check": true,
+    "grip_put_back": true,
+    "slip_friction_range": [
+      0.1,
+      0.5
+    ],
+    "slip_grip_range": [
+      0.02,
+      0.2
+    ]
+  },
+  "batch": null,
+  "shard": null,
+  "merged_from": [
+    "shard0",
+    "shard1",
+    "shard2",
+    "shard3"
+  ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Notice (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { padding-bottom: 18px; }
+  .where-racks { display: grid; gap: 14px; justify-items: start; }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="3" data-state="running" data-clock="14:03"></header>
+
+<main id="live"></main>
+
+<footer class="bar-bottom">
+  <button class="btn"><i data-i="pause"></i>Pause</button>
+  <span class="spacer"></span>
+  <button class="btn stop"><i data-i="stop"></i>Stop</button>
+</footer>
+
+<div class="scrim"></div>
+<section class="dialog notice" role="alertdialog" aria-labelledby="msg-title">
+  <div class="dialog-head"><i data-i="notice"></i>Notice · handled by the robot · job goes on<span class="where num">14:03 · Tube 9 of 24</span></div>
+  <div class="dialog-body">
+    <div>
+      <h2 id="msg-title"></h2>
+      <dl class="facts" id="facts"></dl>
+    </div>
+    <div class="where-racks" id="where"></div>
+  </div>
+  <div class="dialog-foot">
+    <button class="btn stop-outline"><i data-i="stopLine"></i>Stop job</button>
+    <span class="spacer"></span>
+    <span class="hint muted" style="font-size:16px">The robot is already working on B4.</span>
+    <button class="btn primary"><i data-i="play"></i>Continue</button>
+  </div>
+</section>
+
+<script>
+  /* Behind the notice: the sample job after 9 tubes, looking at B4. */
+  document.getElementById("live").innerHTML = TT.liveHTML({ done: 9, step: "look", into: 0.4, notices: 1,
+    feed: [["14:03", "notice", "B3 not moved: Destination B3 was not empty."]] });
+  var m = TT.messages[0];
+  document.getElementById("msg-title").textContent = m.title;
+  document.getElementById("facts").innerHTML =
+    "<dt>What happened</dt><dd>" + m.happened + "</dd>" +
+    "<dt>What the robot did</dt><dd>" + m.robot_did + " Now working on B4.</dd>" +
+    "<dt>What you do</dt><dd>" + m.you_do + "</dd>";
+  document.getElementById("where").innerHTML =
+    TT.rackHTML("r15_src", { slot: 26, gap: 4, fill: "dim", states: { B3: "full" }, marks: { B3: "notice" }, glyphs: { B3: TT.icon("ret") }, title: "Source 15 mL · B3", count: "put back" }) +
+    TT.rackHTML("r15_dst", { slot: 26, gap: 4, fill: "dim", states: { B3: "foreign" }, marks: { B3: "notice" }, title: "Destination 15 mL · B3", count: "not empty" });
+</script>
+</body>
+</html>

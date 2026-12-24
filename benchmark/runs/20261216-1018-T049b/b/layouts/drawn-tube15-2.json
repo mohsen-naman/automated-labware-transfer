@@ -1,0 +1,14 @@
+{
+ "format": "labware-layout/1",
+ "name": "Drawn tube15 2",
+ "cell": "tubes",
+ "holders": {
+  "r15_src": "R-near",
+  "r15_dst": "L-near",
+  "r15_aux": "BR-near",
+  "r50_src": "FL-near",
+  "r50_dst": "FR-far",
+  "r50_aux": "F-far"
+ },
+ "saved": "2026-12-16T10:30:04"
+}

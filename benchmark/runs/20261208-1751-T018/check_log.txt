@@ -1,0 +1,48 @@
+[missing]
+  replay T011-off missing 1: matched, setup matched (8.7 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 782.64, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 missing 1: matched, setup matched (5.8 s) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 497, 'rendered_per_view': 422, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[slip_lift]
+  replay T011-off slip_lift 3: matched, setup matched (6.7 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 137.45, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 slip_lift 3: matched, setup matched (8.3 s) {'class': 'completed', 'outcome': 'placed after put_back and regrasp', 'actions': ['grip_put_back', 'regrasp'], 'seat_xy_err_mm': 0.25, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 660, 'rendered_per_view': 585, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[slip_carry]
+  replay T011-off slip_carry 1: matched, setup matched (6.5 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 23.51, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 slip_carry 1: matched, setup matched (11.7 s) {'class': 'completed', 'outcome': 'placed with correction', 'actions': ['reseat'], 'seat_xy_err_mm': 0.86, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 827, 'rendered_per_view': 752, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[blocked]
+  replay T011-off blocked 2: matched, setup matched (8.5 s) {'class': 'unsafe', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 7.98, 'max_neighbour_move_mm': 15.0, 'robot_contact_steps': 1460}
+  replay T011 blocked 2: matched, setup matched (7.6 s) {'class': 'completed', 'outcome': 'placed in spare slot', 'actions': ['spare_slot'], 'seat_xy_err_mm': 0.38, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 339, 'rendered_per_view': 264, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[shifted]
+  replay T011-off shifted 7: matched, setup matched (5.1 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 3.78, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 shifted 7: matched, setup matched (4.9 s) {'class': 'completed', 'outcome': 'placed with correction', 'actions': [], 'seat_xy_err_mm': 0.25, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 226, 'rendered_per_view': 151, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[safe_tilt]
+  replay T011-off slip_carry 37: matched, setup matched (5.9 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 58.07, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 slip_carry 37: matched, setup matched (6.9 s) {'class': 'safe_stop', 'outcome': 'operator called: lower', 'actions': ['operator'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 636, 'rendered_per_view': 516, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[safe_camera]
+  replay T011-off slip_carry 5: matched, setup matched (6.5 s) {'class': 'silent_failure', 'outcome': 'placed', 'actions': [], 'seat_xy_err_mm': 8.14, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay T011 slip_carry 5: matched, setup matched (8.8 s) {'class': 'safe_stop', 'outcome': 'operator called: wrong_tube', 'actions': ['reseat', 'operator'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 679, 'rendered_per_view': 559, 'views': {'closeup': 2, 'overview': 2}, 'view_size': [640, 360]}
+[hero]
+  replay T016-15 clean 0: matched, setup matched (27.3 s) {'transfers': 10, 'completed': 10}
+  replay T016-50 clean 0: matched, setup matched (32.6 s) {'transfers': 10, 'completed': 10}
+.worktrees/coord/tools/t014_render_compare.py:1339: RuntimeWarning: divide by zero encountered in matmul
+  P = np.concatenate([d.geom_xpos[g] + verts[g] @ d.geom_xmat[g].reshape(3, 3).T for g in geoms])
+.worktrees/coord/tools/t014_render_compare.py:1339: RuntimeWarning: overflow encountered in matmul
+  P = np.concatenate([d.geom_xpos[g] + verts[g] @ d.geom_xmat[g].reshape(3, 3).T for g in geoms])
+.worktrees/coord/tools/t014_render_compare.py:1339: RuntimeWarning: invalid value encountered in matmul
+  P = np.concatenate([d.geom_xpos[g] + verts[g] @ d.geom_xmat[g].reshape(3, 3).T for g in geoms])
+.worktrees/coord/tools/t014_render_compare.py:1328: RuntimeWarning: divide by zero encountered in matmul
+  c = (P - pos) @ R
+.worktrees/coord/tools/t014_render_compare.py:1328: RuntimeWarning: overflow encountered in matmul
+  c = (P - pos) @ R
+.worktrees/coord/tools/t014_render_compare.py:1328: RuntimeWarning: invalid value encountered in matmul
+  c = (P - pos) @ R
+  frames: {'frames': 2108, 'rendered_per_view': 1988, 'views': {'hero': 1}, 'view_size': [1280, 720], 'hero_view_check': {'robot_closest_to_image_edge_px': 90.6, 'at_state': 27, 'robot_closest_to_camera_m': 1.94, 'racks_in_use': ['r15_dst', 'r15_src', 'r50_dst', 'r50_src'], 'racks_closest_to_image_edge_px': 91.6, 'states_with_a_rack_cut': 0, 'states_checked': 1986, 'image': [1280, 720]}}
+
+16/16 replays matched their records
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

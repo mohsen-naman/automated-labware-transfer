@@ -1,0 +1,3 @@
+Source: https://github.com/google-deepmind/mujoco_menagerie
+Commit: 526cc497b73413ecd990200b926be9357c6e6b26 (2026-12-03)
+Folders: universal_robots_ur5e, robotiq_2f85 (unmodified, BSD licences in each folder)

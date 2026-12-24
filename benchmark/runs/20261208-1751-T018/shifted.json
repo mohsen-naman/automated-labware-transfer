@@ -1,0 +1,49 @@
+{
+ "clip": "shifted",
+ "file": "shifted.mp4",
+ "sha256": "b395dadfce2d8de5b2af7ffa5763468993e1474cb3d2f6e687a6d9dfd2dec4ae",
+ "bytes": 534144,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "15 mL destination rack moved 3.5 mm. Off: silent failure, 3.8 mm off; on: rack corrected.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "shifted",
+   "case": 7,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 3.78,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "shifted",
+   "case": 7,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed with correction",
+    "actions": [],
+    "seat_xy_err_mm": 0.25,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

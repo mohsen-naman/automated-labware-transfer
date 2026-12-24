@@ -1,0 +1,1154 @@
+{
+ "run": {
+  "command": "python tools/t035_demo_check.py compare benchmark/runs/20261211-1051-T035-demo/demo benchmark/runs/20261211-1051-T035-demo/jobs benchmark/runs/20261211-1051-T035-demo/compare",
+  "cwd": ".worktrees/coord",
+  "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": 35310000,
+  "official": true
+ },
+ "job_seed": 35310777,
+ "jobs": 70,
+ "pass": 70,
+ "worst": {
+  "boundary_each_s": 0.001,
+  "boundary_max_s": 0.001,
+  "cycle_s": 0.001,
+  "job_s": 0.001,
+  "finish_s": 0.001,
+  "path_deg": 0.583,
+  "path_mm": 7.5
+ },
+ "tolerances": {
+  "boundary_each_s": 0.05,
+  "job_end_s": 0.3,
+  "cycle_s": 0.05,
+  "path_deg": 2.0,
+  "path_mm": 10.0
+ },
+ "compose_wall_s_indicative": 0.4,
+ "results": {
+  "j00": {
+   "job": "15 mL, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.58,
+   "path_mm": 5.72,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "j01": {
+   "job": "50 mL, 6 slots, 1 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.419,
+   "path_mm": 4.32,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j02": {
+   "job": "15 mL, all slots, 1 load(s), Stop before 16",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.375,
+   "path_mm": 2.54,
+   "path_worst_at": [
+    14,
+    1.754
+   ]
+  },
+  "j03": {
+   "job": "50 mL, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.415,
+   "path_mm": 4.27,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j04": {
+   "job": "15 mL, 7 slots, 2 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.349,
+   "path_mm": 3.38,
+   "path_worst_at": [
+    null,
+    0.022
+   ]
+  },
+  "j05": {
+   "job": "50 mL, 5 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.41,
+   "path_mm": 4.18,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j06": {
+   "job": "15 mL, 3 slots, 1 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.56,
+   "path_mm": 5.39,
+   "path_worst_at": [
+    null,
+    0.004
+   ]
+  },
+  "j07": {
+   "job": "50 mL, 5 slots, 1 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.454,
+   "path_mm": 3.75,
+   "path_worst_at": [
+    null,
+    0.012
+   ]
+  },
+  "j08": {
+   "job": "15 mL, 3 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.352,
+   "path_mm": 3.59,
+   "path_worst_at": [
+    null,
+    0.019
+   ]
+  },
+  "j09": {
+   "job": "50 mL, 5 slots, 2 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.329,
+   "path_mm": 2.41,
+   "path_worst_at": [
+    null,
+    0.022
+   ]
+  },
+  "j10": {
+   "job": "15 mL, 4 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.569,
+   "path_mm": 5.85,
+   "path_worst_at": [
+    null,
+    0.002
+   ]
+  },
+  "j11": {
+   "job": "50 mL, 7 slots, 1 load(s), Pause before 6",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.36,
+   "path_mm": 3.72,
+   "path_worst_at": [
+    null,
+    0.02
+   ]
+  },
+  "j12": {
+   "job": "15 mL, all slots, 1 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.556,
+   "path_mm": 4.87,
+   "path_worst_at": [
+    null,
+    0.002
+   ]
+  },
+  "j13": {
+   "job": "50 mL, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.415,
+   "path_mm": 4.27,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j14": {
+   "job": "15 mL, all slots, 2 load(s), Pause before 10",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.433,
+   "path_mm": 4.28,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j15": {
+   "job": "50 mL, 4 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.337,
+   "path_mm": 3.17,
+   "path_worst_at": [
+    null,
+    0.022
+   ]
+  },
+  "j16": {
+   "job": "15 mL, 4 slots, 1 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.522,
+   "path_mm": 5.32,
+   "path_worst_at": [
+    null,
+    0.006
+   ]
+  },
+  "j17": {
+   "job": "50 mL, all slots, 1 load(s), Stop before 8",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.47,
+   "path_mm": 4.34,
+   "path_worst_at": [
+    null,
+    0.011
+   ]
+  },
+  "j18": {
+   "job": "15 mL, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.58,
+   "path_mm": 5.72,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "j19": {
+   "job": "50 mL, 3 slots, 2 load(s), Stop before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.309,
+   "path_mm": 2.56,
+   "path_worst_at": [
+    null,
+    0.024
+   ]
+  },
+  "j20": {
+   "job": "15 mL, 4 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.524,
+   "path_mm": 5.09,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "j21": {
+   "job": "50 mL, all slots, 1 load(s), Pause before 9",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.482,
+   "path_mm": 4.97,
+   "path_worst_at": [
+    null,
+    0.009
+   ]
+  },
+  "j22": {
+   "job": "15 mL, 4 slots, 1 load(s), Stop before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.301,
+   "path_mm": 2.1,
+   "path_worst_at": [
+    3,
+    1.816
+   ]
+  },
+  "j23": {
+   "job": "50 mL, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.415,
+   "path_mm": 4.27,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j24": {
+   "job": "15 mL, all slots, 2 load(s), Pause before 16",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.523,
+   "path_mm": 5.16,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "j25": {
+   "job": "50 mL, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.234,
+   "path_mm": 2.42,
+   "path_worst_at": [
+    null,
+    0.03
+   ]
+  },
+  "j26": {
+   "job": "15 mL, 3 slots, 1 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.403,
+   "path_mm": 3.67,
+   "path_worst_at": [
+    null,
+    0.016
+   ]
+  },
+  "j27": {
+   "job": "50 mL, 7 slots, 1 load(s), Stop before 7",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.536,
+   "path_mm": 5.05,
+   "path_worst_at": [
+    null,
+    0.005
+   ]
+  },
+  "j28": {
+   "job": "15 mL, 2 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.566,
+   "path_mm": 5.49,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "j29": {
+   "job": "50 mL, 8 slots, 2 load(s), Stop before 10",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.451,
+   "path_mm": 4.65,
+   "path_worst_at": [
+    null,
+    0.012
+   ]
+  },
+  "j30": {
+   "job": "15 mL, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.58,
+   "path_mm": 5.72,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "j31": {
+   "job": "50 mL, 3 slots, 1 load(s), Pause before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.23,
+   "path_mm": 2.38,
+   "path_worst_at": [
+    null,
+    0.031
+   ]
+  },
+  "j32": {
+   "job": "15 mL, all slots, 1 load(s), Stop before 22",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.375,
+   "path_mm": 2.54,
+   "path_worst_at": [
+    14,
+    1.754
+   ]
+  },
+  "j33": {
+   "job": "50 mL, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.415,
+   "path_mm": 4.27,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "j34": {
+   "job": "15 mL, 6 slots, 2 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.516,
+   "path_mm": 5.26,
+   "path_worst_at": [
+    null,
+    0.005
+   ]
+  },
+  "j35": {
+   "job": "50 mL, 6 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.352,
+   "path_mm": 3.63,
+   "path_worst_at": [
+    null,
+    0.02
+   ]
+  },
+  "j36": {
+   "job": "15 mL, all slots, 1 load(s), Pause before 8",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.58,
+   "path_mm": 5.72,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "j37": {
+   "job": "50 mL, all slots, 1 load(s), Stop before 12",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.448,
+   "path_mm": 4.18,
+   "path_worst_at": [
+    null,
+    0.013
+   ]
+  },
+  "j38": {
+   "job": "15 mL, 2 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.436,
+   "path_mm": 3.97,
+   "path_worst_at": [
+    null,
+    0.014
+   ]
+  },
+  "j39": {
+   "job": "50 mL, 4 slots, 2 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.365,
+   "path_mm": 2.85,
+   "path_worst_at": [
+    null,
+    0.02
+   ]
+  },
+  "i00": {
+   "job": "cryo2, 6 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.392,
+   "path_mm": 4.2,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "i01": {
+   "job": "bottle100, all slots, 1 load(s), Pause before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.376,
+   "path_mm": 2.73,
+   "path_worst_at": [
+    null,
+    0.02
+   ]
+  },
+  "i02": {
+   "job": "bottle250, 2 slots, 1 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.577,
+   "path_mm": 6.62,
+   "path_worst_at": [
+    null,
+    0.001
+   ]
+  },
+  "i03": {
+   "job": "cryo2, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.001,
+   "boundary_max_s": 0.001,
+   "cycle_s": 0.001,
+   "job_s": 0.001,
+   "finish_s": 0.001,
+   "path_deg": 0.411,
+   "path_mm": 4.41,
+   "path_worst_at": [
+    null,
+    0.014
+   ]
+  },
+  "i04": {
+   "job": "bottle100, all slots, 2 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.563,
+   "path_mm": 4.09,
+   "path_worst_at": [
+    null,
+    0.005
+   ]
+  },
+  "i05": {
+   "job": "bottle250, 5 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.265,
+   "path_mm": 3.7,
+   "path_worst_at": [
+    null,
+    0.026
+   ]
+  },
+  "i06": {
+   "job": "cryo2, 4 slots, 1 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.001,
+   "job_s": 0.001,
+   "finish_s": 0.001,
+   "path_deg": 0.397,
+   "path_mm": 2.54,
+   "path_worst_at": [
+    3,
+    1.764
+   ]
+  },
+  "i07": {
+   "job": "bottle100, all slots, 1 load(s), Stop before 5",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.513,
+   "path_mm": 2.8,
+   "path_worst_at": [
+    null,
+    0.009
+   ]
+  },
+  "i08": {
+   "job": "bottle250, 3 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.537,
+   "path_mm": 7.5,
+   "path_worst_at": [
+    null,
+    0.002
+   ]
+  },
+  "i09": {
+   "job": "cryo2, 2 slots, 2 load(s), Stop before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.367,
+   "path_mm": 2.94,
+   "path_worst_at": [
+    3,
+    2.233
+   ]
+  },
+  "i10": {
+   "job": "bottle100, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.359,
+   "path_mm": 2.61,
+   "path_worst_at": [
+    null,
+    0.021
+   ]
+  },
+  "i11": {
+   "job": "bottle250, all slots, 1 load(s), Pause before 5",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.291,
+   "path_mm": 4.06,
+   "path_worst_at": [
+    null,
+    0.024
+   ]
+  },
+  "i12": {
+   "job": "cryo2, 3 slots, 1 load(s), Stop before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.305,
+   "path_mm": 3.47,
+   "path_worst_at": [
+    null,
+    0.022
+   ]
+  },
+  "i13": {
+   "job": "bottle100, 6 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.359,
+   "path_mm": 2.61,
+   "path_worst_at": [
+    null,
+    0.021
+   ]
+  },
+  "i14": {
+   "job": "bottle250, all slots, 2 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.287,
+   "path_mm": 4.0,
+   "path_worst_at": [
+    null,
+    0.024
+   ]
+  },
+  "i15": {
+   "job": "cryo2, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.001,
+   "job_s": 0.001,
+   "finish_s": 0.001,
+   "path_deg": 0.411,
+   "path_mm": 4.41,
+   "path_worst_at": [
+    null,
+    0.014
+   ]
+  },
+  "i16": {
+   "job": "bottle100, all slots, 1 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.563,
+   "path_mm": 4.09,
+   "path_worst_at": [
+    null,
+    0.005
+   ]
+  },
+  "i17": {
+   "job": "bottle250, 4 slots, 1 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.577,
+   "path_mm": 6.62,
+   "path_worst_at": [
+    null,
+    0.001
+   ]
+  },
+  "i18": {
+   "job": "cryo2, 8 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.374,
+   "path_mm": 2.52,
+   "path_worst_at": [
+    8,
+    1.751
+   ]
+  },
+  "i19": {
+   "job": "bottle100, 2 slots, 2 load(s), Stop before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.583,
+   "path_mm": 3.67,
+   "path_worst_at": [
+    null,
+    2.611
+   ]
+  },
+  "i20": {
+   "job": "bottle250, 3 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.287,
+   "path_mm": 4.0,
+   "path_worst_at": [
+    null,
+    0.024
+   ]
+  },
+  "i21": {
+   "job": "cryo2, 8 slots, 1 load(s), Pause before 5",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.001,
+   "job_s": 0.001,
+   "finish_s": 0.001,
+   "path_deg": 0.37,
+   "path_mm": 3.17,
+   "path_worst_at": [
+    7,
+    1.749
+   ]
+  },
+  "i22": {
+   "job": "bottle100, 6 slots, 1 load(s), Stop before 5",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.513,
+   "path_mm": 2.8,
+   "path_worst_at": [
+    null,
+    0.009
+   ]
+  },
+  "i23": {
+   "job": "bottle250, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.518,
+   "path_mm": 7.23,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  },
+  "i24": {
+   "job": "cryo2, 8 slots, 2 load(s), Pause before 7",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.001,
+   "boundary_max_s": 0.001,
+   "cycle_s": 0.001,
+   "job_s": 0.001,
+   "finish_s": 0.001,
+   "path_deg": 0.382,
+   "path_mm": 3.37,
+   "path_worst_at": [
+    8,
+    1.778
+   ]
+  },
+  "i25": {
+   "job": "bottle100, 5 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.242,
+   "path_mm": 1.76,
+   "path_worst_at": [
+    null,
+    0.031
+   ]
+  },
+  "i26": {
+   "job": "bottle250, 3 slots, 1 load(s), Pause before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.47,
+   "path_mm": 5.91,
+   "path_worst_at": [
+    null,
+    0.009
+   ]
+  },
+  "i27": {
+   "job": "cryo2, all slots, 1 load(s), Stop before 7",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.551,
+   "path_mm": 6.28,
+   "path_worst_at": [
+    null,
+    -0.0
+   ]
+  },
+  "i28": {
+   "job": "bottle100, 3 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.497,
+   "path_mm": 3.6,
+   "path_worst_at": [
+    null,
+    0.01
+   ]
+  },
+  "i29": {
+   "job": "bottle250, all slots, 2 load(s), Stop before 8",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.518,
+   "path_mm": 7.23,
+   "path_worst_at": [
+    null,
+    0.003
+   ]
+  }
+ },
+ "all_pass": true
+}

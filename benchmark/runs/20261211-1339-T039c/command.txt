@@ -1,0 +1,10 @@
+# T039c, ALT Coordinator A, .worktrees/coord, main b980e54
+git switch -c coord/T039c main
+RUN=benchmark/runs/20261211-1339-T039c; mkdir -p "$RUN"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+# Parts C, F and R, in order, exactly as in the task file (R copied from benchmark/runs/20261211-0608-T039b-faults/command.txt): see run_all.sh
+$RUN/run_all.sh > $RUN/run_all.out 2>&1
+# Report tables (read-only over the records; scripts copied unchanged from T039-C and T039b-F)
+.venv/bin/python $RUN/report_stats.py   (run from inside $RUN, over clean_*)
+python3 "$RUN/faults_tables.py" "$RUN" > "$RUN/faults_tables.txt"
+python3 "$RUN/faults_safety.py" "$RUN" > "$RUN/faults_safety.txt"

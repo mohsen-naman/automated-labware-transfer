@@ -1,0 +1,13 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-DEMO-50,1,1,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,3.0,5.8,,,"placed, corrected"
+J-DEMO-50,2,1,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,8.8,6.7,,,"placed, corrected"
+J-DEMO-50,3,1,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,15.6,6.7,,,"placed, corrected"
+J-DEMO-50,4,1,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,22.3,6.7,,,"placed, corrected"
+J-DEMO-50,5,1,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,29.0,6.6,,,"placed, corrected"
+J-DEMO-50,6,1,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,35.6,6.5,,,"placed, corrected"
+J-DEMO-50,7,1,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,42.1,6.6,,,"placed, corrected"
+J-DEMO-50,8,1,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,48.7,6.6,,,"placed, corrected"
+J-DEMO-50,9,1,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,55.3,6.5,,,"placed, corrected"
+J-DEMO-50,10,1,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,61.8,6.4,,,"placed, corrected"
+J-DEMO-50,11,1,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,68.1,6.4,,,"placed, corrected"
+J-DEMO-50,12,1,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,74.5,6.5,,,"placed, corrected"

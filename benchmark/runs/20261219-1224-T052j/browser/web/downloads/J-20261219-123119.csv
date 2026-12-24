@@ -1,0 +1,4 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-20261219-123119,1,1,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,4.9,5.3,,,"placed, corrected"
+J-20261219-123119,2,1,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,10.2,5.0,,,"placed, corrected"
+J-20261219-123119,3,1,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,15.2,4.7,,,"placed, corrected"

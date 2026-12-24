@@ -1,0 +1,108 @@
+[
+ {
+  "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+  "item": "cryo2",
+  "kind": "clean",
+  "index": 0,
+  "seed_base": 40000000,
+  "chosen": "the first job in the record with every transfer placed and no re-seat, recovery, check trip or gate failure (100 of 100 jobs are such)",
+  "check": {
+   "status": "matched",
+   "diffs": {},
+   "fields_compared": [
+    "item",
+    "index",
+    "conditions",
+    "picks",
+    "rack_offsets",
+    "offsets_again",
+    "relook",
+    "transfers",
+    "layout"
+   ],
+   "fields_not_in_record": []
+  },
+  "setup_check": {
+   "status": "matched",
+   "diffs": {},
+   "fields": [
+    "fast_settings",
+    "settings"
+   ]
+  },
+  "replay_wall_s": 36.5,
+  "record": {},
+  "transfers": [
+   {
+    "tube": "tube_c2_src_4_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.15,
+    "robot_cycle_s": 7.907
+   },
+   {
+    "tube": "tube_c2_src_5_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.05,
+    "robot_cycle_s": 7.065
+   },
+   {
+    "tube": "tube_c2_src_2_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.25,
+    "robot_cycle_s": 7.118
+   },
+   {
+    "tube": "tube_c2_src_0_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.02,
+    "robot_cycle_s": 7.125
+   },
+   {
+    "tube": "tube_c2_src_2_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.11,
+    "robot_cycle_s": 7.11
+   },
+   {
+    "tube": "tube_c2_src_1_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.58,
+    "robot_cycle_s": 7.082
+   },
+   {
+    "tube": "tube_c2_src_0_2",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.08,
+    "robot_cycle_s": 7.025
+   },
+   {
+    "tube": "tube_c2_src_5_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.09,
+    "robot_cycle_s": 7.058
+   },
+   {
+    "tube": "tube_c2_src_3_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.05,
+    "robot_cycle_s": 7.043
+   },
+   {
+    "tube": "tube_c2_src_1_0",
+    "outcome": "placed with correction",
+    "placed_ok": true,
+    "seat_xy_err_mm": 0.06,
+    "robot_cycle_s": 7.114
+   }
+  ]
+ }
+]

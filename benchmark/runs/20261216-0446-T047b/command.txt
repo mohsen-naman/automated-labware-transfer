@@ -1,0 +1,16 @@
+#!/bin/zsh
+# T047b: the three renders of task T047, one after the other (fresh run directory; earlier T047 run kept)
+set -o pipefail
+cd ".worktrees/coord-b"
+R=".worktrees/coord-b/benchmark/runs/20261216-0446-T047b"; M=".worktrees/coord-b"
+echo "== step 1 hero $(date)"
+nice -n 10 .venv/bin/python tools/t014_render_compare.py "$R/hero" --clips hero 2>&1 | tee "$R/render_hero_log.txt"
+echo "== step 1 exit $? $(date)"
+echo "== step 2 cryo2 $(date)"
+C=/tmp/mas_pi_T047_a45fdf1; rm -rf "$C"; mkdir -p "$C" && git archive a45fdf1 | tar -x -C "$C" && cp tools/t040_*.py "$C/tools/"
+(cd "$C" && nice -n 10 "$M/.venv/bin/python" tools/t040_render.py "$R/cryo2" --fault-runs cryo2=$M/benchmark/runs/20261214-1211-T039e/faults_cryo2 --clips cryo2_blocked) 2>&1 | tee "$R/render_cryo2_log.txt"
+echo "== step 2 exit $? $(date)"
+echo "== step 3 bottle250 $(date)"
+C=/tmp/mas_pi_T047_b980e54; rm -rf "$C"; mkdir -p "$C" && git archive b980e54 | tar -x -C "$C" && cp tools/t040_*.py "$C/tools/"
+(cd "$C" && nice -n 10 "$M/.venv/bin/python" tools/t040_render.py "$R/bottle250" --fault-runs bottle250=$M/benchmark/runs/20261211-1339-T039c/faults_bottle250 --clips bottle250_moved) 2>&1 | tee "$R/render_bottle250_log.txt"
+echo "== step 3 exit $? $(date)"

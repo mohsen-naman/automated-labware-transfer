@@ -1,0 +1,20 @@
+== cryo2: jobs 11 transfers 100 limit_xy 1.5
+ outcomes {'operator called: placement not confirmed seated after a re-seat': 1, 'placed after re-seat': 5, 'placed with correction': 94} errors []
+ keys ['actions', 'after_place', 'aligned', 'audit', 'camera', 'creep_at_phase_start_mm', 'creep_mm', 'creep_tilt_deg', 'creep_xyz_mm', 'cycle_s', 'drop_safe', 'fill', 'flipped', 'gate_failures', 'grasp_gap_mm', 'look_move', 'max_neighbour_move_mm', 'min_grip_force_frac', 'min_grip_force_phase', 'neighbour_moved', 'nonpad_contact_steps', 'nonpad_first', 'outcome', 'peak_lower_at', 'peak_lower_effort_nm', 'peak_lower_phase', 'place_yaw', 'placed_at', 'placed_ok', 'recovery', 'release_gap_mm', 'robot_contact_steps', 'robot_contact_steps_by_phase', 'robot_cycle_s', 'seat_xy_err_mm', 'seat_z_err_mm', 'tilt_deg', 'tripped', 'tube']
+ outcome counts Counter({'placed with correction': 94, 'placed after re-seat': 5, 'operator called: placement not confirmed seated after a re-seat': 1})
+ actions nonempty 6 Counter({'reseat_after_look': 7, 'operator': 1})
+ recovery nonnull 6
+ tripped 0 gate_failures 0
+ after_place states Counter({'seated': 94, 'not_seated': 6}) parked 0 looks>1 0
+Traceback (most recent call last):
+  File ".worktrees/coord/benchmark/runs/20261211-1339-T039c/report_stats.py", line 17, in <module>
+    print(' audit', collections.Counter(t[2]['audit'] for t in trs), 'placed_ok', sum(t[2]['placed_ok'] for t in trs), 'flipped', sum(t[2]['flipped'] for t in trs), 'aligned', sum(t[2]['aligned'] for t in trs))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/neumann/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/Users/neumann/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File ".worktrees/coord/benchmark/runs/20261211-1339-T039c/report_stats.py", line 17, in <genexpr>
+    print(' audit', collections.Counter(t[2]['audit'] for t in trs), 'placed_ok', sum(t[2]['placed_ok'] for t in trs), 'flipped', sum(t[2]['flipped'] for t in trs), 'aligned', sum(t[2]['aligned'] for t in trs))
+                                        ~~~~^^^^^^^^^
+KeyError: 'audit'

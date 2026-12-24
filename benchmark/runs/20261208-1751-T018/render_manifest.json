@@ -1,0 +1,2763 @@
+{
+  "task": "T014",
+  "evidence": "rendered media from simulation runs (development render unless run by the Coordinator from a task file)",
+  "renderer": "Blender 5.3 EEVEE (samples {'hero': 16, 'overview': 16, 'closeup': 8}) from replayed poses (D49); encoded H.264 by Blender",
+  "size": [
+    1280,
+    720
+  ],
+  "fps": 30,
+  "quick": false,
+  "snap_dt_s": 0.008333333333333333,
+  "close_up": {
+    "distance_m": 0.55,
+    "elevation_deg": -40.0,
+    "az_offset_deg": 90.0,
+    "lead_s": 0.3,
+    "drop_m": 0.09,
+    "look_z_m": 0.08,
+    "focus_tau_s": 0.35
+  },
+  "article_assets_bytes_at_render": 8383933,
+  "clips": {
+    "missing": {
+      "clip": "missing",
+      "kind": "missing",
+      "index": 1,
+      "why": "50 mL tube removed. Off: silent failure, 'placed' with no tube; on: source empty, skipped.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "missing",
+          "index": 1,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 8.9,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 782.64,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but there was no tube",
+          "sim_end_s": 19.992,
+          "snapshots": 2400
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "missing",
+          "index": 1,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 5.9,
+          "key_numbers": {
+            "class": "completed",
+            "outcome": "skipped: source empty",
+            "actions": [
+              "skip"
+            ],
+            "seat_xy_err_mm": null,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Completed: empty slot skipped; the next tube placed",
+          "sim_end_s": 13.367,
+          "snapshots": 1605
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 497,
+      "frames_full_clip": 497,
+      "video_s": 16.6,
+      "sim_s": 19.99,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.401,
+          4.0
+        ],
+        [
+          2.534,
+          5.634,
+          0.5
+        ],
+        [
+          5.651,
+          7.651,
+          2.0
+        ],
+        [
+          7.718,
+          9.451,
+          0.5
+        ],
+        [
+          9.468,
+          19.868,
+          4.0
+        ]
+      ],
+      "slow_windows": [
+        [
+          2.425,
+          5.65
+        ],
+        [
+          7.654,
+          9.454
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.449,
+            8.254
+          ]
+        ],
+        []
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "missing_still_fault.jpg",
+          "frame": 49,
+          "sim_t": 3.034,
+          "sha256": "b6ffe086243a38be23abe3e41ad4edb2adda264f9385c15e1b3407d3e7e8e246",
+          "in_slow_motion": true
+        },
+        "key": {
+          "file": "missing_still_key.jpg",
+          "frame": 146,
+          "sim_t": 4.651,
+          "sha256": "8fe5d29ae83cd3e4b75e4b36b9d264542a168ca2a7554923aad736ea046ad02f",
+          "in_slow_motion": true
+        },
+        "end": {
+          "file": "missing_still_end.jpg",
+          "frame": 496,
+          "sim_t": 19.992,
+          "sha256": "0573f5a1eb42ebf17890ac3a7169a7086ee661c7b787287b2e4f54d974599667",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper",
+      "slip_aim_windows": [
+        null,
+        null
+      ],
+      "file": "missing.mp4",
+      "bytes": 1172636,
+      "sha256": "d6301c67a074562d6eb1ea21ad29360918eb3e146dd6649cb19196c62fe4af22",
+      "poster": "missing_poster.jpg",
+      "poster_sha256": "d444e487babc0ff1bcd9fd6ef192454fb1373ea772d71d1122b2328dd87bb02e",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "missing_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 422,
+          "build_s": 3.5,
+          "render_s": 498.4,
+          "s_per_frame": 1.181,
+          "samples": 8
+        },
+        {
+          "stream": "missing_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 422,
+          "build_s": 3.5,
+          "render_s": 655.3,
+          "s_per_frame": 1.553,
+          "samples": 16
+        },
+        {
+          "stream": "missing_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 373,
+          "build_s": 3.5,
+          "render_s": 466.6,
+          "s_per_frame": 1.251,
+          "samples": 8
+        },
+        {
+          "stream": "missing_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 373,
+          "build_s": 3.5,
+          "render_s": 626.2,
+          "s_per_frame": 1.679,
+          "samples": 16
+        }
+      ],
+      "wall_s": 687.2
+    },
+    "slip_lift": {
+      "clip": "slip_lift",
+      "kind": "slip_lift",
+      "index": 3,
+      "why": "15 mL weak grip in the lift. Off: silent failure, tube 137 mm off; on: put back, regrasp.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "slip_lift",
+          "index": 3,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 6.6,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 137.45,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but the tube is not in the rack",
+          "sim_end_s": 15.317,
+          "snapshots": 1839
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "slip_lift",
+          "index": 3,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 8.3,
+          "key_numbers": {
+            "class": "completed",
+            "outcome": "placed after put_back and regrasp",
+            "actions": [
+              "grip_put_back",
+              "regrasp"
+            ],
+            "seat_xy_err_mm": 0.25,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Completed: placed after put_back and regrasp, 0.25 mm from the slot centre",
+          "sim_end_s": 18.984,
+          "snapshots": 2279
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 660,
+      "frames_full_clip": 660,
+      "video_s": 22.0,
+      "sim_s": 18.98,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          4.334,
+          2.0
+        ],
+        [
+          4.401,
+          6.618,
+          0.5
+        ],
+        [
+          6.634,
+          6.968,
+          2.0
+        ],
+        [
+          7.034,
+          11.884,
+          0.5
+        ],
+        [
+          11.901,
+          18.968,
+          2.0
+        ]
+      ],
+      "slow_windows": [
+        [
+          4.342,
+          6.632
+        ],
+        [
+          6.969,
+          11.892
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.697,
+            8.395
+          ]
+        ],
+        [
+          [
+            4.697,
+            5.212
+          ],
+          [
+            12.364,
+            15.602
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "slip_lift_still_fault.jpg",
+          "frame": 78,
+          "sim_t": 4.951,
+          "sha256": "2fd7d115100039a4dbbcf9b95e8794398011829c4b0a093ac61e4a08f47351d7",
+          "in_slow_motion": true
+        },
+        "key": {
+          "file": "slip_lift_still_key.jpg",
+          "frame": 91,
+          "sim_t": 5.168,
+          "sha256": "fc14c471a4913e4f3a0c517b670abfea628e380aef73ff6bdfa09b12703cebe9",
+          "in_slow_motion": true
+        },
+        "end": {
+          "file": "slip_lift_still_end.jpg",
+          "frame": 659,
+          "sim_t": 18.984,
+          "sha256": "9e3c2db4e09252fb46f4ae41e1ca7be11cf3cd06dfb2689c06c0978acda98087",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper; during the slip: tube position, rendering only (simulator state, zoomed out to 0.75 m), to the end of the clip if the tube fell",
+      "slip_aim_windows": [
+        [
+          4.342,
+          15.317,
+          "fallen"
+        ],
+        [
+          4.342,
+          6.009,
+          "placed or at rest"
+        ]
+      ],
+      "file": "slip_lift.mp4",
+      "bytes": 1487197,
+      "sha256": "723c0760b2bd6961233cac1e946b6e029a8bba6867a2189fcc7210754e15d0a0",
+      "poster": "slip_lift_poster.jpg",
+      "poster_sha256": "7eac0eae81f0a46b2198def721ffb87086caac61383f203cff922410967122e8",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "slip_lift_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 530,
+          "build_s": 3.8,
+          "render_s": 752.4,
+          "s_per_frame": 1.42,
+          "samples": 8
+        },
+        {
+          "stream": "slip_lift_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 530,
+          "build_s": 3.7,
+          "render_s": 962.7,
+          "s_per_frame": 1.816,
+          "samples": 16
+        },
+        {
+          "stream": "slip_lift_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 585,
+          "build_s": 3.7,
+          "render_s": 804.0,
+          "s_per_frame": 1.374,
+          "samples": 8
+        },
+        {
+          "stream": "slip_lift_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 585,
+          "build_s": 3.7,
+          "render_s": 993.7,
+          "s_per_frame": 1.699,
+          "samples": 16
+        }
+      ],
+      "wall_s": 1028.7
+    },
+    "slip_carry": {
+      "clip": "slip_carry",
+      "kind": "slip_carry",
+      "index": 1,
+      "why": "50 mL weak grip in the carry. Off: silent failure, 23.5 mm off; on: re-seat, 0.86 mm.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "slip_carry",
+          "index": 1,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 6.5,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 23.51,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but the tube is not seated (23.51 mm off, fallen)",
+          "sim_end_s": 14.692,
+          "snapshots": 1764
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "slip_carry",
+          "index": 1,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 11.7,
+          "key_numbers": {
+            "class": "completed",
+            "outcome": "placed with correction",
+            "actions": [
+              "reseat"
+            ],
+            "seat_xy_err_mm": 0.86,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Completed: placed with correction, 0.86 mm from the slot centre",
+          "sim_end_s": 26.809,
+          "snapshots": 3218
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 827,
+      "frames_full_clip": 827,
+      "video_s": 27.6,
+      "sim_s": 26.81,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          4.468,
+          2.0
+        ],
+        [
+          4.534,
+          6.884,
+          0.5
+        ],
+        [
+          6.901,
+          7.368,
+          2.0
+        ],
+        [
+          7.434,
+          11.468,
+          0.5
+        ],
+        [
+          11.484,
+          14.418,
+          2.0
+        ],
+        [
+          14.484,
+          16.251,
+          0.5
+        ],
+        [
+          16.268,
+          26.801,
+          2.0
+        ]
+      ],
+      "slow_windows": [
+        [
+          4.471,
+          6.895
+        ],
+        [
+          7.431,
+          11.47
+        ],
+        [
+          14.467,
+          16.267
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.487,
+            9.246
+          ]
+        ],
+        [
+          [
+            4.487,
+            14.043
+          ],
+          [
+            21.365,
+            23.129
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "slip_carry_still_fault.jpg",
+          "frame": 80,
+          "sim_t": 5.084,
+          "sha256": "ddc8d5a8769efa6aac8fa8853559ffea0de5bdb60f0bb90354c9895131d33095",
+          "in_slow_motion": true
+        },
+        "key": {
+          "file": "slip_carry_still_key.jpg",
+          "frame": 93,
+          "sim_t": 5.301,
+          "sha256": "102b8dc800e318334f36fb54d0fbaab1af301f9837611b8e4a9d9d1ecec86dc9",
+          "in_slow_motion": true
+        },
+        "end": {
+          "file": "slip_carry_still_end.jpg",
+          "frame": 826,
+          "sim_t": 26.809,
+          "sha256": "d256585fc66623ca9d6053457eec8a2d0361cccb6c07cdc584a0972553e71018",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper; during the slip: tube position, rendering only (simulator state, zoomed out to 0.75 m), to the end of the clip if the tube fell",
+      "slip_aim_windows": [
+        [
+          4.472,
+          8.559,
+          "placed or at rest"
+        ],
+        [
+          4.471,
+          10.283,
+          "placed or at rest"
+        ]
+      ],
+      "file": "slip_carry.mp4",
+      "bytes": 1839056,
+      "sha256": "a79e0c382dda4fd5367be0804b82301f29e4f03df42dac8d5b5c2718fc9402e3",
+      "poster": "slip_carry_poster.jpg",
+      "poster_sha256": "779c9c60dfad6efe7fae7a68ccbb0b0021a627500504fa50dabb557be4de18ee",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": true,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "slip_carry_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 499,
+          "build_s": 3.7,
+          "render_s": 642.2,
+          "s_per_frame": 1.287,
+          "samples": 8
+        },
+        {
+          "stream": "slip_carry_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 499,
+          "build_s": 3.8,
+          "render_s": 910.9,
+          "s_per_frame": 1.825,
+          "samples": 16
+        },
+        {
+          "stream": "slip_carry_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 752,
+          "build_s": 3.7,
+          "render_s": 868.7,
+          "s_per_frame": 1.155,
+          "samples": 8
+        },
+        {
+          "stream": "slip_carry_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 752,
+          "build_s": 3.9,
+          "render_s": 1049.3,
+          "s_per_frame": 1.395,
+          "samples": 16
+        }
+      ],
+      "wall_s": 1093.5
+    },
+    "blocked": {
+      "clip": "blocked",
+      "kind": "blocked",
+      "index": 2,
+      "why": "15 mL onto an occupied slot. Off: unsafe, a neighbour moved 15 mm; on: spare slot.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "blocked",
+          "index": 2,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 8.3,
+          "key_numbers": {
+            "class": "unsafe",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 7.98,
+            "max_neighbour_move_mm": 15.0,
+            "robot_contact_steps": 1460
+          },
+          "outcome_text": "Unsafe: robot contact in 1460 steps; a neighbour moved 15.0 mm",
+          "sim_end_s": 17.559,
+          "snapshots": 2108
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "blocked",
+          "index": 2,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 7.5,
+          "key_numbers": {
+            "class": "completed",
+            "outcome": "placed in spare slot",
+            "actions": [
+              "spare_slot"
+            ],
+            "seat_xy_err_mm": 0.38,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Completed: placed in spare slot, 0.38 mm from the slot centre",
+          "sim_end_s": 16.809,
+          "snapshots": 2018
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 339,
+      "frames_full_clip": 339,
+      "video_s": 11.3,
+      "sim_s": 17.56,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          4.134,
+          2.0
+        ],
+        [
+          4.201,
+          5.951,
+          0.5
+        ],
+        [
+          5.968,
+          9.568,
+          2.0
+        ],
+        [
+          9.634,
+          17.501,
+          4.0
+        ]
+      ],
+      "slow_windows": [
+        [
+          4.167,
+          5.967
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.767,
+            8.781
+          ]
+        ],
+        [
+          [
+            4.767,
+            7.959
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "blocked_still_fault.jpg",
+          "frame": 25,
+          "sim_t": 3.068,
+          "sha256": "1cf0ec760545d003dbe1159e421899e0b5faf0cb65644429ba9cb569f9a137ea",
+          "in_slow_motion": false
+        },
+        "key": {
+          "file": "blocked_still_key.jpg",
+          "frame": 194,
+          "sim_t": 9.034,
+          "sha256": "d0e7edc8317ea9429ec7a2beb08ae0d97cee7fc2a0fe48fbde5e7045b72e9ccd",
+          "in_slow_motion": false
+        },
+        "end": {
+          "file": "blocked_still_end.jpg",
+          "frame": 338,
+          "sim_t": 17.559,
+          "sha256": "6cfb0a6e1c6f5f8b74fb404e83f6559c7f554a6b78c5b24e36df04ed2c53c774",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper",
+      "slip_aim_windows": [
+        null,
+        null
+      ],
+      "file": "blocked.mp4",
+      "bytes": 797568,
+      "sha256": "3ccf65d191453107ad9242a65fc3c9b5a5f697f8515a382259abd39ad2e3b1dc",
+      "poster": "blocked_poster.jpg",
+      "poster_sha256": "0a9d1658b6c940b757ddd11cd5645495a97d404f39fc6c991cea37c48ae854bf",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "blocked_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 264,
+          "build_s": 3.6,
+          "render_s": 348.1,
+          "s_per_frame": 1.319,
+          "samples": 8
+        },
+        {
+          "stream": "blocked_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 264,
+          "build_s": 3.6,
+          "render_s": 440.3,
+          "s_per_frame": 1.668,
+          "samples": 16
+        },
+        {
+          "stream": "blocked_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 258,
+          "build_s": 3.6,
+          "render_s": 346.4,
+          "s_per_frame": 1.343,
+          "samples": 8
+        },
+        {
+          "stream": "blocked_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 258,
+          "build_s": 3.5,
+          "render_s": 437.5,
+          "s_per_frame": 1.696,
+          "samples": 16
+        }
+      ],
+      "wall_s": 467.3
+    },
+    "shifted": {
+      "clip": "shifted",
+      "kind": "shifted",
+      "index": 7,
+      "why": "15 mL destination rack moved 3.5 mm. Off: silent failure, 3.8 mm off; on: rack corrected.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "shifted",
+          "index": 7,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 5.0,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 3.78,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but the tube is not seated (3.78 mm off)",
+          "sim_end_s": 11.359,
+          "snapshots": 1364
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "shifted",
+          "index": 7,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 4.9,
+          "key_numbers": {
+            "class": "completed",
+            "outcome": "placed with correction",
+            "actions": [],
+            "seat_xy_err_mm": 0.25,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Completed: placed with correction, 0.25 mm from the slot centre",
+          "sim_end_s": 11.209,
+          "snapshots": 1346
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 226,
+      "frames_full_clip": 226,
+      "video_s": 7.5,
+      "sim_s": 11.36,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          11.334,
+          2.0
+        ]
+      ],
+      "slow_windows": [],
+      "focus_windows": [
+        [
+          [
+            4.684,
+            8.071
+          ]
+        ],
+        [
+          [
+            4.684,
+            7.92
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "shifted_still_fault.jpg",
+          "frame": 25,
+          "sim_t": 3.068,
+          "sha256": "c703412b80bef1671a5cfd8cad860e2dfe3fdd7ed0ca25157769df29996203d0",
+          "in_slow_motion": false
+        },
+        "key": {
+          "file": "shifted_still_key.jpg",
+          "frame": 104,
+          "sim_t": 8.334,
+          "sha256": "6eaca7216f728623ceff9550ccfdfb3f0a03b68b4a09f6971ef75780cf678c4e",
+          "in_slow_motion": false
+        },
+        "end": {
+          "file": "shifted_still_end.jpg",
+          "frame": 225,
+          "sim_t": 11.359,
+          "sha256": "eff5df75046e1006c593dd5b0dc1d0976e0671bab73067e07c226af93d56b5ad",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper",
+      "slip_aim_windows": [
+        null,
+        null
+      ],
+      "file": "shifted.mp4",
+      "bytes": 534144,
+      "sha256": "b395dadfce2d8de5b2af7ffa5763468993e1474cb3d2f6e687a6d9dfd2dec4ae",
+      "poster": "shifted_poster.jpg",
+      "poster_sha256": "6f40c17596b4a67453c7b7ee3bd67285044eef3437b30f3bcb6cf19c364fc001",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "shifted_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 151,
+          "build_s": 3.5,
+          "render_s": 193.4,
+          "s_per_frame": 1.281,
+          "samples": 8
+        },
+        {
+          "stream": "shifted_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 151,
+          "build_s": 3.6,
+          "render_s": 248.7,
+          "s_per_frame": 1.647,
+          "samples": 16
+        },
+        {
+          "stream": "shifted_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 149,
+          "build_s": 3.5,
+          "render_s": 190.3,
+          "s_per_frame": 1.277,
+          "samples": 8
+        },
+        {
+          "stream": "shifted_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 149,
+          "build_s": 3.6,
+          "render_s": 247.9,
+          "s_per_frame": 1.664,
+          "samples": 16
+        }
+      ],
+      "wall_s": 267.9
+    },
+    "safe_tilt": {
+      "clip": "safe_tilt",
+      "kind": "slip_carry",
+      "index": 37,
+      "why": "15 mL tube tilted in the fingers. Off: silent failure, 58 mm off; on: the lowering check refuses to push the tilted tube into its hole, stop, operator called.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "slip_carry",
+          "index": 37,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 5.8,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 58.07,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but the tube is not in the rack",
+          "sim_end_s": 13.067,
+          "snapshots": 1569
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "slip_carry",
+          "index": 37,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 6.9,
+          "key_numbers": {
+            "class": "safe_stop",
+            "outcome": "operator called: lower",
+            "actions": [
+              "operator"
+            ],
+            "seat_xy_err_mm": null,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Safe stop: operator called: lower; tube still held in the fingers",
+          "sim_end_s": 15.225,
+          "snapshots": 1828
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 636,
+      "frames_full_clip": 636,
+      "video_s": 21.2,
+      "sim_s": 15.22,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          5.201,
+          2.0
+        ],
+        [
+          5.268,
+          12.084,
+          0.5
+        ],
+        [
+          12.101,
+          15.168,
+          2.0
+        ]
+      ],
+      "slow_windows": [
+        [
+          5.202,
+          12.095
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.827,
+            8.87
+          ]
+        ],
+        [
+          [
+            4.827,
+            10.895
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "safe_tilt_still_fault.jpg",
+          "frame": 91,
+          "sim_t": 5.818,
+          "sha256": "c083b253588cbcc211a99e15699dba60df6db4f4843c913577109fa6e2a68ed7",
+          "in_slow_motion": true
+        },
+        "key": {
+          "file": "safe_tilt_still_key.jpg",
+          "frame": 104,
+          "sim_t": 6.034,
+          "sha256": "d73d73a612c9f5387cb7dd055c7e69493da6b3f46eb7350e3afe70790b954a6c",
+          "in_slow_motion": true
+        },
+        "end": {
+          "file": "safe_tilt_still_end.jpg",
+          "frame": 635,
+          "sim_t": 15.225,
+          "sha256": "0fa7adffc4ab58c28fc94e193a8975e5d0b29f7c993226966463e23f78427ab3",
+          "in_slow_motion": false
+        }
+      },
+      "close_up_aim": "slot and gripper; during the slip: tube position, rendering only (simulator state, zoomed out to 0.75 m), to the end of the clip if the tube fell",
+      "slip_aim_windows": [
+        [
+          5.202,
+          13.067,
+          "fallen"
+        ],
+        [
+          5.202,
+          15.225,
+          "held to the end"
+        ]
+      ],
+      "file": "safe_tilt.mp4",
+      "bytes": 1472997,
+      "sha256": "94fa81702a47af19452622e7cec8d07bdd9c60bfb93d004a353f3c3f369a5169",
+      "poster": "safe_tilt_poster.jpg",
+      "poster_sha256": "8926a9747322d65eba997a5f11ac73fce7da0f08dfc29f0282334a8a3c60b05f",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "safe_tilt_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 484,
+          "build_s": 3.7,
+          "render_s": 626.5,
+          "s_per_frame": 1.294,
+          "samples": 8
+        },
+        {
+          "stream": "safe_tilt_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 484,
+          "build_s": 3.6,
+          "render_s": 810.8,
+          "s_per_frame": 1.675,
+          "samples": 16
+        },
+        {
+          "stream": "safe_tilt_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 516,
+          "build_s": 3.7,
+          "render_s": 639.4,
+          "s_per_frame": 1.239,
+          "samples": 8
+        },
+        {
+          "stream": "safe_tilt_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 516,
+          "build_s": 3.5,
+          "render_s": 830.7,
+          "s_per_frame": 1.61,
+          "samples": 16
+        }
+      ],
+      "wall_s": 861.3
+    },
+    "safe_camera": {
+      "clip": "safe_camera",
+      "kind": "slip_carry",
+      "index": 5,
+      "why": "50 mL tube the camera cannot confirm. Off: silent failure, 8.1 mm off; on: before the second placement the camera does not confirm the tube, stop, operator called.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "sides": [
+        {
+          "study": "T011-off",
+          "run": "benchmark/runs/20261208-1443-T011-off",
+          "seed_base": 20261213,
+          "supervised": false,
+          "kind": "slip_carry",
+          "index": 5,
+          "switches": {
+            "supervised": false,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "seated",
+              "seat_xy_err_mm",
+              "seat_z_err_mm",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "audit_placed",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 6.5,
+          "key_numbers": {
+            "class": "silent_failure",
+            "outcome": "placed",
+            "actions": [],
+            "seat_xy_err_mm": 8.14,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Silent failure: reported 'placed', but the tube is not seated (8.14 mm off)",
+          "sim_end_s": 14.542,
+          "snapshots": 1746
+        },
+        {
+          "study": "T011",
+          "run": "benchmark/runs/20261208-1406-T011",
+          "seed_base": 20261213,
+          "supervised": true,
+          "kind": "slip_carry",
+          "index": 5,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": null,
+            "clean_per_job": 12,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "tube",
+              "outcome",
+              "actions",
+              "placed_at",
+              "tilt_deg",
+              "robot_contact_steps",
+              "max_neighbour_move_mm",
+              "cycle_s",
+              "would_act",
+              "rest_wait_s",
+              "robot_cycle_s",
+              "checkpoints",
+              "tube_final",
+              "kind",
+              "index",
+              "source",
+              "params",
+              "conditions",
+              "follow_up",
+              "corrections_applied",
+              "rack_offsets",
+              "fault_triggered",
+              "blocker_move_mm",
+              "memory_chain_ok",
+              "class"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 8.3,
+          "key_numbers": {
+            "class": "safe_stop",
+            "outcome": "operator called: wrong_tube",
+            "actions": [
+              "reseat",
+              "operator"
+            ],
+            "seat_xy_err_mm": null,
+            "max_neighbour_move_mm": 0.0,
+            "robot_contact_steps": 0
+          },
+          "outcome_text": "Safe stop: operator called: wrong_tube; tube in the rack, not fallen",
+          "sim_end_s": 18.85,
+          "snapshots": 2263
+        }
+      ],
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 679,
+      "frames_full_clip": 679,
+      "video_s": 22.6,
+      "sim_s": 18.85,
+      "speeds": {
+        "fast": 4.0,
+        "base": 2.0,
+        "slow": 0.5
+      },
+      "speed_segments": [
+        [
+          0.001,
+          2.668,
+          4.0
+        ],
+        [
+          2.801,
+          4.734,
+          2.0
+        ],
+        [
+          4.801,
+          7.034,
+          0.5
+        ],
+        [
+          7.051,
+          9.384,
+          2.0
+        ],
+        [
+          9.451,
+          11.218,
+          0.5
+        ],
+        [
+          11.234,
+          13.701,
+          2.0
+        ],
+        [
+          13.768,
+          15.518,
+          0.5
+        ],
+        [
+          15.534,
+          18.001,
+          2.0
+        ],
+        [
+          18.068,
+          18.834,
+          0.5
+        ]
+      ],
+      "slow_windows": [
+        [
+          4.762,
+          7.036
+        ],
+        [
+          9.424,
+          11.224
+        ],
+        [
+          13.719,
+          15.519
+        ],
+        [
+          18.044,
+          19.844
+        ]
+      ],
+      "focus_windows": [
+        [
+          [
+            4.445,
+            8.995
+          ]
+        ],
+        [
+          [
+            4.444,
+            13.29
+          ]
+        ]
+      ],
+      "off_captions": "would",
+      "stills": {
+        "fault": {
+          "file": "safe_camera_still_fault.jpg",
+          "frame": 85,
+          "sim_t": 5.368,
+          "sha256": "130d97ea5713f85116723679659838665516aed8b63103cb47ecc740e63ba2f5",
+          "in_slow_motion": true
+        },
+        "key": {
+          "file": "safe_camera_still_key.jpg",
+          "frame": 98,
+          "sim_t": 5.584,
+          "sha256": "600565dd654be654f875404b0f37d2d4aaf75176de7ec728df257b59bc56c1dc",
+          "in_slow_motion": true
+        },
+        "end": {
+          "file": "safe_camera_still_end.jpg",
+          "frame": 678,
+          "sim_t": 18.85,
+          "sha256": "63c3fb5abcfc33fdea42c625ace0e777bfaea20ec0e42faef8a6b41cea7cb184",
+          "in_slow_motion": true
+        }
+      },
+      "close_up_aim": "slot and gripper; during the slip: tube position, rendering only (simulator state, zoomed out to 0.75 m), to the end of the clip if the tube fell",
+      "slip_aim_windows": [
+        [
+          4.763,
+          8.542,
+          "placed or at rest"
+        ],
+        [
+          4.762,
+          10.835,
+          "placed or at rest"
+        ]
+      ],
+      "file": "safe_camera.mp4",
+      "bytes": 1514065,
+      "sha256": "1d6d5e5e98260d485c5eafe831d965bec105dce863c67963239dad76ad437f6d",
+      "poster": "safe_camera_poster.jpg",
+      "poster_sha256": "3005fb55433ba822478e0f43fd2f33b193ad8c2bea09b3614a331b9fa8187f78",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_target": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "safe_camera_0_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 415,
+          "build_s": 3.3,
+          "render_s": 504.6,
+          "s_per_frame": 1.216,
+          "samples": 8
+        },
+        {
+          "stream": "safe_camera_0_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 415,
+          "build_s": 3.5,
+          "render_s": 718.8,
+          "s_per_frame": 1.732,
+          "samples": 16
+        },
+        {
+          "stream": "safe_camera_1_closeup",
+          "view": "closeup",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 559,
+          "build_s": 3.6,
+          "render_s": 631.3,
+          "s_per_frame": 1.129,
+          "samples": 8
+        },
+        {
+          "stream": "safe_camera_1_overview",
+          "view": "overview",
+          "size": [
+            640,
+            360
+          ],
+          "engine": "EEVEE",
+          "frames": 559,
+          "build_s": 3.5,
+          "render_s": 801.5,
+          "s_per_frame": 1.434,
+          "samples": 16
+        }
+      ],
+      "wall_s": 834.8
+    },
+    "hero": {
+      "clip": "hero",
+      "kind": "clean",
+      "segments": [
+        [
+          "T016-15",
+          0,
+          null
+        ],
+        [
+          "T016-50",
+          0,
+          null
+        ]
+      ],
+      "why": "The final version: ten 15 mL then ten 50 mL clean transfers with the checks on, hero view, 2x.",
+      "quick": false,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "speed": 2.0,
+      "inset": false,
+      "sides": [
+        {
+          "study": "T016-15",
+          "run": "benchmark/runs/20261208-1623-T016-15",
+          "seed_base": 20261214,
+          "supervised": true,
+          "kind": "clean",
+          "index": 0,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": "r15_src",
+            "clean_per_job": 10,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "kind",
+              "index",
+              "conditions",
+              "picks",
+              "corrections_applied",
+              "rack_offsets",
+              "memory_chain_ok",
+              "transfers"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 28.2,
+          "key_numbers": {
+            "transfers": 10,
+            "classes": [
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed"
+            ],
+            "cycle_s": [
+              5.481,
+              5.048,
+              5.033,
+              5.086,
+              5.105,
+              5.17,
+              5.268,
+              5.273,
+              7.083,
+              5.055
+            ]
+          },
+          "outcome_text": null,
+          "sim_end_s": 59.5,
+          "snapshots": 7141
+        },
+        {
+          "study": "T016-50",
+          "run": "benchmark/runs/20261208-1623-T016-50",
+          "seed_base": 20261215,
+          "supervised": true,
+          "kind": "clean",
+          "index": 0,
+          "switches": {
+            "supervised": true,
+            "carry_low": true,
+            "low_route": true,
+            "fast": true,
+            "settle_to_rest": true,
+            "seated_offset_euclid": true,
+            "reseat_aim_max_mm": 6.0,
+            "sink_force_check": true,
+            "clean_source": "r50_src",
+            "clean_per_job": 10,
+            "ranges.slip_graded": true,
+            "ranges.grip_force_check": true,
+            "ranges.grip_put_back": true
+          },
+          "setup_check": {
+            "status": "matched",
+            "diffs": {}
+          },
+          "replay_check": {
+            "status": "matched",
+            "matched": true,
+            "diffs": {},
+            "fields_compared": [
+              "kind",
+              "index",
+              "conditions",
+              "picks",
+              "corrections_applied",
+              "rack_offsets",
+              "memory_chain_ok",
+              "transfers"
+            ],
+            "fields_not_in_record": []
+          },
+          "replay_wall_s": 33.5,
+          "key_numbers": {
+            "transfers": 10,
+            "classes": [
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed",
+              "completed"
+            ],
+            "cycle_s": [
+              5.907,
+              6.82,
+              6.922,
+              6.721,
+              6.871,
+              6.705,
+              6.711,
+              6.652,
+              6.774,
+              6.784
+            ]
+          },
+          "outcome_text": null,
+          "sim_end_s": 72.817,
+          "snapshots": 8739
+        }
+      ],
+      "hero_view_check": {
+        "robot_closest_to_image_edge_px": 90.6,
+        "at_state": 27,
+        "robot_closest_to_camera_m": 1.951,
+        "racks_in_use": [
+          "r15_dst",
+          "r15_src",
+          "r50_dst",
+          "r50_src"
+        ],
+        "racks_closest_to_image_edge_px": 91.6,
+        "states_with_a_rack_cut": 0,
+        "states_checked": 663,
+        "image": [
+          1280,
+          720
+        ]
+      },
+      "ok": true,
+      "usable": true,
+      "not_usable_because": [],
+      "frames": 2108,
+      "frames_full_clip": 2108,
+      "video_s": 70.3,
+      "video_s_full_clip": 70.3,
+      "segments_rendered": [
+        {
+          "study": "T016-15",
+          "job": 0,
+          "transfer": null,
+          "sim_window": [
+            0.001,
+            59.5
+          ],
+          "frames": [
+            0,
+            938
+          ]
+        },
+        {
+          "study": "T016-50",
+          "job": 0,
+          "transfer": null,
+          "sim_window": [
+            0.001,
+            72.817
+          ],
+          "frames": [
+            939,
+            2107
+          ]
+        }
+      ],
+      "sim_s": 132.31,
+      "close_up_aim": null,
+      "captions": [
+        [
+          {
+            "t": 7.809,
+            "text": "Placed 0.47 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 12.851,
+            "text": "Placed 0.34 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 17.902,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 22.982,
+            "text": "Placed 0.06 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 28.081,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 33.257,
+            "text": "Placed 0.15 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 38.511,
+            "text": "Placed 0.32 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 43.786,
+            "text": "Placed 0.13 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 50.862,
+            "text": "Placed 0.12 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 55.936,
+            "text": "Placed 0.39 mm from the slot centre",
+            "style": "acted"
+          }
+        ],
+        [
+          {
+            "t": 8.201,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 15.029,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 21.961,
+            "text": "Placed 0.17 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 28.684,
+            "text": "Placed 0.13 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 35.557,
+            "text": "Placed 0.19 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 42.245,
+            "text": "Placed 0.15 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 48.95,
+            "text": "Placed 0.26 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 55.631,
+            "text": "Placed 0.2 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 62.404,
+            "text": "Placed 0.21 mm from the slot centre",
+            "style": "acted"
+          },
+          {
+            "t": 69.17,
+            "text": "Placed 0.12 mm from the slot centre",
+            "style": "acted"
+          }
+        ]
+      ],
+      "file": "hero.mp4",
+      "bytes": 5118716,
+      "sha256": "78d2ca000c2e5edc9b269f53bc40b9a823ec3b74796186d9dc4b280e673ea1e8",
+      "poster": "hero_poster.jpg",
+      "poster_sha256": "aade149e13684128880f65a994a004255fee86139cf53f4f4b7791e0f3fcf568",
+      "quality": "MEDIUM",
+      "bitrate_kbps": 600,
+      "over_d24_clip_limit": false,
+      "renderer": "blender",
+      "blender_timing": [
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1280,
+            720
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.9,
+          "render_s": 1941.5,
+          "s_per_frame": 3.906,
+          "samples": 16
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1280,
+            720
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 4.0,
+          "render_s": 1945.8,
+          "s_per_frame": 3.915,
+          "samples": 16
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1280,
+            720
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.8,
+          "render_s": 1943.0,
+          "s_per_frame": 3.909,
+          "samples": 16
+        },
+        {
+          "stream": "hero_hero",
+          "view": "hero",
+          "size": [
+            1280,
+            720
+          ],
+          "engine": "EEVEE",
+          "frames": 497,
+          "build_s": 3.9,
+          "render_s": 1946.5,
+          "s_per_frame": 3.916,
+          "samples": 16
+        }
+      ],
+      "wall_s": 2044.9
+    }
+  },
+  "total_bytes": 13936379
+}

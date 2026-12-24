@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Screen designs (step 1 mockups)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 40px; color: #111; font-size: 18px; line-height: 1.5; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  p { color: #444; max-width: 760px; }
+  ol { padding-left: 1.4em; }
+  li { margin: 6px 0; }
+  a { color: #1d5c96; }
+</style>
+</head>
+<body>
+<h1>Labware Transfer · screen designs</h1>
+<p style="background:#eef1f4;border-left:5px solid #5b6773;padding:10px 14px"><b>Superseded by the app.</b> These are the step 1 mockups, kept as they were approved. The connected screens in <code>operator_ui/app/</code> (served by <code>operator_ui/server.py</code>) are the reference for every screen. The rack drawings here still use the old orientation (rows A–D from top to bottom); the app draws the racks as the operator sees them: A1, the marked corner, front left. The app still uses this folder's <code>style.css</code> as its base style.</p>
+<p>Static mockups for a 1280 × 800 touch screen, showing one sample 15&nbsp;mL job. Nothing here talks to the cell. Flow and data formats: <code>docs/T035-design.md</code>.</p>
+<ol>
+  <li><a href="01-job.html">Job</a> · <a href="01-job.html?slots=choose">chosen slots</a></li>
+  <li><a href="02-precheck.html?result=checking">Pre-start check: checking</a> · <a href="02-precheck.html?result=pass">pass</a> · <a href="02-precheck.html?result=fix">something to fix</a></li>
+  <li><a href="03-live.html">Live</a></li>
+  <li><a href="04-message-notice.html">Message: a notice the robot handled</a></li>
+  <li><a href="05-message-stop.html">Message: a stop that needs the operator</a></li>
+  <li><a href="06-report.html">Report</a> · <a href="06-report.html?filter=messages">messages only</a></li>
+  <li><a href="07-report-print.html">Printable report (print preview)</a></li>
+</ol>
+</body>
+</html>

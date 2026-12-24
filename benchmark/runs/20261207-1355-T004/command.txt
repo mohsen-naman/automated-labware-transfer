@@ -1,0 +1,4 @@
+git switch -c coord/T004 main
+RUN="benchmark/runs/20261207-1355-T004"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+.venv/bin/python tools/t004_transfer_check.py "$RUN" 2>&1 | tee "$RUN/log.txt"

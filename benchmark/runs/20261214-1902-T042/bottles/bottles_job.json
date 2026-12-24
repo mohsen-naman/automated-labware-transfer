@@ -1,0 +1,34 @@
+{
+ "clip": "bottles_job",
+ "file": "bottles_job.mp4",
+ "sha256": "8dd1602d83ae45c5ba2dd2d97df4fa3ce3bd7692adb1f4cc1fc64571083fa0a8",
+ "bytes": 10046817,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "what": "the top card's media bottle clip: one whole 100 mL job, then one whole 250 mL job, full view, 2x",
+ "segments": [
+  {
+   "item": "bottle100",
+   "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100",
+   "job": 0,
+   "seed_base": 39700000,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "summary": {
+    "text": "All 5 placed \u00b7 worst 1.35 mm",
+    "source": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100/jobs.jsonl, bottle100 job 0: transfers[].placed_ok and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)"
+   }
+  },
+  {
+   "item": "bottle250",
+   "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "seed_base": 39700000,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "summary": {
+    "text": "All 5 placed \u00b7 worst 1.20 mm",
+    "source": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250/jobs.jsonl, bottle250 job 0: transfers[].placed_ok and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)"
+   }
+  }
+ ]
+}

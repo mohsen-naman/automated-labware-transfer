@@ -1,0 +1,128 @@
+cryo2 job 0: 10 transfers, 0 not placed ok, 111.8 s wall
+cryo2 job 1: 10 transfers, 0 not placed ok, 112.2 s wall
+cryo2 job 2: 10 transfers, 0 not placed ok, 102.2 s wall
+cryo2 job 3: 10 transfers, 0 not placed ok, 111.2 s wall
+cryo2 job 4: 10 transfers, 0 not placed ok, 122.6 s wall
+cryo2 job 5: 10 transfers, 0 not placed ok, 109.8 s wall
+cryo2 job 6: 10 transfers, 0 not placed ok, 114.4 s wall
+cryo2 job 7: 10 transfers, 0 not placed ok, 114.8 s wall
+cryo2 job 8: 10 transfers, 0 not placed ok, 114.7 s wall
+cryo2 job 9: 10 transfers, 0 not placed ok, 92.5 s wall
+{
+ "cryo2": {
+  "transfers": 100,
+  "placed_ok": 100,
+  "limit_xy_mm": 1.5,
+  "outcomes": {
+   "placed with correction": 100
+  },
+  "errors": [],
+  "seat_xy_err_mm": {
+   "n": 100,
+   "mean": 0.234,
+   "p95": 0.5,
+   "min": 0.02,
+   "max": 0.64
+  },
+  "seat_z_err_mm": {
+   "n": 100,
+   "mean": -0.586,
+   "p95": -0.56,
+   "min": -0.63,
+   "max": -0.56
+  },
+  "tilt_deg": {
+   "n": 100,
+   "mean": 0.007,
+   "p95": 0.01,
+   "min": 0.0,
+   "max": 0.01
+  },
+  "robot_cycle_s": {
+   "n": 100,
+   "mean": 6.254,
+   "p95": 7.454,
+   "min": 5.217,
+   "max": 7.983
+  },
+  "min_grip_force_frac": {
+   "n": 100,
+   "mean": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  },
+  "creep_mm": {
+   "n": 100,
+   "mean": 0.586,
+   "p95": 0.695,
+   "min": 0.383,
+   "max": 0.757
+  },
+  "creep_tilt_deg": {
+   "n": 100,
+   "mean": 0.224,
+   "p95": 0.459,
+   "min": 0.005,
+   "max": 0.895
+  },
+  "peak_lower_effort_nm": {
+   "n": 100,
+   "mean": 4.632,
+   "p95": 5.14,
+   "min": 4.25,
+   "max": 5.3
+  },
+  "grasp_gap_mm": {
+   "n": 100,
+   "mean": 12.126,
+   "p95": 12.21,
+   "min": 12.02,
+   "max": 12.25
+  },
+  "release_gap_mm": {
+   "n": 100,
+   "mean": 12.118,
+   "p95": 12.211,
+   "min": 12.01,
+   "max": 12.26
+  },
+  "gate_trips": 0,
+  "non_relook_actions": 0,
+  "relooks": 0,
+  "robot_contact_transfers": 0,
+  "nonpad_contact_transfers": 0,
+  "neighbour_over_2mm": 0,
+  "neighbour_move_mm": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "aligned": 98,
+  "look_move_s": {
+   "n": 100,
+   "mean": 0.442,
+   "p95": 0.479,
+   "min": 0.403,
+   "max": 0.489
+  },
+  "audit": {
+   "seated": 100
+  },
+  "camera_err_mm": {
+   "n": 100,
+   "mean": 0.275,
+   "p95": 0.461,
+   "min": 0.037,
+   "max": 0.554
+  },
+  "camera_err_mean_xy_mm": [
+   0.084,
+   0.048
+  ]
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

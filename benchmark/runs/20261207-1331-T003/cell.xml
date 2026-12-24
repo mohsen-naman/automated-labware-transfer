@@ -1,0 +1,627 @@
+<mujoco model="ur5e">
+  <compiler angle="radian" meshdir="assets/"/>
+
+  <option timestep="0.001" impratio="10" integrator="implicitfast" cone="elliptic"/>
+
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+  </visual>
+
+  <default>
+    <default class="ur5e">
+      <material shininess="0.25"/>
+      <joint range="-6.28319 6.28319" armature="0.1"/>
+      <site size="0.001 0.005 0.005" group="4" rgba="0.5 0.5 0.5 0.3"/>
+      <general ctrlrange="-6.2831 6.2831" forcerange="-150 150" biastype="affine" gainprm="2000" biasprm="0 -2000 -400"/>
+      <default class="size3">
+        <default class="size3_limited">
+          <joint range="-3.1415 3.1415"/>
+          <general ctrlrange="-3.1415 3.1415"/>
+        </default>
+      </default>
+      <default class="size1">
+        <general forcerange="-28 28" gainprm="500" biasprm="0 -500 -100"/>
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom type="capsule" group="3"/>
+        <default class="eef_collision">
+          <geom type="cylinder"/>
+        </default>
+      </default>
+    </default>
+    <default class="gripper/main">
+      <default class="gripper/2f85">
+        <mesh scale="0.001 0.001 0.001"/>
+        <general biastype="affine"/>
+        <default class="gripper/driver">
+          <joint solreflimit="0.005" solimplimit="0.95 0.99" range="0 0.8" armature="0.005" damping="0.1"/>
+        </default>
+        <default class="gripper/follower">
+          <joint solreflimit="0.005" solimplimit="0.95 0.99" range="-0.872664 0.872664" armature="0.001"/>
+        </default>
+        <default class="gripper/spring_link">
+          <joint springref="2.62" stiffness="0.05" range="-0.296706 0.8" armature="0.001" damping="0.00125"/>
+        </default>
+        <default class="gripper/coupler">
+          <joint solreflimit="0.005" solimplimit="0.95 0.99" range="-1.57 0" armature="0.001"/>
+        </default>
+        <default class="gripper/visual">
+          <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+        </default>
+        <default class="gripper/collision">
+          <geom type="mesh" group="3"/>
+          <default class="gripper/pad_box1">
+            <geom size="0.011 0.004 0.009375" type="box" priority="1" friction="0.7" solref="0.004" solimp="0.95 0.99" rgba="0.55 0.55 0.55 1"/>
+          </default>
+          <default class="gripper/pad_box2">
+            <geom size="0.011 0.004 0.009375" type="box" priority="1" friction="0.6" solref="0.004" solimp="0.95 0.99" rgba="0.45 0.45 0.45 1"/>
+          </default>
+        </default>
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <material name="black" class="ur5e" rgba="0.033 0.033 0.033 1"/>
+    <material name="jointgray" class="ur5e" rgba="0.278 0.278 0.278 1"/>
+    <material name="linkgray" class="ur5e" rgba="0.82 0.82 0.82 1"/>
+    <material name="urblue" class="ur5e" rgba="0.49 0.678 0.8 1"/>
+    <material name="gripper/metal" rgba="0.58 0.58 0.58 1"/>
+    <material name="gripper/silicone" rgba="0.1882 0.1882 0.1882 1"/>
+    <material name="gripper/gray" rgba="0.4627 0.4627 0.4627 1"/>
+    <material name="gripper/black" rgba="0.149 0.149 0.149 1"/>
+    <mesh name="base_0" file="base_0.obj"/>
+    <mesh name="base_1" file="base_1.obj"/>
+    <mesh name="shoulder_0" file="shoulder_0.obj"/>
+    <mesh name="shoulder_1" file="shoulder_1.obj"/>
+    <mesh name="shoulder_2" file="shoulder_2.obj"/>
+    <mesh name="upperarm_0" file="upperarm_0.obj"/>
+    <mesh name="upperarm_1" file="upperarm_1.obj"/>
+    <mesh name="upperarm_2" file="upperarm_2.obj"/>
+    <mesh name="upperarm_3" file="upperarm_3.obj"/>
+    <mesh name="forearm_0" file="forearm_0.obj"/>
+    <mesh name="forearm_1" file="forearm_1.obj"/>
+    <mesh name="forearm_2" file="forearm_2.obj"/>
+    <mesh name="forearm_3" file="forearm_3.obj"/>
+    <mesh name="wrist1_0" file="wrist1_0.obj"/>
+    <mesh name="wrist1_1" file="wrist1_1.obj"/>
+    <mesh name="wrist1_2" file="wrist1_2.obj"/>
+    <mesh name="wrist2_0" file="wrist2_0.obj"/>
+    <mesh name="wrist2_1" file="wrist2_1.obj"/>
+    <mesh name="wrist2_2" file="wrist2_2.obj"/>
+    <mesh name="wrist3" file="wrist3.obj"/>
+    <mesh name="gripper/base_mount" class="gripper/2f85" file="base_mount.stl"/>
+    <mesh name="gripper/base" class="gripper/2f85" file="base.stl"/>
+    <mesh name="gripper/driver" class="gripper/2f85" file="driver.stl"/>
+    <mesh name="gripper/coupler" class="gripper/2f85" file="coupler.stl"/>
+    <mesh name="gripper/follower" class="gripper/2f85" file="follower.stl"/>
+    <mesh name="gripper/pad" class="gripper/2f85" file="pad.stl"/>
+    <mesh name="gripper/silicone_pad" class="gripper/2f85" file="silicone_pad.stl"/>
+    <mesh name="gripper/spring_link" class="gripper/2f85" file="spring_link.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="4 4 0.1" pos="0 0 -0.75" type="plane" condim="4" rgba="0.55 0.57 0.6 1"/>
+    <camera name="overview" pos="1.35 -1.15 1.05" quat="0.794969 0.45448 0.199436 0.348851"/>
+    <camera name="front" pos="1.45 0 0.5" quat="0.578515 0.406596 0.406596 0.578515"/>
+    <camera name="top" pos="0.05 0 1.8" quat="0.707107 0 0 -0.707107"/>
+    <light pos="0.6 -0.8 2.2" dir="-0.248282 0.331042 -0.910366"/>
+    <light pos="-0.8 0.8 2.4" dir="0.301511 -0.301511 -0.904534" diffuse="0.4 0.4 0.4"/>
+    <body name="base" childclass="ur5e" quat="0 0 0 -1">
+      <inertial pos="0 0 0" mass="4" diaginertia="0.00443333 0.00443333 0.0072"/>
+      <geom class="visual" material="black" mesh="base_0"/>
+      <geom class="visual" material="jointgray" mesh="base_1"/>
+      <body name="shoulder_link" pos="0 0 0.163">
+        <inertial pos="0 0 0" mass="3.7" diaginertia="0.0102675 0.0102675 0.00666"/>
+        <joint name="shoulder_pan_joint" class="size3" pos="0 0 0" axis="0 0 1"/>
+        <geom class="visual" material="urblue" mesh="shoulder_0"/>
+        <geom class="visual" material="black" mesh="shoulder_1"/>
+        <geom class="visual" material="jointgray" mesh="shoulder_2"/>
+        <geom class="collision" size="0.06 0.06" pos="0 0 -0.04"/>
+        <body name="upper_arm_link" pos="0 0.138 0" quat="0.707107 0 0.707107 0">
+          <inertial pos="0 0 0.2125" mass="8.393" diaginertia="0.133886 0.133886 0.0151074"/>
+          <joint name="shoulder_lift_joint" class="size3" pos="0 0 0" axis="0 1 0"/>
+          <geom class="visual" material="linkgray" mesh="upperarm_0"/>
+          <geom class="visual" material="black" mesh="upperarm_1"/>
+          <geom class="visual" material="jointgray" mesh="upperarm_2"/>
+          <geom class="visual" material="urblue" mesh="upperarm_3"/>
+          <geom class="collision" size="0.06 0.06" pos="0 -0.04 0" quat="0.707107 0.707107 0 0"/>
+          <geom class="collision" size="0.05 0.2" pos="0 0 0.2"/>
+          <body name="forearm_link" pos="0 -0.131 0.425">
+            <inertial pos="0 0 0.196" mass="2.275" diaginertia="0.0311796 0.0311796 0.004095"/>
+            <joint name="elbow_joint" class="size3_limited" pos="0 0 0" axis="0 1 0"/>
+            <geom class="visual" material="urblue" mesh="forearm_0"/>
+            <geom class="visual" material="linkgray" mesh="forearm_1"/>
+            <geom class="visual" material="black" mesh="forearm_2"/>
+            <geom class="visual" material="jointgray" mesh="forearm_3"/>
+            <geom class="collision" size="0.055 0.06" pos="0 0.08 0" quat="0.707107 0.707107 0 0"/>
+            <geom class="collision" size="0.038 0.19" pos="0 0 0.2"/>
+            <body name="wrist_1_link" pos="0 0 0.392" quat="0.707107 0 0.707107 0">
+              <inertial pos="0 0.127 0" mass="1.219" diaginertia="0.0025599 0.0025599 0.0021942"/>
+              <joint name="wrist_1_joint" class="size1" pos="0 0 0" axis="0 1 0"/>
+              <geom class="visual" material="black" mesh="wrist1_0"/>
+              <geom class="visual" material="urblue" mesh="wrist1_1"/>
+              <geom class="visual" material="jointgray" mesh="wrist1_2"/>
+              <geom class="collision" size="0.04 0.07" pos="0 0.05 0" quat="0.707107 0.707107 0 0"/>
+              <body name="wrist_2_link" pos="0 0.127 0">
+                <inertial pos="0 0 0.1" mass="1.219" diaginertia="0.0025599 0.0025599 0.0021942"/>
+                <joint name="wrist_2_joint" class="size1" pos="0 0 0" axis="0 0 1"/>
+                <geom class="visual" material="black" mesh="wrist2_0"/>
+                <geom class="visual" material="urblue" mesh="wrist2_1"/>
+                <geom class="visual" material="jointgray" mesh="wrist2_2"/>
+                <geom class="collision" size="0.04 0.06" pos="0 0 0.04"/>
+                <geom class="collision" size="0.04 0.04" pos="0 0.02 0.1" quat="0.707107 0.707107 0 0"/>
+                <body name="wrist_3_link" pos="0 0 0.1">
+                  <inertial pos="0 0.0771683 0" quat="0.707107 0 0 0.707107" mass="0.1889" diaginertia="0.000132134 9.90863e-05 9.90863e-05"/>
+                  <joint name="wrist_3_joint" class="size1" pos="0 0 0" axis="0 1 0"/>
+                  <geom class="visual" material="linkgray" mesh="wrist3"/>
+                  <geom class="eef_collision" size="0.04 0.02" pos="0 0.08 0" quat="0.707107 0.707107 0 0"/>
+                  <site name="attachment_site" pos="0 0.1 0" quat="-0.707107 0.707107 0 0"/>
+                  <body name="gripper/base_mount" childclass="gripper/2f85" pos="0 0.107 0" quat="-0.707107 0.707107 0 0">
+                    <geom class="gripper/visual" material="gripper/black" mesh="gripper/base_mount"/>
+                    <geom class="gripper/collision" mesh="gripper/base_mount"/>
+                    <body name="gripper/base" pos="0 0 0.0038" quat="0.707107 0 0 -0.707107">
+                      <inertial pos="0 -2.70394e-05 0.0354675" quat="0.999999 -0.00152849 0 0" mass="0.777441" diaginertia="0.000260285 0.000225381 0.000152708"/>
+                      <geom class="gripper/visual" material="gripper/black" mesh="gripper/base"/>
+                      <geom class="gripper/collision" mesh="gripper/base"/>
+                      <site name="gripper/pinch" pos="0 0 0.145" group="5" rgba="0.9 0.9 0.9 1"/>
+                      <body name="gripper/right_driver" pos="0 0.0306011 0.054904">
+                        <inertial pos="2.96931e-12 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" mass="0.00899563" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07"/>
+                        <joint name="gripper/right_driver_joint" class="gripper/driver" pos="0 0 0" axis="1 0 0"/>
+                        <geom class="gripper/visual" material="gripper/gray" mesh="gripper/driver"/>
+                        <geom class="gripper/collision" mesh="gripper/driver"/>
+                        <body name="gripper/right_coupler" pos="0 0.0315 -0.0041">
+                          <inertial pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" mass="0.0140974" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07"/>
+                          <joint name="gripper/right_coupler_joint" class="gripper/coupler" pos="0 0 0" axis="1 0 0"/>
+                          <geom class="gripper/visual" material="gripper/black" mesh="gripper/coupler"/>
+                          <geom class="gripper/collision" mesh="gripper/coupler"/>
+                        </body>
+                      </body>
+                      <body name="gripper/right_spring_link" pos="0 0.0132 0.0609">
+                        <inertial pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" mass="0.0221642" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06"/>
+                        <joint name="gripper/right_spring_link_joint" class="gripper/spring_link" pos="0 0 0" axis="1 0 0" springref="2.62"/>
+                        <geom class="gripper/visual" material="gripper/black" mesh="gripper/spring_link"/>
+                        <geom class="gripper/collision" mesh="gripper/spring_link"/>
+                        <body name="gripper/right_follower" pos="0 0.055 0.0375">
+                          <inertial pos="0 -0.011046 0.0124786" quat="0.986437 0.164143 0 0" mass="0.0125222" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07"/>
+                          <joint name="gripper/right_follower_joint" class="gripper/follower" pos="0 -0.018 0.0065" axis="1 0 0"/>
+                          <geom class="gripper/visual" material="gripper/black" mesh="gripper/follower"/>
+                          <geom class="gripper/collision" mesh="gripper/follower"/>
+                          <body name="gripper/right_pad" pos="0 -0.0189 0.01352">
+                            <inertial pos="0 -0.0025 0.0185" quat="0.707107 0 0 0.707107" mass="0.0035" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07"/>
+                            <geom name="gripper/right_pad1" class="gripper/pad_box1" pos="0 -0.0026 0.028125" mass="0"/>
+                            <geom name="gripper/right_pad2" class="gripper/pad_box2" pos="0 -0.0026 0.009375" mass="0"/>
+                            <geom class="gripper/visual" mesh="gripper/pad"/>
+                            <body name="gripper/right_silicone_pad">
+                              <geom class="gripper/visual" material="gripper/black" mesh="gripper/silicone_pad"/>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                      <body name="gripper/left_driver" pos="0 -0.0306011 0.054904" quat="0 0 0 1">
+                        <inertial pos="0 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" mass="0.00899563" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07"/>
+                        <joint name="gripper/left_driver_joint" class="gripper/driver" pos="0 0 0" axis="1 0 0"/>
+                        <geom class="gripper/visual" material="gripper/gray" mesh="gripper/driver"/>
+                        <geom class="gripper/collision" mesh="gripper/driver"/>
+                        <body name="gripper/left_coupler" pos="0 0.0315 -0.0041">
+                          <inertial pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" mass="0.0140974" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07"/>
+                          <joint name="gripper/left_coupler_joint" class="gripper/coupler" pos="0 0 0" axis="1 0 0"/>
+                          <geom class="gripper/visual" material="gripper/black" mesh="gripper/coupler"/>
+                          <geom class="gripper/collision" mesh="gripper/coupler"/>
+                        </body>
+                      </body>
+                      <body name="gripper/left_spring_link" pos="0 -0.0132 0.0609" quat="0 0 0 1">
+                        <inertial pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" mass="0.0221642" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06"/>
+                        <joint name="gripper/left_spring_link_joint" class="gripper/spring_link" pos="0 0 0" axis="1 0 0" springref="2.62"/>
+                        <geom class="gripper/visual" material="gripper/black" mesh="gripper/spring_link"/>
+                        <geom class="gripper/collision" mesh="gripper/spring_link"/>
+                        <body name="gripper/left_follower" pos="0 0.055 0.0375">
+                          <inertial pos="0 -0.011046 0.0124786" quat="0.986437 0.164143 0 0" mass="0.0125222" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07"/>
+                          <joint name="gripper/left_follower_joint" class="gripper/follower" pos="0 -0.018 0.0065" axis="1 0 0"/>
+                          <geom class="gripper/visual" material="gripper/black" mesh="gripper/follower"/>
+                          <geom class="gripper/collision" mesh="gripper/follower"/>
+                          <body name="gripper/left_pad" pos="0 -0.0189 0.01352">
+                            <inertial pos="0 -0.0025 0.0185" quat="0.707107 0 0 0.707107" mass="0.0035" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07"/>
+                            <geom name="gripper/left_pad1" class="gripper/pad_box1" pos="0 -0.0026 0.028125" mass="0"/>
+                            <geom name="gripper/left_pad2" class="gripper/pad_box2" pos="0 -0.0026 0.009375" mass="0"/>
+                            <geom class="gripper/visual" mesh="gripper/pad"/>
+                            <body name="gripper/left_silicone_pad">
+                              <geom class="gripper/visual" material="gripper/black" mesh="gripper/silicone_pad"/>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="table">
+      <geom name="table_top" size="0.8 0.8 0.02" pos="0 0 -0.02" type="box" condim="4" rgba="0.96 0.96 0.95 1"/>
+    </body>
+    <body name="r15_src" pos="0.42 -0.36 0">
+      <geom name="r15_src_base" size="0.08 0.116 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_xbar0" size="0.008 0.116 0.002" pos="-0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_xbar1" size="0.008 0.116 0.002" pos="-0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_xbar2" size="0.008 0.116 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_xbar3" size="0.008 0.116 0.002" pos="0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_xbar4" size="0.008 0.116 0.002" pos="0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar0" size="0.08 0.008 0.002" pos="0 -0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar1" size="0.08 0.008 0.002" pos="0 -0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar2" size="0.08 0.008 0.002" pos="0 -0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar3" size="0.08 0.008 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar4" size="0.08 0.008 0.002" pos="0 0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar5" size="0.08 0.008 0.002" pos="0 0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_src_ybar6" size="0.08 0.008 0.002" pos="0 0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+    <body name="tube_r15_src_0_0" pos="0.366 -0.45 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_0_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_0_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_0_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_0_1" pos="0.366 -0.414 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_1_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_1_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_1_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_0_2" pos="0.366 -0.378 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_2_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_2_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_2_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_0_3" pos="0.366 -0.342 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_3_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_3_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_3_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_0_4" pos="0.366 -0.306 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_4_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_4_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_4_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_0_5" pos="0.366 -0.27 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_0_5_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_5_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_0_5_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_1_0" pos="0.402 -0.45 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_0_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_0_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_0_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_1_1" pos="0.402 -0.414 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_1_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_1_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_1_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_1_2" pos="0.402 -0.378 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_2_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_2_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_2_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_1_3" pos="0.402 -0.342 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_3_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_3_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_3_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_1_4" pos="0.402 -0.306 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_4_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_4_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_4_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_1_5" pos="0.402 -0.27 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_1_5_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_5_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_1_5_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_2_0" pos="0.438 -0.45 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_0_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_0_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_0_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_2_1" pos="0.438 -0.414 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_1_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_1_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_1_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_2_2" pos="0.438 -0.378 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_2_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_2_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_2_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_2_3" pos="0.438 -0.342 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_3_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_3_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_3_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_2_4" pos="0.438 -0.306 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_4_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_4_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_4_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_2_5" pos="0.438 -0.27 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_2_5_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_5_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_2_5_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_3_0" pos="0.474 -0.45 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_0_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_0_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_0_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_3_1" pos="0.474 -0.414 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_1_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_1_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_1_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_3_2" pos="0.474 -0.378 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_2_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_2_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_2_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_3_3" pos="0.474 -0.342 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_3_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_3_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0042" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_3_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+    </body>
+    <body name="tube_r15_src_3_4" pos="0.474 -0.306 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_4_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_4_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0117" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_4_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.0180625" pos="0 0 0.0400625" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r15_src_3_5" pos="0.474 -0.27 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r15_src_3_5_tip" size="0.004 0.011" pos="0 0 0.011" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0007" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_5_body" size="0.0085 0.0425" pos="0 0 0.0645" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0192" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r15_src_3_5_cap" size="0.0105 0.0065" pos="0 0 0.1135" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0021" rgba="0.95 0.45 0.1 1"/>
+      <geom size="0.0073 0.036125" pos="0 0 0.058125" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="r15_dst" pos="0.52 0 0">
+      <geom name="r15_dst_base" size="0.08 0.116 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_xbar0" size="0.008 0.116 0.002" pos="-0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_xbar1" size="0.008 0.116 0.002" pos="-0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_xbar2" size="0.008 0.116 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_xbar3" size="0.008 0.116 0.002" pos="0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_xbar4" size="0.008 0.116 0.002" pos="0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar0" size="0.08 0.008 0.002" pos="0 -0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar1" size="0.08 0.008 0.002" pos="0 -0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar2" size="0.08 0.008 0.002" pos="0 -0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar3" size="0.08 0.008 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar4" size="0.08 0.008 0.002" pos="0 0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar5" size="0.08 0.008 0.002" pos="0 0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_dst_ybar6" size="0.08 0.008 0.002" pos="0 0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+    <body name="r15_aux" pos="0.42 0.36 0">
+      <geom name="r15_aux_base" size="0.08 0.116 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_xbar0" size="0.008 0.116 0.002" pos="-0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_xbar1" size="0.008 0.116 0.002" pos="-0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_xbar2" size="0.008 0.116 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_xbar3" size="0.008 0.116 0.002" pos="0.036 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_xbar4" size="0.008 0.116 0.002" pos="0.072 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar0" size="0.08 0.008 0.002" pos="0 -0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar1" size="0.08 0.008 0.002" pos="0 -0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar2" size="0.08 0.008 0.002" pos="0 -0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar3" size="0.08 0.008 0.002" pos="0 0 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar4" size="0.08 0.008 0.002" pos="0 0.036 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar5" size="0.08 0.008 0.002" pos="0 0.072 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r15_aux_ybar6" size="0.08 0.008 0.002" pos="0 0.108 0.063" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="-0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 -0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.008 0.008 0.0325" pos="0.072 0.108 0.0325" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+    <body name="r50_src" pos="0.05 -0.5 0">
+      <geom name="r50_src_base" size="0.0835 0.1085 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_xbar0" size="0.0085 0.1085 0.002" pos="-0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_xbar1" size="0.0085 0.1085 0.002" pos="-0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_xbar2" size="0.0085 0.1085 0.002" pos="0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_xbar3" size="0.0085 0.1085 0.002" pos="0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_ybar0" size="0.0835 0.0085 0.002" pos="0 -0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_ybar1" size="0.0835 0.0085 0.002" pos="0 -0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_ybar2" size="0.0835 0.0085 0.002" pos="0 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_ybar3" size="0.0835 0.0085 0.002" pos="0 0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_src_ybar4" size="0.0835 0.0085 0.002" pos="0 0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+    <body name="tube_r50_src_0_0" pos="0 -0.575 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_0_0_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_0_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0078" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_0_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+    </body>
+    <body name="tube_r50_src_0_1" pos="0 -0.525 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_0_1_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_1_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0328" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_1_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.017" pos="0 0 0.037" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_0_2" pos="0 -0.475 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_0_2_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_2_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0578" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_2_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.034" pos="0 0 0.054" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_0_3" pos="0 -0.425 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_0_3_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_3_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0078" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_0_3_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+    </body>
+    <body name="tube_r50_src_1_0" pos="0.05 -0.575 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_1_0_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_0_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0328" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_0_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.017" pos="0 0 0.037" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_1_1" pos="0.05 -0.525 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_1_1_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_1_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0578" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_1_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.034" pos="0 0 0.054" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_1_2" pos="0.05 -0.475 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_1_2_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_2_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0078" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_2_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+    </body>
+    <body name="tube_r50_src_1_3" pos="0.05 -0.425 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_1_3_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_3_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0328" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_1_3_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.017" pos="0 0 0.037" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_2_0" pos="0.1 -0.575 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_2_0_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_0_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0578" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_0_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.034" pos="0 0 0.054" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_2_1" pos="0.1 -0.525 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_2_1_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_1_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0078" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_1_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+    </body>
+    <body name="tube_r50_src_2_2" pos="0.1 -0.475 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_2_2_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_2_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0328" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_2_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.017" pos="0 0 0.037" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="tube_r50_src_2_3" pos="0.1 -0.425 0.0045">
+      <joint type="free"/>
+      <geom name="tube_r50_src_2_3_tip" size="0.006 0.01" pos="0 0 0.01" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0013" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_3_body" size="0.015 0.04" pos="0 0 0.06" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0578" rgba="0.86 0.9 0.95 0.35"/>
+      <geom name="tube_r50_src_2_3_cap" size="0.017 0.0075" pos="0 0 0.1075" type="cylinder" condim="4" friction="0.8 0.02 0.001" mass="0.0039" rgba="0.93 0.93 0.93 1"/>
+      <geom size="0.0138 0.034" pos="0 0 0.054" type="cylinder" contype="0" conaffinity="0" group="1" rgba="0.92 0.35 0.6 0.85"/>
+    </body>
+    <body name="r50_dst" pos="0.05 0.5 0">
+      <geom name="r50_dst_base" size="0.0835 0.1085 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_xbar0" size="0.0085 0.1085 0.002" pos="-0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_xbar1" size="0.0085 0.1085 0.002" pos="-0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_xbar2" size="0.0085 0.1085 0.002" pos="0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_xbar3" size="0.0085 0.1085 0.002" pos="0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_ybar0" size="0.0835 0.0085 0.002" pos="0 -0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_ybar1" size="0.0835 0.0085 0.002" pos="0 -0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_ybar2" size="0.0835 0.0085 0.002" pos="0 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_ybar3" size="0.0835 0.0085 0.002" pos="0 0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_dst_ybar4" size="0.0835 0.0085 0.002" pos="0 0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+    <body name="r50_aux" pos="-0.5 0 0">
+      <geom name="r50_aux_base" size="0.0835 0.1085 0.002" pos="0 0 0.002" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_xbar0" size="0.0085 0.1085 0.002" pos="-0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_xbar1" size="0.0085 0.1085 0.002" pos="-0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_xbar2" size="0.0085 0.1085 0.002" pos="0.025 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_xbar3" size="0.0085 0.1085 0.002" pos="0.075 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_ybar0" size="0.0835 0.0085 0.002" pos="0 -0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_ybar1" size="0.0835 0.0085 0.002" pos="0 -0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_ybar2" size="0.0835 0.0085 0.002" pos="0 0 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_ybar3" size="0.0835 0.0085 0.002" pos="0 0.05 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom name="r50_aux_ybar4" size="0.0835 0.0085 0.002" pos="0 0.1 0.053" type="box" condim="4" rgba="0.8 0.82 0.85 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="-0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 -0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+      <geom size="0.0085 0.0085 0.0275" pos="0.075 0.1 0.0275" type="box" condim="4" rgba="0.7 0.72 0.75 1"/>
+    </body>
+  </worldbody>
+
+  <contact>
+    <exclude body1="gripper/base" body2="gripper/right_driver"/>
+    <exclude body1="gripper/base" body2="gripper/right_spring_link"/>
+    <exclude body1="gripper/base" body2="gripper/left_driver"/>
+    <exclude body1="gripper/base" body2="gripper/left_spring_link"/>
+    <exclude body1="gripper/right_coupler" body2="gripper/right_follower"/>
+    <exclude body1="gripper/left_coupler" body2="gripper/left_follower"/>
+  </contact>
+
+  <equality>
+    <connect body1="gripper/right_follower" body2="gripper/right_coupler" anchor="0 0 0" solref="0.005" solimp="0.95 0.99"/>
+    <connect body1="gripper/left_follower" body2="gripper/left_coupler" anchor="0 0 0" solref="0.005" solimp="0.95 0.99"/>
+    <joint joint1="gripper/right_driver_joint" joint2="gripper/left_driver_joint" polycoef="0 1 0 0 0" solref="0.005" solimp="0.95 0.99"/>
+  </equality>
+
+  <tendon>
+    <fixed name="gripper/split">
+      <joint joint="gripper/right_driver_joint" coef="0.5"/>
+      <joint joint="gripper/left_driver_joint" coef="0.5"/>
+    </fixed>
+  </tendon>
+
+  <actuator>
+    <general name="shoulder_pan" class="size3" joint="shoulder_pan_joint"/>
+    <general name="shoulder_lift" class="size3" joint="shoulder_lift_joint"/>
+    <general name="elbow" class="size3_limited" joint="elbow_joint"/>
+    <general name="wrist_1" class="size1" joint="wrist_1_joint"/>
+    <general name="wrist_2" class="size1" joint="wrist_2_joint"/>
+    <general name="wrist_3" class="size1" joint="wrist_3_joint"/>
+    <general name="gripper/fingers_actuator" class="gripper/2f85" tendon="gripper/split" ctrlrange="0 255" forcerange="-5 5" gainprm="0.313725" biasprm="0 -100 -10"/>
+  </actuator>
+</mujoco>

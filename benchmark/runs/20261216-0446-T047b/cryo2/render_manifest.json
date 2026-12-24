@@ -1,0 +1,178 @@
+{
+ "clips": [
+  {
+   "clip": "cryo2_blocked",
+   "item": "cryo2",
+   "kind": "blocked",
+   "view": "hero",
+   "why": "the 2 mL cryovial's destination slot is already taken: the camera sees it before the carry, the robot returns the 2 mL cryovial to its own slot, notifies the operator and places the next one",
+   "run": ".worktrees/coord-b/benchmark/runs/20261214-1211-T039e/faults_cryo2",
+   "case": 0,
+   "case_chosen": "the run's first blocked case of class returned_reported, returned at the first try (actions destination_not_empty > returned_to_source > operator_notified), follow-up placed",
+   "seed_base": 39900000,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": 30,
+   "record": {
+    "class": "returned_reported",
+    "outcome": "operator notified: destination c2_dst [4, 0] occupied, tube returned to its source slot, not transferred",
+    "word": "recovered",
+    "follow_up": {
+     "tube": "tube_c2_src_0_2",
+     "outcome": "placed with correction",
+     "seated": true,
+     "robot_contact_steps": 0,
+     "seat_xy_err_mm": 0.35,
+     "ok": true,
+     "plan_errors": []
+    },
+    "placed": null,
+    "placed_seated": null,
+    "params": {
+     "blocker": "tube_c2_src_4_2",
+     "play_m": [
+      0.0005026041924953941,
+      0.00034781989383457463
+     ]
+    }
+   },
+   "upright_check": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.558,
+    "at": [
+     326,
+     "tube_c2_src_0_2"
+    ],
+    "ok": true
+   },
+   "view_check": {
+    "robot_closest_to_image_edge_px": 113.8,
+    "at_state": 0,
+    "robot_closest_to_camera_m": 2.268,
+    "racks_in_use": [
+     "c2_src",
+     "c2_dst",
+     "b100_src",
+     "b100_dst",
+     "b250_src",
+     "b250_dst"
+    ],
+    "racks_closest_to_image_edge_px": 114.8,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 163,
+    "image": [
+     1920,
+     1080
+    ]
+   },
+   "on_screen": [
+    "1\u00d7 speed",
+    "2 mL cryovial",
+    "Destination Not Empty",
+    "Failure \u00b7 destination slot not empty",
+    "Made Safe \u00b7 cryovial returned, operator notified",
+    "Made Safe \u00b7 cryovial returned, operator notified \u00b7 next cryovial placed",
+    "Response \u00b7 cryovial returned to its own slot",
+    "Simulation"
+   ],
+   "banned_on_screen": [],
+   "poster": "cryo2_blocked_poster.png",
+   "poster_sha256": "3c642308f6d5012161333afa3c6f19a62a9da56f648d70eaeea75919ad11f50e",
+   "poster_frame": 0,
+   "hidden": [],
+   "sim_window": [
+    10.914,
+    27.05
+   ],
+   "speed_segments": [
+    [
+     10.914,
+     27.05,
+     1.0
+    ]
+   ],
+   "stages": {
+    "fail": 0.001,
+    "resp": 13.21,
+    "done": 18.399,
+    "end_t": 27.05
+   },
+   "state_schedule": [
+    [
+     0.001,
+     "Failure \u00b7 destination slot not empty",
+     "fault set up before the job"
+    ],
+    [
+     13.21,
+     "Response \u00b7 cryovial returned to its own slot",
+     "memory destination_not_empty at 13.210 s"
+    ],
+    [
+     18.399,
+     "Made Safe \u00b7 cryovial returned, operator notified",
+     "memory operator_notified at 18.399 s"
+    ]
+   ],
+   "end_text": " \u00b7 next cryovial placed",
+   "frames": 666,
+   "video_s": 22.2,
+   "distinct_states_rendered": 487,
+   "blender_timing": [
+    {
+     "stream": "cryo2_blocked",
+     "view": "hero",
+     "size": [
+      1920,
+      1080
+     ],
+     "engine": "EEVEE",
+     "frames": 487,
+     "build_s": 2.6,
+     "render_s": 1665.1,
+     "s_per_frame": 3.419,
+     "samples": 24
+    },
+    {
+     "stream": "cryo2_blocked_inset",
+     "view": "closeup",
+     "size": [
+      480,
+      270
+     ],
+     "engine": "EEVEE",
+     "frames": 487,
+     "build_s": 2.4,
+     "render_s": 222.1,
+     "s_per_frame": 0.456,
+     "samples": 16
+    }
+   ],
+   "ok": true,
+   "usable": true,
+   "not_usable_because": [],
+   "file": "cryo2_blocked.mp4",
+   "bytes": 3601506,
+   "sha256": "410a540460caf8b64ecd394ef26af4b8cfed6ec6a94684c59bd8548ce776e10c",
+   "bitrate_kbps": 1500,
+   "over_d24_clip_limit": false,
+   "wall_s": 1939.2
+  }
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "quick": false,
+ "posters_only": false,
+ "runs": {},
+ "fault_runs": {
+  "cryo2": ".worktrees/coord-b/benchmark/runs/20261214-1211-T039e/faults_cryo2"
+ },
+ "wall_s": 1954.3
+}

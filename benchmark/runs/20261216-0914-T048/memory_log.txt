@@ -1,0 +1,9 @@
+pgid 76788
+watch restarted on root pid 76788 (first watch exited: no separate process group)
+09:15:28 free 59%
+09:15:58 free 60%
+09:16:28 free 70%
+09:16:58 free 58%
+09:17:28 free 52%
+09:17:58 free 54%
+09:18:29 run ended

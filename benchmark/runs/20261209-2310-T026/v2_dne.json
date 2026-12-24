@@ -1,0 +1,57 @@
+{
+ "clip": "v2_dne",
+ "file": "v2_dne.mp4",
+ "sha256": "08a2ed6c96905c670e586f2aefe23ef37ed193916a829004740f2e62812f9a7a",
+ "bytes": 1725354,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL onto an occupied slot (V2 blocked 2): the tube goes back to its own source slot, the operator is notified, the next transfer completes. For the owner's approval only.",
+ "sides": [
+  {
+   "label": "checks off: replayed and checked, not shown (D55)",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "blocked",
+   "case": 2,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "returned_reported",
+    "outcome": "operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred",
+    "actions": [
+     "destination_not_empty",
+     "returned_to_source",
+     "operator_notified"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "full system: shown",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "blocked",
+   "case": 2,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "returned_reported",
+    "outcome": "operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred",
+    "actions": [
+     "destination_not_empty",
+     "returned_to_source",
+     "operator_notified"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

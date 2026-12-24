@@ -1,0 +1,7 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-D-bottle250-standard-p5,1,1,250 mL bottle,Source 250 mL plate,A1,Destination 250 mL plate,A1,Destination 250 mL plate,A1,moved,seated,3.0,11.7,,,"placed, corrected"
+J-D-bottle250-standard-p5,2,1,250 mL bottle,Source 250 mL plate,A2,Destination 250 mL plate,A2,Destination 250 mL plate,A2,moved,seated,14.7,11.6,,,"placed, corrected"
+J-D-bottle250-standard-p5,3,1,250 mL bottle,Source 250 mL plate,A3,Destination 250 mL plate,A3,Destination 250 mL plate,A3,moved,seated (2 looks),26.3,16.3,M1,Bottle A3 was not seated: picked up and placed again.,placed after re-seat
+J-D-bottle250-standard-p5,4,1,250 mL bottle,Source 250 mL plate,B1,Destination 250 mL plate,B1,Destination 250 mL plate,B1,moved,seated,42.6,13.1,,,"placed, corrected"
+J-D-bottle250-standard-p5,5,1,250 mL bottle,Source 250 mL plate,B2,Destination 250 mL plate,B2,Destination 250 mL plate,B2,moved,seated,55.7,11.6,,,"placed, corrected"
+J-D-bottle250-standard-p5,6,1,250 mL bottle,Source 250 mL plate,B3,Destination 250 mL plate,B3,Destination 250 mL plate,B3,moved,seated,67.2,11.2,,,"placed, corrected"

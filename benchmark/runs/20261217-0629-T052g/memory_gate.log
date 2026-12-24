@@ -1,0 +1,12 @@
+before build 06:29:02: System-wide memory free percentage: 23%
+06:29:40 free 24 %, other checks 0
+06:30:11 free 24 %, other checks 0
+06:30:41 free 28 %, other checks 0
+06:31:11 free 22 %, other checks 0
+06:31:41 free 26 %, other checks 0
+06:32:11 free 28 %, other checks 0
+06:32:41 free 29 %, other checks 0
+06:33:11 free 29 %, other checks 0
+06:33:41 free 28 %, other checks 0
+06:34:12 free 30 %, other checks 0
+check start 06:34:12: free 30 % (>= 30)

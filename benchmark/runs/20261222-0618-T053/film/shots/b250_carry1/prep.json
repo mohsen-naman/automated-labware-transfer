@@ -1,0 +1,129 @@
+{
+ "shot": "b250_carry1",
+ "ok": true,
+ "why": "low, looking up at the arm swinging the bottle overhead (a slow dolly in)",
+ "source": "T039d-bottle250",
+ "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 90,
+ "fps": 30,
+ "video_s": 3.0,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 4,
+ "item": "b250",
+ "sim_window_s": [
+  51.725,
+  54.6917
+ ],
+ "start": [
+  "phase_end",
+  4,
+  "lift",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 1.0,
+     "az_rel": 95,
+     "el": -8,
+     "fovy": 36
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.85,
+     "az_rel": 70,
+     "el": -4,
+     "fovy": 36
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.0",
+   "0.1"
+  ],
+  "target2": [],
+  "ease": "linear",
+  "first_pos": [
+   -0.8362,
+   0.6777,
+   0.035
+  ],
+  "last_pos": [
+   -0.2593,
+   0.6451,
+   0.035
+  ],
+  "first_dir": [
+   0.9826,
+   -0.1812,
+   0.0401
+  ],
+  "last_dir": [
+   0.8137,
+   -0.5793,
+   0.047
+  ],
+  "lowest_z": 0.035,
+  "focus_m": [
+   0.8489,
+   0.9911
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.052,
+  "at": [
+   35,
+   "tube_b250_src_1_1"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039d-bottle250",
+  "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+  "job": 0,
+  "seed_base": 39700000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 5,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "17d5a56",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "2b7bc3667909b9b839768223a0d6d04889ca951d9cd4b6115c6c89181fd89157"
+}

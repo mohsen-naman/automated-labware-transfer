@@ -1,0 +1,143 @@
+tube50 missing 0: completed skipped: source empty (14.3 s wall)
+tube50 missing 1: completed skipped: source empty (19.6 s wall)
+tube50 missing 2: completed skipped: source empty (19.8 s wall)
+tube50 missing 3: completed skipped: source empty (22.0 s wall)
+tube50 missing 4: completed skipped: source empty (22.8 s wall)
+tube50 missing 5: completed skipped: source empty (21.4 s wall)
+tube50 missing 6: completed skipped: source empty (20.9 s wall)
+tube50 missing 7: completed skipped: source empty (19.5 s wall)
+tube50 missing 8: completed skipped: source empty (17.7 s wall)
+tube50 missing 9: completed skipped: source empty (12.9 s wall)
+tube50 blocked 0: returned_reported operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred (23.9 s wall)
+tube50 blocked 1: returned_reported operator notified: destination r50_dst [0, 0] occupied, tube returned to its source slot, not transferred (20.6 s wall)
+tube50 blocked 2: returned_reported operator notified: destination r50_dst [1, 1] occupied, tube returned to its source slot, not transferred (21.6 s wall)
+tube50 blocked 3: returned_reported operator notified: destination r50_dst [2, 2] occupied, tube returned to its source slot, not transferred (29.8 s wall)
+tube50 blocked 4: returned_reported operator notified: destination r50_dst [2, 3] occupied, tube returned to its source slot, not transferred (24.3 s wall)
+tube50 blocked 5: returned_reported operator notified: destination r50_dst [2, 1] occupied, tube returned to its source slot, not transferred (24.7 s wall)
+tube50 blocked 6: returned_reported operator notified: destination r50_dst [2, 0] occupied, tube returned to its source slot, not transferred (30.3 s wall)
+tube50 blocked 7: returned_reported operator notified: destination r50_dst [0, 1] occupied, tube returned to its source slot, not transferred (29.1 s wall)
+tube50 blocked 8: returned_reported operator notified: destination r50_dst [1, 1] occupied, tube returned to its source slot, not transferred (26.1 s wall)
+tube50 blocked 9: returned_reported operator notified: destination r50_dst [2, 3] occupied, tube returned to its source slot, not transferred (22.9 s wall)
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+tube50 moved 0: completed  (149.2 s wall)
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+tube50 moved 1: completed  (135.4 s wall)
+tube50 moved 2: completed  (128.1 s wall)
+tube50 moved 3: completed  (109.7 s wall)
+tube50 moved 4: completed  (107.0 s wall)
+tube50 moved 5: completed  (82.8 s wall)
+tube50 moved 6: safe_stop  (51.7 s wall)
+tube50 moved 7: completed  (74.8 s wall)
+tube50 moved 8: completed  (81.4 s wall)
+tube50 moved 9: completed  (78.0 s wall)
+{
+ "tube50 missing": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "skipped: source empty"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "tube50 blocked": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "returned_reported": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "operator notified: destination r50_dst [0, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [0, 1] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [1, 1] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [2, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [2, 1] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [2, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r50_dst [2, 3] occupied, tube returned to its source slot, not transferred"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "tube50 moved": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 9,
+   "safe_stop": 1
+  },
+  "word": {
+   "made safe": 1,
+   "recovered": 9
+  },
+  "outcomes": [
+   "completed",
+   "safe_stop"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 1.8
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

@@ -1,0 +1,140 @@
+cryo2 missing 0: completed skipped: source empty (6.9 s wall)
+cryo2 missing 1: completed skipped: source empty (7.0 s wall)
+cryo2 missing 2: completed skipped: source empty (6.8 s wall)
+cryo2 missing 3: completed skipped: source empty (6.4 s wall)
+cryo2 missing 4: completed skipped: source empty (6.5 s wall)
+cryo2 missing 5: completed skipped: source empty (6.5 s wall)
+cryo2 missing 6: completed skipped: source empty (6.5 s wall)
+cryo2 missing 7: completed skipped: source empty (6.6 s wall)
+cryo2 missing 8: safe_stop skipped: source empty (11.9 s wall)
+cryo2 missing 9: completed skipped: source empty (6.9 s wall)
+cryo2 blocked 0: returned_reported operator notified: destination c2_dst [2, 0] occupied, tube returned to its source slot, not transferred (11.5 s wall)
+cryo2 blocked 1: safe_stop operator notified: destination c2_dst [2, 2] occupied, tube returned to its source slot, not transferred (16.1 s wall)
+cryo2 blocked 2: returned_reported operator notified: destination c2_dst [3, 2] occupied, tube returned to its source slot, not transferred (11.7 s wall)
+cryo2 blocked 3: returned_reported operator notified: destination c2_dst [0, 0] occupied, tube returned to its source slot, not transferred (11.3 s wall)
+cryo2 blocked 4: returned_reported operator notified: destination c2_dst [1, 0] occupied, tube returned to its source slot, not transferred (11.3 s wall)
+cryo2 blocked 5: returned_reported operator notified: destination c2_dst [0, 2] occupied, tube returned to its source slot, not transferred (11.7 s wall)
+cryo2 blocked 6: returned_reported operator notified: destination c2_dst [1, 0] occupied, tube returned to its source slot, not transferred (11.8 s wall)
+cryo2 blocked 7: returned_reported operator notified: destination c2_dst [0, 2] occupied, tube returned to its source slot, not transferred (11.4 s wall)
+cryo2 blocked 8: returned_reported operator notified: destination c2_dst [3, 0] occupied, tube returned to its source slot, not transferred (11.9 s wall)
+cryo2 blocked 9: returned_reported operator notified: destination c2_dst [2, 0] occupied, tube returned to its source slot, not transferred (11.9 s wall)
+cryo2 moved 0: safe_stop  (11.3 s wall)
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+cryo2 moved 1: completed  (62.7 s wall)
+cryo2 moved 2: safe_stop  (43.8 s wall)
+cryo2 moved 3: completed  (65.8 s wall)
+cryo2 moved 4: completed  (60.6 s wall)
+cryo2 moved 5: completed  (66.5 s wall)
+cryo2 moved 6: completed  (56.9 s wall)
+cryo2 moved 7: completed  (57.5 s wall)
+cryo2 moved 8: completed  (57.3 s wall)
+cryo2 moved 9: safe_stop  (12.2 s wall)
+{
+ "cryo2 missing": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 9,
+   "safe_stop": 1
+  },
+  "word": {
+   "made safe": 1,
+   "recovered": 9
+  },
+  "outcomes": [
+   "skipped: source empty"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "cryo2 blocked": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "returned_reported": 9,
+   "safe_stop": 1
+  },
+  "word": {
+   "made safe": 1,
+   "recovered": 9
+  },
+  "outcomes": [
+   "operator notified: destination c2_dst [0, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [0, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [1, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [2, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [2, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [3, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination c2_dst [3, 2] occupied, tube returned to its source slot, not transferred"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "cryo2 moved": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 8,
+  "class": {
+   "completed": 7,
+   "safe_stop": 3
+  },
+  "word": {
+   "made safe": 3,
+   "recovered": 7
+  },
+  "outcomes": [
+   "completed",
+   "safe_stop"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 1.05
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

@@ -1,0 +1,21 @@
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+i09.json.gz: cryo2 slots 2 loads 2: end stopped moved 3 of 4, messages 1, samples 1716, 15.0 s
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

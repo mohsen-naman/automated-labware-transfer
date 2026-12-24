@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Job report J-20261210-007 (mockup)</title>
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  /* The printable report. On screen: an A4 preview. In print: the page itself, black and white safe. */
+  @page { size: A4; margin: 14mm 14mm 16mm; @bottom-center { content: "J-20261210-007 \00b7  page " counter(page) " of " counter(pages); font: 8pt -apple-system, "Segoe UI", Arial, sans-serif; color: #555; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #111; font-size: 10pt; line-height: 1.35; }
+  .icon { width: 1.05em; height: 1.05em; vertical-align: -0.17em; }
+  h1 { font-size: 17pt; margin: 0; }
+  h2 { font-size: 10.5pt; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .06em; }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; border-bottom: 2px solid #111; padding-bottom: 8px; }
+  .brand { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 10pt; margin-bottom: 3px; }
+  .brand .icon { width: 16px; height: 16px; }
+  .top .id { text-align: right; font-size: 9.5pt; }
+  .top .id b { font-size: 12pt; }
+  .info { display: grid; grid-template-columns: repeat(4, auto 1fr); gap: 3px 10px; margin-top: 10px; font-size: 9.5pt; }
+  .info dt { color: #555; }
+  .info dd { margin: 0; font-weight: 600; white-space: nowrap; }
+  .info dt { white-space: nowrap; }
+  .sum { display: grid; grid-template-columns: repeat(6, 1fr); border: 1px solid #111; margin-top: 12px; }
+  .sum > div { padding: 6px 8px; border-left: 1px solid #999; }
+  .sum > div:first-child { border-left: 0; }
+  .sum .k { font-size: 8pt; text-transform: uppercase; letter-spacing: .05em; color: #444; display: flex; align-items: center; gap: 4px; }
+  .sum .v { font-size: 15pt; font-weight: 800; }
+  .sum .v small { font-size: 9pt; font-weight: 600; }
+  .pre { margin-top: 8px; font-size: 9.5pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+  th { text-align: left; font-size: 7.8pt; text-transform: uppercase; letter-spacing: .05em; border-bottom: 1.5px solid #111; padding: 3px 5px; }
+  td.nw { white-space: nowrap; }
+  td { padding: 2.6px 5px; border-bottom: .5px solid #bbb; vertical-align: top; }
+  td.r, th.r { text-align: right; white-space: nowrap; }
+  tr.mark td { background: #f0f0f0; font-weight: 600; }
+  tr { break-inside: avoid; }
+  .lvl { font-weight: 800; white-space: nowrap; }
+  .msgs td { padding: 4px 5px; }
+  .sign { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-top: 22px; font-size: 9pt; color: #444; }
+  .sign div { border-top: 1px solid #111; padding-top: 3px; }
+  .foot { margin-top: 12px; font-size: 8pt; color: #555; }
+
+  @media screen {
+    html { background: #6b747c; }
+    body { width: 1280px; padding: 0 0 40px; }
+    .toolbar { position: sticky; top: 0; z-index: 2; height: 60px; display: flex; align-items: center; gap: 14px; padding: 0 20px; background: #1b242d; color: #f2f5f7; font-size: 18px; font-weight: 700; }
+    .toolbar .sp { flex: 1; }
+    .toolbar button { min-height: 48px; padding: 0 20px; border-radius: 8px; border: 2px solid #8794a0; background: #fff; font: 700 17px/1 inherit; font-family: inherit; display: inline-flex; align-items: center; gap: 8px; }
+    .toolbar button.primary { background: #1d5c96; border-color: #1d5c96; color: #fff; }
+    .toolbar .icon { width: 22px; height: 22px; }
+    .toolbar .note { font-size: 14px; font-weight: 500; color: #aab6c1; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 22px auto 0; background: #fff; padding: 14mm; box-shadow: 0 6px 24px rgba(0,0,0,.4); }
+  }
+  @media print { .toolbar { display: none; } .sheet { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="toolbar"><span>Print preview</span><span class="note">A4, black and white</span><span class="sp"></span>
+  <button><i data-i="back"></i>Back</button><button class="primary" onclick="window.print()"><i data-i="print"></i>Print</button></div>
+
+<div class="sheet">
+  <div class="top">
+    <div><div class="brand"><i data-i="tube"></i>Labware Transfer</div><h1>Job report</h1></div>
+    <div class="id"><b id="jid"></b><br>Cell 1 · Bench A<br>10 December 2026</div>
+  </div>
+  <dl class="info" id="info"></dl>
+  <div class="sum" id="sum"></div>
+  <div class="pre"><i data-i="check"></i><b>Pre-start check passed</b> at 14:02:44: racks in place, all caps 15&nbsp;mL, 24 tubes to move, 24 destination slots free, gripper open, arm at start.</div>
+
+  <h2>Each tube</h2>
+  <table id="tubes"></table>
+
+  <h2>Messages</h2>
+  <table class="msgs" id="msgs"></table>
+
+  <div class="sign"><div>Operator</div><div>Checked by</div><div>Date</div></div>
+  <div class="foot">Times are the cell's working time; the cell's clock stands still while it waits for the operator. Result “Moved”: placed in its destination slot and checked seated by the camera. Spreadsheet of this report: J-20261210-007.csv.</div>
+</div>
+
+<script>
+  var S = TT.summary(), J = TT.job;
+  document.getElementById("jid").textContent = J.job_id;
+  var info = [["Tube size", "15 mL"], ["From", "Source 15 mL"], ["To", "Destination 15 mL"], ["Slots", "All, same slot"],
+              ["Started", "14:02:50"], ["Finished", TT.wall(S.cell_time_s)], ["Operator", J.operator.replace("Operator ", "ID ")], ["Tubes planned", S.planned]];
+  document.getElementById("info").innerHTML = info.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("");
+  document.getElementById("sum").innerHTML =
+    '<div><div class="k">' + TT.icon("checkCircle") + 'Moved</div><div class="v">' + S.moved + "<small> of " + S.planned + "</small></div></div>" +
+    '<div><div class="k">' + TT.icon("dash") + 'Not moved</div><div class="v">' + S.not_moved + "</div></div>" +
+    '<div><div class="k">' + TT.icon("noticeLine") + 'Notices</div><div class="v">' + S.notices + "</div></div>" +
+    '<div><div class="k">' + TT.icon("stopLine") + 'Stops</div><div class="v">' + S.stops + "</div></div>" +
+    '<div><div class="k">Working time</div><div class="v" style="font-size:12.5pt;padding-top:3px">' + TT.fmtTime(S.cell_time_s) + "</div></div>" +
+    '<div><div class="k">Waited for operator</div><div class="v" style="font-size:12.5pt;padding-top:3px">' + TT.fmtTime(S.paused_s) + "</div></div>";
+
+  var lvl = {}; TT.messages.forEach(function (m) { lvl[m.tube] = m; });
+  var t = "<thead><tr><th>#</th><th>From</th><th>To</th><th>Ended in</th><th>Result</th><th class=r>Time</th><th>Message</th><th>Notes</th></tr></thead><tbody>";
+  TT.reportRows().forEach(function (r) {
+    var m = lvl[r.from_slot];
+    t += "<tr" + (m && m.level !== "info" ? ' class="mark"' : "") + "><td>" + r.line + "</td><td>" + r.from_slot + "</td><td>" + r.to_slot + "</td><td class=nw>" +
+         (r.final_slot ? r.final_rack.replace(" 15 mL", "") + " " + r.final_slot : "–") + "</td><td class=nw>" + (r.result === "moved" ? "Moved" : "Not moved") +
+         '</td><td class="r">' + r.cell_time_s + " s</td><td>" + (m ? '<span class="lvl">' + m.id + " " + { notice: "Notice", stop: "Stop", info: "Info" }[m.level] + "</span>" : "") +
+         "</td><td>" + r.note + "</td></tr>";
+  });
+  document.getElementById("tubes").innerHTML = t + "</tbody>";
+
+  document.getElementById("msgs").innerHTML =
+    "<thead><tr><th>#</th><th>Time</th><th>Type</th><th>Where</th><th>What happened and what the robot did</th><th>Operator</th></tr></thead><tbody>" +
+    TT.messages.map(function (m) {
+      var ans = m.level === "stop" ? "Continue, " + m.answered_wall : (m.level === "notice" ? "Seen" : "–");
+      return "<tr><td>" + m.id + "</td><td class=nw>" + m.wall + '</td><td class="lvl">' + { notice: "Notice", stop: "Stop", info: "Info" }[m.level] + "</td><td class=nw>" +
+             TT.rackName(m.where.rack) + " " + m.where.slot + "</td><td><b>" + m.title + ".</b> " + m.robot_did + "</td><td>" + ans + "</td></tr>";
+    }).join("") + "</tbody>";
+</script>
+</body>
+</html>

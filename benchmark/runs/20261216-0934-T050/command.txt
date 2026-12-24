@@ -1,0 +1,3 @@
+cd .worktrees/coord-b
+R=.worktrees/coord-b/benchmark/runs/20261216-0934-T050
+nice -n 10 .venv/bin/python tools/t040_overview.py "$R" 2>&1 | tee "$R/overview_log.txt"

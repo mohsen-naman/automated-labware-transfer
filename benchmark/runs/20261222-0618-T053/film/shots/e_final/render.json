@@ -1,0 +1,56 @@
+{
+ "runs": [
+  {
+   "size": [
+    1920,
+    1080
+   ],
+   "samples": 32,
+   "timing": [
+    {
+     "frames": [
+      0,
+      102
+     ],
+     "wall_s": 393.6,
+     "stopped_for_memory": true,
+     "lowest_free_memory_pct": 6
+    },
+    {
+     "frames": [
+      67,
+      102
+     ],
+     "wall_s": 75.9,
+     "stopped_for_memory": true,
+     "lowest_free_memory_pct": 14
+    },
+    {
+     "frames": [
+      78,
+      102
+     ],
+     "wall_s": 75.6,
+     "stopped_for_memory": true,
+     "lowest_free_memory_pct": 12
+    },
+    {
+     "frames": 13,
+     "wall_s": 87.1,
+     "stopped_for_memory": false,
+     "lowest_free_memory_pct": 15,
+     "view": "closeup",
+     "size": [
+      1920,
+      1080
+     ],
+     "engine": "EEVEE",
+     "build_s": 4.5,
+     "render_s": 76.2,
+     "s_per_frame": 5.858,
+     "samples": 32
+    }
+   ]
+  }
+ ]
+}

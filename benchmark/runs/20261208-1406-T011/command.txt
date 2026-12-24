@@ -1,0 +1,6 @@
+# in .worktrees/coord-T011 (branch coord/T011, created by the Main Reviewer from main 622c5af; D48)
+uv pip install --python .venv/bin/python -r requirements.txt
+RUN="benchmark/runs/20261208-1406-T011"; mkdir -p "$RUN"; echo "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+for K in 0 1 2 3; do mkdir -p "$RUN/shard$K"; .venv/bin/python tools/t008_study.py "$RUN/shard$K" --study T011 --shard "$K/4" > "$RUN/shard$K/log.txt" 2>&1 & done; wait
+.venv/bin/python tools/t008_merge.py "$RUN" "$RUN/shard0" "$RUN/shard1" "$RUN/shard2" "$RUN/shard3" 2>&1 | tee "$RUN/merge.txt"

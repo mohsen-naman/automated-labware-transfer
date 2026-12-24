@@ -1,0 +1,139 @@
+bottle250 job 0: 5 transfers, 0 not placed ok, 28.0 s wall
+bottle250 job 1: 5 transfers, 0 not placed ok, 28.1 s wall
+bottle250 job 2: 5 transfers, 0 not placed ok, 43.8 s wall
+bottle250 job 3: 5 transfers, 0 not placed ok, 39.4 s wall
+bottle250 job 4: 5 transfers, 0 not placed ok, 38.3 s wall
+bottle250 job 5: 5 transfers, 0 not placed ok, 45.7 s wall
+bottle250 job 6: 5 transfers, 0 not placed ok, 39.6 s wall
+bottle250 job 7: 5 transfers, 0 not placed ok, 35.5 s wall
+bottle250 job 8: 5 transfers, 0 not placed ok, 34.3 s wall
+bottle250 job 9: 5 transfers, 0 not placed ok, 44.7 s wall
+bottle250 job 10: 5 transfers, 0 not placed ok, 32.8 s wall
+bottle250 job 11: 5 transfers, 0 not placed ok, 34.2 s wall
+bottle250 job 12: 5 transfers, 0 not placed ok, 36.8 s wall
+bottle250 job 13: 5 transfers, 0 not placed ok, 42.8 s wall
+bottle250 job 14: 5 transfers, 0 not placed ok, 35.3 s wall
+bottle250 job 15: 5 transfers, 0 not placed ok, 36.7 s wall
+bottle250 job 16: 5 transfers, 0 not placed ok, 82.7 s wall
+bottle250 job 17: 5 transfers, 0 not placed ok, 86.9 s wall
+bottle250 job 18: 5 transfers, 0 not placed ok, 74.7 s wall
+bottle250 job 19: 5 transfers, 0 not placed ok, 54.8 s wall
+{
+ "bottle250": {
+  "transfers": 100,
+  "placed_ok": 100,
+  "limit_xy_mm": 2.0,
+  "outcomes": {
+   "placed after re-seat": 4,
+   "placed with correction": 96
+  },
+  "errors": [],
+  "seat_xy_err_mm": {
+   "n": 100,
+   "mean": 0.534,
+   "p95": 1.01,
+   "min": 0.03,
+   "max": 1.26
+  },
+  "seat_z_err_mm": {
+   "n": 100,
+   "mean": -0.595,
+   "p95": -0.55,
+   "min": -0.66,
+   "max": -0.55
+  },
+  "tilt_deg": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "robot_cycle_s": {
+   "n": 100,
+   "mean": 10.106,
+   "p95": 12.873,
+   "min": 6.181,
+   "max": 18.291
+  },
+  "min_grip_force_frac": {
+   "n": 100,
+   "mean": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  },
+  "creep_mm": {
+   "n": 100,
+   "mean": 0.532,
+   "p95": 0.942,
+   "min": 0.06,
+   "max": 1.152
+  },
+  "creep_tilt_deg": {
+   "n": 100,
+   "mean": 0.043,
+   "p95": 0.091,
+   "min": 0.005,
+   "max": 0.104
+  },
+  "peak_lower_effort_nm": {
+   "n": 100,
+   "mean": 4.663,
+   "p95": 5.351,
+   "min": 3.58,
+   "max": 8.95
+  },
+  "grasp_gap_mm": {
+   "n": 100,
+   "mean": 53.95,
+   "p95": 53.96,
+   "min": 53.94,
+   "max": 53.96
+  },
+  "release_gap_mm": {
+   "n": 100,
+   "mean": 53.95,
+   "p95": 53.96,
+   "min": 53.94,
+   "max": 53.96
+  },
+  "gate_trips": 0,
+  "non_relook_actions": 4,
+  "relooks": 0,
+  "robot_contact_transfers": 0,
+  "nonpad_contact_transfers": 0,
+  "neighbour_over_2mm": 0,
+  "neighbour_move_mm": {
+   "n": 100,
+   "mean": 0.0,
+   "p95": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "aligned": 100,
+  "look_move_s": {
+   "n": 96,
+   "mean": 0.546,
+   "p95": 0.627,
+   "min": 0.487,
+   "max": 0.63
+  },
+  "audit": {
+   "seated": 100
+  },
+  "camera_err_mm": {
+   "n": 100,
+   "mean": 0.282,
+   "p95": 0.394,
+   "min": 0.088,
+   "max": 0.498
+  },
+  "camera_err_mean_xy_mm": [
+   -0.014,
+   0.006
+  ]
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

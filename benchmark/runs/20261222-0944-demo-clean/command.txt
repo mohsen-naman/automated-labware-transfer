@@ -1,0 +1,1 @@
+nice -n 10 .venv/bin/python operator_ui/demo/build.py benchmark/runs/20261211-1051-T035-demo/library,benchmark/runs/20261215-2010-T045/library-items benchmark/runs/20261211-1051-T035-demo/cell.json,benchmark/runs/20261215-2010-T045/cell-items.json benchmark/runs/20261222-0944-demo-clean/demo --official --own T035,T052

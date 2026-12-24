@@ -1,0 +1,136 @@
+{
+ "shot": "t15_reach",
+ "ok": true,
+ "why": "top-down push-in with a slow turn: the gripper comes down onto the rack",
+ "source": "T016-15",
+ "run": "benchmark/runs/20261208-1623-T016-15",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 21,
+ "fps": 30,
+ "video_s": 0.7,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 2,
+ "item": "t15",
+ "sim_window_s": [
+  13.809,
+  14.4757
+ ],
+ "start": [
+  "phase",
+  2,
+  "transit",
+  0.25
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.6,
+     "az_out": -10,
+     "el": 80,
+     "fovy": 32,
+     "tmix": 0.5
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.44,
+     "az_out": 25,
+     "el": 74,
+     "fovy": 32,
+     "tmix": 0.1
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "2",
+   "start",
+   "0.0"
+  ],
+  "target2": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   0.5553,
+   -0.1292,
+   0.7367
+  ],
+  "last_pos": [
+   0.4853,
+   -0.1464,
+   0.5428
+  ],
+  "first_dir": [
+   -0.1127,
+   -0.1321,
+   -0.9848
+  ],
+  "last_dir": [
+   -0.0263,
+   -0.2744,
+   -0.9613
+  ],
+  "lowest_z": 0.5428,
+  "focus_m": [
+   0.44,
+   0.6
+  ]
+ },
+ "chained": false,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.013,
+  "at": [
+   17,
+   "tube_r15_src_3_3"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-15",
+  "run": "benchmark/runs/20261208-1623-T016-15",
+  "job": 0,
+  "seed_base": 20261214,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "b9bec13fde891f4bec15f45cf71418d42c5aad194dafa4e28aa74f8b1aaa3f3a"
+}

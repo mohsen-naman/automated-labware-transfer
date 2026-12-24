@@ -1,0 +1,204 @@
+{
+ "still": "tube_layout",
+ "what": "a 50 mL tube job on a drawn layout",
+ "run": ".worktrees/coord-b/benchmark/runs/20261215-1147-T039j/clean_tube50",
+ "item": "tube50",
+ "job": 3,
+ "seed_base": 40700000,
+ "replay_check": "matched",
+ "setup_check": "matched",
+ "matched": true,
+ "layout": {
+  "name": "drawn",
+  "cell": "tube",
+  "racks": {
+   "r15_src": [
+    "rack15",
+    [
+     0.3536,
+     -0.3536
+    ],
+    true
+   ],
+   "r15_dst": [
+    "rack15",
+    [
+     -0.4101,
+     0.4101
+    ],
+    false
+   ],
+   "r15_aux": [
+    "rack15",
+    [
+     0.5,
+     0.0
+    ],
+    false
+   ],
+   "r50_src": [
+    "rack50",
+    [
+     -0.5,
+     0.0
+    ],
+    true
+   ],
+   "r50_dst": [
+    "rack50",
+    [
+     0.3536,
+     0.3536
+    ],
+    false
+   ],
+   "r50_aux": [
+    "rack50",
+    [
+     0.0,
+     -0.5
+    ],
+    false
+   ]
+  },
+  "spots": {
+   "r15_src": [
+    "BR",
+    "near"
+   ],
+   "r15_dst": [
+    "FL",
+    "far"
+   ],
+   "r15_aux": [
+    "R",
+    "near"
+   ],
+   "r50_src": [
+    "L",
+    "near"
+   ],
+   "r50_dst": [
+    "FR",
+    "near"
+   ],
+   "r50_aux": [
+    "B",
+    "near"
+   ]
+  },
+  "free": [
+   "F",
+   "BL"
+  ],
+  "draw_tries": 1,
+  "park": [
+   0.0,
+   0.36,
+   0.45
+  ],
+  "park_hidden": [],
+  "refused": []
+ },
+ "evidence": "rendered media from a replayed simulation run (D49); development render, not evidence",
+ "transfer": 5,
+ "carried": "tube_r50_src_1_3",
+ "sim_t": 35.85,
+ "moment": "the middle of transfer 5's carry (place_transit), 5 of 10 placed before it",
+ "transfer_window": [
+  32.576,
+  38.551
+ ],
+ "place_transit": [
+  34.967,
+  36.75
+ ],
+ "camera": {
+  "pos": [
+   1.9,
+   -1.55,
+   1.3
+  ],
+  "target": [
+   0.12,
+   0.0,
+   0.25
+  ],
+  "fovy": 33.0,
+  "fstop": 8.0
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "upright_check": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.172,
+  "at": [
+   0,
+   "tube_r50_src_1_3"
+  ],
+  "ok": true
+ },
+ "view_check": {
+  "robot_closest_to_image_edge_px": 258.6,
+  "at_state": 0,
+  "robot_closest_to_camera_m": 2.435,
+  "racks_in_use": [
+   "r15_src",
+   "r15_dst",
+   "r15_aux",
+   "r50_src",
+   "r50_dst",
+   "r50_aux"
+  ],
+  "racks_closest_to_image_edge_px": 165.0,
+  "states_with_a_rack_cut": 0,
+  "states_checked": 1,
+  "image": [
+   1920,
+   1080
+  ]
+ },
+ "blender_script": "t014_blender_scene.py",
+ "blender_timing": [
+  {
+   "stream": "tube_layout",
+   "view": "hero",
+   "size": [
+    1920,
+    1080
+   ],
+   "engine": "EEVEE",
+   "frames": 1,
+   "build_s": 3.1,
+   "render_s": 7.8,
+   "s_per_frame": 7.76,
+   "samples": 32
+  }
+ ],
+ "samples": 32,
+ "files": [
+  {
+   "file": "tube_layout.png",
+   "bytes": 920596,
+   "sha256": "8668b3abc8637faf29a42e4497ce3ad0dad26001dd1901dca4617bb98761e95e",
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "tube_layout_1600.jpg",
+   "bytes": 140615,
+   "sha256": "28a483cc7ab78e5a1e1a885a0321e835aece15af03b79dff8aedce1a4deb2349",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ ],
+ "ok": true,
+ "on_screen": [],
+ "wall_s": 73.9
+}

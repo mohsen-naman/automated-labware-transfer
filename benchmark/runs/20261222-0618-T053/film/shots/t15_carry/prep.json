@@ -1,0 +1,129 @@
+{
+ "shot": "t15_carry",
+ "ok": true,
+ "why": "behind the gripper: the camera trails the tube as it is carried (a following dolly)",
+ "source": "T016-15",
+ "run": "benchmark/runs/20261208-1623-T016-15",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 42,
+ "fps": 30,
+ "video_s": 1.4,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 2,
+ "item": "t15",
+ "sim_window_s": [
+  15.3357,
+  16.7023
+ ],
+ "start": [
+  "phase_end",
+  2,
+  "lift",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.62,
+     "az_rel": -110,
+     "el": 24,
+     "fovy": 30
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.52,
+     "az_rel": -80,
+     "el": 20,
+     "fovy": 30
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.0",
+   "0.04"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   0.0225,
+   -0.6204,
+   0.4568
+  ],
+  "last_pos": [
+   0.3157,
+   -0.4099,
+   0.4148
+  ],
+  "first_dir": [
+   0.6884,
+   0.6005,
+   -0.4067
+  ],
+  "last_dir": [
+   0.3044,
+   0.889,
+   -0.342
+  ],
+  "lowest_z": 0.4148,
+  "focus_m": [
+   0.52,
+   0.62
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.157,
+  "at": [
+   37,
+   "tube_r15_src_3_5"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-15",
+  "run": "benchmark/runs/20261208-1623-T016-15",
+  "job": 0,
+  "seed_base": 20261214,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "33d89bee4031f6a534777ee062b1640f31fe70ebd4a5638c2943d5a169791f5b"
+}

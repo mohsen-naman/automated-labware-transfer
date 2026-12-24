@@ -1,0 +1,11 @@
+# T039k, ALT Coordinator B, .worktrees/coord-b on coord/T039k (from main 577bd93)
+git switch -c coord/T039k main
+RUN=benchmark/runs/20261215-2215-T039k; mkdir -p "$RUN"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+date > "$RUN/start_end.txt"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+nice -n 10 .venv/bin/python tools/t034_check.py  "$RUN/clean_random"   --items cryo2 --transfers 100 --seed-base 41100000 --layout random  > "$RUN/clean_random.log" 2>&1 &
+nice -n 10 .venv/bin/python tools/t034_faults.py "$RUN/faults_random"  --items cryo2 --kinds missing,blocked,moved --cases 10 --seed-base 41200000 --layout random  > "$RUN/faults_random.log" 2>&1 &
+nice -n 10 .venv/bin/python tools/t034_check.py  "$RUN/clean_default"  --items cryo2 --transfers 100 --seed-base 41300000 --layout default > "$RUN/clean_default.log" 2>&1 &
+nice -n 10 .venv/bin/python tools/t034_faults.py "$RUN/faults_default" --items cryo2 --kinds missing,blocked,moved --cases 10 --seed-base 41400000 --layout default > "$RUN/faults_default.log" 2>&1 &
+wait; date >> "$RUN/start_end.txt"

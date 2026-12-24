@@ -1,0 +1,9 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-T035-S4,1,1,15,Source 15 mL,A1,Destination 15 mL,A1,Destination 15 mL,A1,moved,6.0,5.4,,,"placed, corrected"
+J-T035-S4,2,1,15,Source 15 mL,A2,Destination 15 mL,A2,Destination 15 mL,A2,moved,11.4,5.0,,,"placed, corrected"
+J-T035-S4,3,1,15,Source 15 mL,A3,Destination 15 mL,A3,Destination 15 mL,A3,moved,16.5,5.0,,,"placed, corrected"
+J-T035-S4,4,1,15,Source 15 mL,A4,Destination 15 mL,A4,,,not moved,21.5,4.4,"M1, M2","Taken out of the gripper by the operator after M1, M2.",operator called: rack moved
+J-T035-S4,5,1,15,Source 15 mL,A5,Destination 15 mL,A5,Destination 15 mL,A5,moved,87.0,5.2,,,"placed, corrected"
+J-T035-S4,6,1,15,Source 15 mL,A6,Destination 15 mL,A6,Destination 15 mL,A6,moved,92.3,4.9,,,"placed, corrected"
+J-T035-S4,7,1,15,Source 15 mL,B1,Destination 15 mL,B1,Destination 15 mL,B1,moved,97.2,5.2,,,"placed, corrected"
+J-T035-S4,8,1,15,Source 15 mL,B2,Destination 15 mL,B2,Destination 15 mL,B2,moved,102.3,5.0,,,"placed, corrected"

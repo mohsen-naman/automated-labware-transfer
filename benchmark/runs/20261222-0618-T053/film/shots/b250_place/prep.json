@@ -1,0 +1,142 @@
+{
+ "shot": "b250_place",
+ "ok": true,
+ "why": "side push-in, rack focus from the bottle in the gripper to the plate pocket as it is set down",
+ "source": "T039d-bottle250",
+ "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 45,
+ "fps": 30,
+ "video_s": 1.5,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 4,
+ "item": "b250",
+ "sim_window_s": [
+  58.0583,
+  59.525
+ ],
+ "start": [
+  "phase",
+  4,
+  "place_approach",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.6,
+     "az_out": -60,
+     "el": 12,
+     "fovy": 26,
+     "fmix": 1.0
+    }
+   ],
+   [
+    0.7,
+    {
+     "dist": 0.52,
+     "az_out": -54,
+     "el": 13,
+     "fovy": 26,
+     "fmix": 1.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.48,
+     "az_out": -50,
+     "el": 14,
+     "fovy": 26,
+     "fmix": 0.0
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "4",
+   "end",
+   "-0.04"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   -0.4476,
+   -0.896,
+   0.2316
+  ],
+  "last_pos": [
+   -0.296,
+   -0.8954,
+   0.223
+  ],
+  "first_dir": [
+   0.825,
+   0.5255,
+   -0.2079
+  ],
+  "last_dir": [
+   0.7154,
+   0.6555,
+   -0.2419
+  ],
+  "lowest_z": 0.223,
+  "focus_m": [
+   0.48,
+   0.6046
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.05,
+  "at": [
+   10,
+   "tube_b250_src_1_1"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039d-bottle250",
+  "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+  "job": 0,
+  "seed_base": 39700000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 5,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "17d5a56",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "078eadc0f2f5a76cc47ed2dad26e1558b9b26220cfcd26c4b6146ef253ab232a"
+}

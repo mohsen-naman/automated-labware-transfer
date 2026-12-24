@@ -1,0 +1,279 @@
+{
+ "format": "tube-transfer-demo/1",
+ "run": {
+  "command": "python operator_ui/demo/build.py benchmark/runs/20261211-1051-T035-demo/library,.worktrees/coord-b/benchmark/runs/20261215-2010-T045/library-items benchmark/runs/20261211-1051-T035-demo/cell.json,.worktrees/coord-b/benchmark/runs/20261215-2010-T045/cell-items.json benchmark/runs/20261222-0334-T054/demo --official --own T035,T052",
+  "cwd": ".worktrees/coord",
+  "commit": "69aecf47ee7ab9ba1c0dd6b5358e5a6de9ad7fc9",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": [
+   35310000,
+   45350000
+  ],
+  "official": true
+ },
+ "library": {
+  "dir": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/library",
+  "manifest_sha256": "7d38ecaae00a98967cec473fe3924f293181f8d0af8715fe9bf8a0aa4c52dba7",
+  "run": {
+   "command": "python operator_ui/demo/record_library.py benchmark/runs/20261211-1051-T035-demo/library --seed-base 35310000 --official --procs 6",
+   "cwd": ".worktrees/coord",
+   "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+   "dirty": false,
+   "dirty_files": [],
+   "seed_base": 35310000,
+   "official": true
+  },
+  "sizes": [
+   15,
+   50
+  ],
+  "states": {
+   "15L1": 53,
+   "15L2": 106,
+   "50L1": 21,
+   "50L2": 40
+  },
+  "edges": {
+   "15L1": 618,
+   "15L2": 1316,
+   "50L1": 106,
+   "50L2": 251
+  },
+  "max_branches": {
+   "15L1": 3,
+   "15L2": 3,
+   "50L1": 2,
+   "50L2": 2
+  }
+ },
+ "libraries": [
+  {
+   "dir": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/library",
+   "manifest_sha256": "7d38ecaae00a98967cec473fe3924f293181f8d0af8715fe9bf8a0aa4c52dba7",
+   "run": {
+    "command": "python operator_ui/demo/record_library.py benchmark/runs/20261211-1051-T035-demo/library --seed-base 35310000 --official --procs 6",
+    "cwd": ".worktrees/coord",
+    "commit": "76a6ac22763715db0a61033eca4a75a4c18eb21b",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 35310000,
+    "official": true
+   },
+   "sizes": [
+    15,
+    50
+   ],
+   "states": {
+    "15L1": 53,
+    "15L2": 106,
+    "50L1": 21,
+    "50L2": 40
+   },
+   "edges": {
+    "15L1": 618,
+    "15L2": 1316,
+    "50L1": 106,
+    "50L2": 251
+   },
+   "max_branches": {
+    "15L1": 3,
+    "15L2": 3,
+    "50L1": 2,
+    "50L2": 2
+   }
+  },
+  {
+   "dir": ".worktrees/coord-b/benchmark/runs/20261215-2010-T045/library-items",
+   "manifest_sha256": "b4b3c016f08b1075e62b20dfcae9f11933ff7331fa56ebb2dab4b43c916e01bc",
+   "run": {
+    "command": "python operator_ui/demo/record_library.py benchmark/runs/20261215-2010-T045/library-items --seed-base 45350000 --official --procs 3 --sizes cryo2,bottle100,bottle250",
+    "cwd": ".worktrees/coord-b",
+    "commit": "b1da1d9f08f10ad60857b169ea037dc341d77e25",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 45350000,
+    "official": true
+   },
+   "sizes": [
+    "cryo2",
+    "bottle100",
+    "bottle250"
+   ],
+   "states": {
+    "cryo2L1": 20,
+    "cryo2L2": 38,
+    "bottle100L1": 9,
+    "bottle100L2": 16,
+    "bottle250L1": 10,
+    "bottle250L2": 18
+   },
+   "edges": {
+    "cryo2L1": 111,
+    "cryo2L2": 239,
+    "bottle100L1": 22,
+    "bottle100L2": 53,
+    "bottle250L1": 24,
+    "bottle250L2": 59
+   },
+   "max_branches": {
+    "cryo2L1": 2,
+    "cryo2L2": 2,
+    "bottle100L1": 2,
+    "bottle100L2": 2,
+    "bottle250L1": 2,
+    "bottle250L2": 2
+   }
+  }
+ ],
+ "types": [
+  "15",
+  "50",
+  "cryo2",
+  "bottle100",
+  "bottle250"
+ ],
+ "cell": {
+  "sha256": "0448714e89a61793075c8dd7c1f6828c2395d6eb4ec992f5c087cc06e8bd858e",
+  "mesh_faces": {
+   "in": 185489,
+   "out": 39910
+  }
+ },
+ "cells": [
+  {
+   "file": ".worktrees/coord/benchmark/runs/20261211-1051-T035-demo/cell.json",
+   "sha256": "0448714e89a61793075c8dd7c1f6828c2395d6eb4ec992f5c087cc06e8bd858e"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261215-2010-T045/cell-items.json",
+   "sha256": "b6cfff408086f33c6cb6bff2f3ffdb28ad6fb267937f4751058e02f508f304f1"
+  }
+ ],
+ "lanes": {
+  "15L1": {
+   "edges": 618,
+   "states": 53,
+   "body_deg_before_correction": 46.62,
+   "descend_turns_differ": []
+  },
+  "15L2": {
+   "edges": 1316,
+   "states": 106,
+   "body_deg_before_correction": 48.84,
+   "descend_turns_differ": []
+  },
+  "50L1": {
+   "edges": 106,
+   "states": 21,
+   "body_deg_before_correction": 3.43,
+   "descend_turns_differ": []
+  },
+  "50L2": {
+   "edges": 251,
+   "states": 40,
+   "body_deg_before_correction": 3.42,
+   "descend_turns_differ": []
+  },
+  "cryo2L1": {
+   "edges": 111,
+   "states": 20,
+   "body_deg_before_correction": 2.75,
+   "descend_turns_differ": []
+  },
+  "cryo2L2": {
+   "edges": 239,
+   "states": 38,
+   "body_deg_before_correction": 3.17,
+   "descend_turns_differ": []
+  },
+  "bottle100L1": {
+   "edges": 22,
+   "states": 9,
+   "body_deg_before_correction": 1.18,
+   "descend_turns_differ": []
+  },
+  "bottle100L2": {
+   "edges": 53,
+   "states": 16,
+   "body_deg_before_correction": 0.91,
+   "descend_turns_differ": []
+  },
+  "bottle250L1": {
+   "edges": 24,
+   "states": 10,
+   "body_deg_before_correction": 0.92,
+   "descend_turns_differ": []
+  },
+  "bottle250L2": {
+   "edges": 59,
+   "states": 18,
+   "body_deg_before_correction": 1.06,
+   "descend_turns_differ": []
+  }
+ },
+ "layouts": null,
+ "total_bytes": 2906406,
+ "files": {
+  "app.css": {
+   "bytes": 14812,
+   "sha256": "ff82efcccc543a73d9ad5c9423e8efa92ba53f0278a4af6bb09ccedf8293fb27"
+  },
+  "app.js": {
+   "bytes": 68056,
+   "sha256": "723d360e027bebf0db82633d083e5a2f96368a858c912c8d5439ed277d2847b3"
+  },
+  "data-15.js": {
+   "bytes": 1267038,
+   "sha256": "7029d961d40f64458461e0d2c018188f19d22e3a625e9fa49f998d9a320959cc"
+  },
+  "data-50.js": {
+   "bytes": 279922,
+   "sha256": "27315bb98352cb81e1b7d09286e14aad1cbe66e92bc57b5d53d68c908b871b4c"
+  },
+  "data-bottle100.js": {
+   "bytes": 128061,
+   "sha256": "db20793e86ae90afb24e96433bd49ef10f46bbcf640bdeaa9850c6f1755e348f"
+  },
+  "data-bottle250.js": {
+   "bytes": 137665,
+   "sha256": "12fbdf098371c74ceca63046150dbbb6421fe69f14e919548184e17ddff6f2ba"
+  },
+  "data-cell.js": {
+   "bytes": 563005,
+   "sha256": "f43024a14984daf970329657ce5d879d79a1eae1e0fe8a213e6b4f3e66ce17fa"
+  },
+  "data-cryo2.js": {
+   "bytes": 352145,
+   "sha256": "598f863ef6c4b3ace01038d85fcb706f37c9f0041a1b30460247da315be11870"
+  },
+  "demo.js": {
+   "bytes": 12633,
+   "sha256": "fb2da5eafbae2c2770ce94ca1f3b313a294d5c2bcd6301eca72c5a0ba285ab5c"
+  },
+  "engine.js": {
+   "bytes": 49352,
+   "sha256": "d3f361d33a673af1ab3d6f3e788d7772bd09edf9a838d59983cb0a2e4ea40a56"
+  },
+  "index.html": {
+   "bytes": 888,
+   "sha256": "6f871fa8ddac520afa3a677ead4cf37733e94e9f6eb4ef03d88fdcec8cbce943"
+  },
+  "report-css.js": {
+   "bytes": 2541,
+   "sha256": "03cb65723581935a80393afbddad8c2fa7c2b60b6f2cb0456d8848e16fa9eb0e"
+  },
+  "robot-model-licence.txt": {
+   "bytes": 2994,
+   "sha256": "09816f0b42f74fa4af48f2b4d26c6954f7951960792087cd7362b8eb7aa2a0ed"
+  },
+  "style.css": {
+   "bytes": 13141,
+   "sha256": "31481a29e560610d5ed0107348f329a44c4b3ded18cd9afbf394cc2de7a5bcb3"
+  },
+  "view3d.js": {
+   "bytes": 14153,
+   "sha256": "e8f3ff05fe5bede20861a7eba8914ed1b33944095ad41090de049c0fb67f1e4f"
+  }
+ }
+}

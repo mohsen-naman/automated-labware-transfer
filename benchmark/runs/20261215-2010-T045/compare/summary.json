@@ -1,0 +1,514 @@
+{
+ "run": {
+  "command": "python tools/t035_demo_check.py compare benchmark/runs/20261215-2010-T045/demo benchmark/runs/20261215-2010-T045/jobs benchmark/runs/20261215-2010-T045/compare",
+  "cwd": ".worktrees/coord-b",
+  "commit": "b1da1d9f08f10ad60857b169ea037dc341d77e25",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": 45350000,
+  "official": true
+ },
+ "job_seed": 45350777,
+ "jobs": 30,
+ "pass": 30,
+ "worst": {
+  "boundary_each_s": 0.0,
+  "boundary_max_s": 0.0,
+  "cycle_s": 0.0,
+  "job_s": 0.0,
+  "finish_s": 0.0,
+  "path_deg": 0.595,
+  "path_mm": 7.18
+ },
+ "tolerances": {
+  "boundary_each_s": 0.05,
+  "job_end_s": 0.3,
+  "cycle_s": 0.05,
+  "path_deg": 2.0,
+  "path_mm": 10.0
+ },
+ "compose_wall_s_indicative": 1.4,
+ "results": {
+  "i00": {
+   "job": "cryo2, 7 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.449,
+   "path_mm": 4.62,
+   "path_worst_at": [
+    null,
+    0.013
+   ]
+  },
+  "i01": {
+   "job": "bottle100, 5 slots, 1 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.243,
+   "path_mm": 2.9,
+   "path_worst_at": [
+    null,
+    0.029
+   ]
+  },
+  "i02": {
+   "job": "bottle250, 4 slots, 1 load(s), Stop before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.118,
+   "path_mm": 1.05,
+   "path_worst_at": [
+    1,
+    11.17
+   ]
+  },
+  "i03": {
+   "job": "cryo2, 4 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.465,
+   "path_mm": 4.88,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "i04": {
+   "job": "bottle100, all slots, 2 load(s), Pause before 10",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.354,
+   "path_mm": 4.24,
+   "path_worst_at": [
+    null,
+    0.019
+   ]
+  },
+  "i05": {
+   "job": "bottle250, 3 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.404,
+   "path_mm": 4.71,
+   "path_worst_at": [
+    null,
+    0.016
+   ]
+  },
+  "i06": {
+   "job": "cryo2, all slots, 1 load(s), Pause before 12",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.544,
+   "path_mm": 5.69,
+   "path_worst_at": [
+    null,
+    0.001
+   ]
+  },
+  "i07": {
+   "job": "bottle100, all slots, 1 load(s), Stop before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.491,
+   "path_mm": 5.88,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "i08": {
+   "job": "bottle250, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.311,
+   "path_mm": 3.62,
+   "path_worst_at": [
+    null,
+    0.023
+   ]
+  },
+  "i09": {
+   "job": "cryo2, 6 slots, 2 load(s), Stop before 9",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.35,
+   "path_mm": 2.81,
+   "path_worst_at": [
+    1,
+    0.003
+   ]
+  },
+  "i10": {
+   "job": "bottle100, 3 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.479,
+   "path_mm": 6.77,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "i11": {
+   "job": "bottle250, 5 slots, 1 load(s), Pause before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.279,
+   "path_mm": 3.25,
+   "path_worst_at": [
+    null,
+    0.026
+   ]
+  },
+  "i12": {
+   "job": "cryo2, 5 slots, 1 load(s), Stop before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.494,
+   "path_mm": 5.09,
+   "path_worst_at": [
+    null,
+    0.005
+   ]
+  },
+  "i13": {
+   "job": "bottle100, 4 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.533,
+   "path_mm": 6.92,
+   "path_worst_at": [
+    null,
+    0.001
+   ]
+  },
+  "i14": {
+   "job": "bottle250, all slots, 2 load(s), Pause before 7",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.311,
+   "path_mm": 3.62,
+   "path_worst_at": [
+    null,
+    0.023
+   ]
+  },
+  "i15": {
+   "job": "cryo2, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.352,
+   "path_mm": 2.26,
+   "path_worst_at": [
+    7,
+    2.738
+   ]
+  },
+  "i16": {
+   "job": "bottle100, 4 slots, 1 load(s), Pause before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.243,
+   "path_mm": 2.9,
+   "path_worst_at": [
+    null,
+    0.029
+   ]
+  },
+  "i17": {
+   "job": "bottle250, 6 slots, 1 load(s), Stop before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.595,
+   "path_mm": 7.18,
+   "path_worst_at": [
+    null,
+    -0.0
+   ]
+  },
+  "i18": {
+   "job": "cryo2, 2 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.493,
+   "path_mm": 4.97,
+   "path_worst_at": [
+    null,
+    0.007
+   ]
+  },
+  "i19": {
+   "job": "bottle100, 5 slots, 2 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.345,
+   "path_mm": 4.55,
+   "path_worst_at": [
+    null,
+    0.018
+   ]
+  },
+  "i20": {
+   "job": "bottle250, all slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.311,
+   "path_mm": 3.62,
+   "path_worst_at": [
+    null,
+    0.023
+   ]
+  },
+  "i21": {
+   "job": "cryo2, 7 slots, 1 load(s), Pause before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.35,
+   "path_mm": 2.15,
+   "path_worst_at": [
+    1,
+    0.003
+   ]
+  },
+  "i22": {
+   "job": "bottle100, 4 slots, 1 load(s), Stop before 4",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.229,
+   "path_mm": 2.97,
+   "path_worst_at": [
+    null,
+    0.029
+   ]
+  },
+  "i23": {
+   "job": "bottle250, 5 slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.546,
+   "path_mm": 6.36,
+   "path_worst_at": [
+    null,
+    0.004
+   ]
+  },
+  "i24": {
+   "job": "cryo2, 8 slots, 2 load(s), Pause before 6",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.521,
+   "path_mm": 5.35,
+   "path_worst_at": [
+    null,
+    0.006
+   ]
+  },
+  "i25": {
+   "job": "bottle100, 4 slots, 1 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.285,
+   "path_mm": 3.41,
+   "path_worst_at": [
+    null,
+    0.025
+   ]
+  },
+  "i26": {
+   "job": "bottle250, 3 slots, 1 load(s), Pause before 3",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.217,
+   "path_mm": 2.4,
+   "path_worst_at": [
+    2,
+    1.578
+   ]
+  },
+  "i27": {
+   "job": "cryo2, 3 slots, 1 load(s), Stop before 2",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.35,
+   "path_mm": 3.3,
+   "path_worst_at": [
+    1,
+    0.003
+   ]
+  },
+  "i28": {
+   "job": "bottle100, all slots, 2 load(s)",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.398,
+   "path_mm": 4.77,
+   "path_worst_at": [
+    null,
+    0.015
+   ]
+  },
+  "i29": {
+   "job": "bottle250, all slots, 2 load(s), Stop before 7",
+   "problems": [],
+   "fields_report": [],
+   "boundary_each_s": 0.0,
+   "boundary_max_s": 0.0,
+   "cycle_s": 0.0,
+   "job_s": 0.0,
+   "finish_s": 0.0,
+   "path_deg": 0.595,
+   "path_mm": 4.0,
+   "path_worst_at": [
+    null,
+    1.822
+   ]
+  }
+ },
+ "all_pass": true
+}

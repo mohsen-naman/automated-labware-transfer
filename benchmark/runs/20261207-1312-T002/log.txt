@@ -1,0 +1,18 @@
+### Step 2: sync environment (Mon Dec  7 13:12:42 CET 2026)
+Checked 11 packages in 22ms
+exit: 0
+
+### Step 3: t002_cell_check (Mon Dec  7 13:12:44 CET 2026)
+[ok] build (0.39 s)
+[ok] settle (0.26 s)
+[ok] renders (0.43 s)
+[ok] reach (1.31 s)
+[ok] gripper_calibration (1.72 s)
+[ok] grasp_15ml_full (1.74 s)
+[ok] grasp_15ml_empty (1.85 s)
+[ok] grasp_50ml_full (2.44 s)
+[ok] grasp_50ml_empty (2.49 s)
+
+9/9 checks ran; grasp tests passed: 0/4
+.venv/bin/python tools/t002_cell_check.py "$RUN"  12.71s user 0.68s system 104% cpu 12.803 total
+exit: 0

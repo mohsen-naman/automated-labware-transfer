@@ -1,0 +1,161 @@
+{
+ "shot": "c1_place",
+ "ok": true,
+ "why": "hero, slow motion (0.5x): bench-level macro, the cryovial dropping into its slot",
+ "source": "T039f-cryo2",
+ "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 70,
+ "fps": 30,
+ "video_s": 2.333,
+ "speed": 0.5,
+ "slow_motion": true,
+ "close_up": true,
+ "hold": false,
+ "transfer": 0,
+ "item": "cryo",
+ "sim_window_s": [
+  8.55,
+  9.7
+ ],
+ "start": [
+  "phase",
+  0,
+  "place_approach",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.26,
+     "az_out": 30,
+     "el": 8,
+     "fovy": 24,
+     "tmix": 0.7,
+     "fmix": 1.0
+    }
+   ],
+   [
+    0.5,
+    {
+     "dist": 0.22,
+     "az_out": 34,
+     "el": 9,
+     "fovy": 22,
+     "tmix": 0.3,
+     "fmix": 1.0
+    }
+   ],
+   [
+    0.8,
+    {
+     "dist": 0.2,
+     "az_out": 36,
+     "el": 10,
+     "fovy": 22,
+     "tmix": 0.1,
+     "fmix": 1.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.19,
+     "az_out": 38,
+     "el": 10,
+     "fovy": 22,
+     "tmix": 0.0,
+     "fmix": 0.0
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "0",
+   "end",
+   "0.0"
+  ],
+  "target2": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   -0.4424,
+   -0.6495,
+   0.1454
+  ],
+  "last_pos": [
+   -0.3995,
+   -0.5859,
+   0.0796
+  ],
+  "first_dir": [
+   0.2427,
+   0.9601,
+   -0.1392
+  ],
+  "last_dir": [
+   0.1061,
+   0.9791,
+   -0.1736
+  ],
+  "lowest_z": 0.0796,
+  "focus_m": [
+   0.19,
+   0.2598
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.01667,
+ "fstop": 8.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.474,
+  "at": [
+   0,
+   "tube_c2_src_4_2"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039f-cryo2",
+  "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+  "job": 0,
+  "seed_base": 40000000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "relook",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "14401e4",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "1205f25a6109ec25bb202558aba5930b4f2cd2beec8797da120f1cee4d85e54e"
+}

@@ -1,0 +1,87 @@
+{
+ "clip": "hero",
+ "file": "hero.mp4",
+ "sha256": "ea1cd1b1497e7003cf2788b3770bad1f464cdba180000a5af22743e8e4ace50a",
+ "bytes": 10778277,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "The final version: ten 15 mL then ten 50 mL clean transfers by the full system, hero view, 2x.",
+ "sides": [
+  {
+   "label": "15 mL tubes, job 1 of 2",
+   "study": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "kind": "clean",
+   "clean_job": 0,
+   "seed_base": 20261214,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "transfers": 10,
+    "classes": [
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "cycle_s": [
+     5.481,
+     5.048,
+     5.033,
+     5.086,
+     5.105,
+     5.17,
+     5.268,
+     5.273,
+     7.083,
+     5.055
+    ]
+   }
+  },
+  {
+   "label": "50 mL tubes, job 2 of 2",
+   "study": "T016-50",
+   "run": "benchmark/runs/20261208-1623-T016-50",
+   "kind": "clean",
+   "clean_job": 0,
+   "seed_base": 20261215,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "transfers": 10,
+    "classes": [
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed",
+     "completed"
+    ],
+    "cycle_s": [
+     5.907,
+     6.82,
+     6.922,
+     6.721,
+     6.871,
+     6.705,
+     6.711,
+     6.652,
+     6.774,
+     6.784
+    ]
+   }
+  }
+ ]
+}

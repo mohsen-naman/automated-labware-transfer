@@ -1,0 +1,37 @@
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:308: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:308: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:308: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:333: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:333: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:333: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:337: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:337: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:337: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:351: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:351: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+/private/tmp/mas_pi_T047_b980e54/supervisor/vision.py:351: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+  replay bottle250 moved 0 (seed base 39600000): record matched, setup matched, 36.7 s; {'class': 'completed', 'outcome': None, 'seat_xy_err_mm': None}
+1/1 replays matched their records
+  bottle250_moved: 946 frames (31.5 s), 800 distinct states to render; upright 0.125 deg; view {'robot_closest_to_image_edge_px': 137.8, 'at_state': 12, 'robot_closest_to_camera_m': 1.904, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 115.2, 'states_with_a_rack_cut': 0, 'states_checked': 267, 'image': [1920, 1080]}
+  bottle250_moved: ok 31.5 s video, 5.08 MB, 2884.3 s wall
+1/1 clips rendered, 1 usable, total 5.1 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

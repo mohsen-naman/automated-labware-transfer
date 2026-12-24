@@ -1,0 +1,13 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-T035-S2,1,1,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,6.0,5.8,,,"placed, corrected"
+J-T035-S2,2,1,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,11.8,6.7,,,"placed, corrected"
+J-T035-S2,3,1,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,18.6,6.7,,,"placed, corrected"
+J-T035-S2,4,1,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,25.3,6.7,,,"placed, corrected"
+J-T035-S2,5,1,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,32.0,6.6,,,"placed, corrected"
+J-T035-S2,6,1,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,38.6,6.5,,,"placed, corrected"
+J-T035-S2,7,1,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,45.2,6.6,,,"placed, corrected"
+J-T035-S2,8,1,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,51.7,6.6,,,"placed, corrected"
+J-T035-S2,9,1,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,58.3,6.5,,,"placed, corrected"
+J-T035-S2,10,1,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,64.8,6.4,,,"placed, corrected"
+J-T035-S2,11,1,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,71.2,6.4,,,"placed, corrected"
+J-T035-S2,12,1,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,77.6,6.5,,,"placed, corrected"

@@ -1,0 +1,7 @@
+# T018, run in .worktrees/coord on branch coord/T018 (from main 972393b)
+git switch -c coord/T018 main && T=$(date +%Y%m%d-%H%M) && R="benchmark/runs/$T-T018" && mkdir -p "$R" && echo "$R"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; /Applications/Blender.app/Contents/MacOS/Blender --version | head -1; sw_vers; } > "$R/env.txt" 2>&1
+.venv/bin/python tools/t014_render_compare.py "$R" --check-only 2>&1 | tee "$R/check_log.txt"
+.venv/bin/python tools/t014_render_compare.py "$R" 2>&1 | tee "$R/render_log.txt"
+# Actually run for step 4 (in the background, timed, so 'tee' was replaced by a redirect; the log is the same):
+/usr/bin/time -p .venv/bin/python tools/t014_render_compare.py "$R" > "$R/render_log.txt" 2>&1

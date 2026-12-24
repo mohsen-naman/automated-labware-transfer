@@ -1,0 +1,129 @@
+{
+ "shot": "t50_carry",
+ "ok": true,
+ "why": "high, wide orbit around the arm as it carries the tube across the table",
+ "source": "T016-50",
+ "run": "benchmark/runs/20261208-1623-T016-50",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 65,
+ "fps": 30,
+ "video_s": 2.167,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 0,
+ "item": "t50",
+ "sim_window_s": [
+  4.934,
+  7.0673
+ ],
+ "start": [
+  "phase_end",
+  0,
+  "lift",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 1.15,
+     "az_rel": -40,
+     "el": 58,
+     "fovy": 34
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 1.05,
+     "az_rel": -120,
+     "el": 40,
+     "fovy": 34
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.15",
+   "0.05"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   -0.1962,
+   -1.0222,
+   1.1655
+  ],
+  "last_pos": [
+   -0.6557,
+   0.644,
+   0.8657
+  ],
+  "first_dir": [
+   0.2549,
+   0.4646,
+   -0.848
+  ],
+  "last_dir": [
+   0.7254,
+   -0.2463,
+   -0.6428
+  ],
+  "lowest_z": 0.8657,
+  "focus_m": [
+   1.05,
+   1.15
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.108,
+  "at": [
+   24,
+   "tube_r50_src_2_0"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-50",
+  "run": "benchmark/runs/20261208-1623-T016-50",
+  "job": 0,
+  "seed_base": 20261215,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "c5d41dddfb9bafe52fe935268f78f751af65d043ed4eecf51e6dffce384a4793"
+}

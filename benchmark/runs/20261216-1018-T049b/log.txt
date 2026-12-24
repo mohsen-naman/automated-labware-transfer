@@ -1,0 +1,56 @@
+a pass 587.4 s
+b tube15 Drawn tube15 1 True 24 / 24
+b tube15 Drawn tube15 2 True 24 / 24
+b tube15 Drawn tube15 3 True 24 / 24
+b tube50 Drawn tube50 1 True 12 / 12
+b tube50 Drawn tube50 2 True 12 / 12
+b tube50 Drawn tube50 3 True 12 / 12
+b bottle100 Drawn bottle100 1 True 6 / 6
+b bottle100 Drawn bottle100 2 True 6 / 6
+b bottle100 Drawn bottle100 3 True 6 / 6
+b bottle250 Drawn bottle250 1 True 6 / 6
+b bottle250 Drawn bottle250 2 True 6 / 6
+b bottle250 Drawn bottle250 3 True 6 / 6
+b cryo2 Drawn cryo2 1 True 12 / 12
+b cryo2 Drawn cryo2 2 True 12 / 12
+b cryo2 Drawn cryo2 3 True 12 / 12
+b pass 848.4 s
+c pass 25.6 s
+d bottle100 standard 0 True done 6
+d bottle100 drawn 0 True done 6
+d bottle100 standard 5 True done 6
+d bottle100 drawn 5 True done 6
+d bottle100 standard 10 True done 6
+d bottle100 drawn 10 True cancelled 0
+d bottle100 standard 15 True cancelled 0
+d bottle100 drawn 15 True cancelled 0
+d bottle100 standard 20 True cancelled 0
+d bottle100 drawn 20 True cancelled 0
+d bottle100 standard -20 True cancelled 0
+d bottle100 drawn -20 True cancelled 0
+d bottle250 standard 0 True done 6
+d bottle250 drawn 0 True done 6
+d bottle250 standard 5 True done 6
+d bottle250 drawn 5 True done 6
+d bottle250 standard 10 True done 6
+d bottle250 drawn 10 True cancelled 0
+d bottle250 standard 15 True cancelled 0
+d bottle250 drawn 15 True cancelled 0
+d bottle250 standard 20 True cancelled 0
+d bottle250 drawn 20 True cancelled 0
+d bottle250 standard -20 True cancelled 0
+d bottle250 drawn -20 True cancelled 0
+d cryo2 standard 0 True done 12
+d cryo2 drawn 0 True done 12
+d cryo2 standard 5 True done 12
+d cryo2 drawn 5 True done 12
+d cryo2 standard 10 True done 12
+d cryo2 drawn 10 True cancelled 0
+d cryo2 standard 15 True stopped 0
+d cryo2 drawn 15 True cancelled 0
+d cryo2 standard 20 True stopped 0
+d cryo2 drawn 20 True cancelled 0
+d cryo2 standard -20 True stopped 0
+d cryo2 drawn -20 True cancelled 0
+d pass 1088.2 s
+all pass

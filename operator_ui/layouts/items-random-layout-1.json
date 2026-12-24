@@ -1,0 +1,19 @@
+{
+ "format": "labware-layout/1",
+ "name": "Random layout 1",
+ "cell": "items",
+ "holders": {
+  "c2_src": "F-near",
+  "c2_dst": "BR-near",
+  "b100_src": "B-far",
+  "b100_dst": "R-far",
+  "b250_src": "FL-near",
+  "b250_dst": "BL-near"
+ },
+ "saved": "2026-12-19T12:30:00",
+ "validated": {
+  "source": "benchmark/runs/20261216-2150-T052c/layouts/layouts.json",
+  "slug": "layout-1",
+  "why": "T052c checks; T052i libraries, every transfer placed"
+ }
+}

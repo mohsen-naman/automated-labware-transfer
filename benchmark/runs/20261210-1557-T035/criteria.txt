@@ -1,0 +1,13 @@
+check .worktrees/coord/benchmark/runs/20261210-1557-T035/check
+browser .worktrees/coord/benchmark/runs/20261210-1557-T035/browser
+commit 172861577aa352f245bc0399633cb048cceb489a  seed base 35100000  official True/True
+R0 PASS  run record
+O1 PASS  truth: results, final slots, nothing lost, repeated, misplaced or doubled, nothing else moved
+O2 PASS  messages: every message matches its cause
+O3 PASS  clock: Finished - Started = working + waited
+O4 PASS  regression: S1 = R1 and S2 = R2, identical
+O5 PASS  held tube (S4): early Tube removed refused; empty confirmed only after removal
+O6 PASS  rack swap (S6b): both racks within 1.0 mm and 0.5 deg, every tube placed
+O7 PASS  browser: sessions match, taps land, dialogs fit, downloads 200, no banned or code words
+ALL PASS
+exit 0

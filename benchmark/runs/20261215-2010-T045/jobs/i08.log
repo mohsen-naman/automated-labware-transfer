@@ -1,0 +1,21 @@
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:351: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-b/supervisor/vision.py:355: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-b/supervisor/vision.py:369: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+i08.json.gz: bottle250 slots all loads 2: end done moved 12 of 12, messages 1, samples 13544, 340.0 s
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

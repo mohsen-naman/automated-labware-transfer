@@ -1,0 +1,5 @@
+# T003 planned motion and grasp re-test, run from . on main at df8fdcc
+git switch main && git switch -c coord/T003
+RUN="benchmark/runs/20261207-1331-T003"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt
+.venv/bin/python tools/t003_grasp_check.py "$RUN" 2>&1 | tee "$RUN/log.txt"

@@ -1,0 +1,1812 @@
+{
+  "tool": "t035_browser",
+  "run": {
+    "command": "python tools/t035_browser.py benchmark/runs/20261210-1557-T035/browser --compare benchmark/runs/20261210-1557-T035/check --seed-base 35100000 --official",
+    "cwd": ".worktrees/coord",
+    "commit": "172861577aa352f245bc0399633cb048cceb489a",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 35100000,
+    "official": true
+  },
+  "seed_base": 35100000,
+  "official": true,
+  "compare": ".worktrees/coord/benchmark/runs/20261210-1557-T035/check",
+  "sessions_run": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S6b"
+  ],
+  "sessions": {
+    "S1": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "big_view",
+        "time_left_nominal",
+        "time_left_paused",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/05-live-full-screen.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/06-paused.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/07-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/08-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/09-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S1/10-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S1/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8035,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S1/J-UI-S1.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S1.csv\"",
+          "n": 2830,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S1/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 20157,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S1/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8035,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S1/J-UI-S1.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S1.csv\"",
+          "n": 2830,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S1/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 20157,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1280,
+        800
+      ],
+      "scale": 1,
+      "taps": 10,
+      "notes": {
+        "fit": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800,
+          "t": "none",
+          "s": 1,
+          "iw": 1280,
+          "ih": 800,
+          "sw": 1280,
+          "sh": 800,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 2 min left\u00b7Finish about 16:10",
+          "left": {
+            "s": 125.8,
+            "min": 2,
+            "finish": "16:10",
+            "mean_s": 5.3,
+            "from": "nominal",
+            "tubes": 24
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 2 min left\u00b7Finish about 16:10",
+          "estimate": {
+            "s": 124.2,
+            "min": 2,
+            "finish": "16:10",
+            "mean_s": 5.41,
+            "from": "job",
+            "tubes": 23
+          }
+        },
+        "big_view": "opened, large frame 1152 x 720, closed by the button",
+        "time_left_paused": "Time left \u2014\u00b7Finish \u2014",
+        "history": [
+          [
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 122.54,
+        "job_s": 130.584,
+        "working_s": 128.599,
+        "waited_s": 1.985
+      },
+      "end": "done",
+      "messages": [],
+      "wall_s_indicative": 227.8
+    },
+    "S2": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "big_view",
+        "history_from_job",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/01-history-from-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/02-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/03-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/04-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/05-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/06-live-full-screen.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/07-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/08-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/09-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S2/10-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S2/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6435,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S2/J-UI-S2.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S2.csv\"",
+          "n": 1481,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S2/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 11915,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S2/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6435,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S2/J-UI-S2.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S2.csv\"",
+          "n": 1481,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S2/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 11915,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1920,
+        1080
+      ],
+      "scale": 1.35,
+      "taps": 11,
+      "notes": {
+        "fit": {
+          "x": 96,
+          "y": 0,
+          "w": 1728,
+          "h": 1080,
+          "t": "matrix(1.35, 0, 0, 1.35, 96, 0)",
+          "s": 1.35,
+          "iw": 1920,
+          "ih": 1080,
+          "sw": 1920,
+          "sh": 1080,
+          "ok": true
+        },
+        "history": [
+          [
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ],
+          [
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ],
+        "time_left_nominal": {
+          "text": "About 1 min left\u00b7Finish about 16:13",
+          "left": {
+            "s": 76.9,
+            "min": 1,
+            "finish": "16:13",
+            "mean_s": 6.5,
+            "from": "nominal",
+            "tubes": 12
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 1 min left\u00b7Finish about 16:13",
+          "estimate": {
+            "s": 64.0,
+            "min": 1,
+            "finish": "16:13",
+            "mean_s": 5.82,
+            "from": "job",
+            "tubes": 11
+          }
+        },
+        "big_view": "opened, large frame 1152 x 720, closed by the picture"
+      },
+      "summary": {
+        "planned": 12,
+        "moved": 12,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 78.01,
+        "job_s": 86.137,
+        "working_s": 85.262,
+        "waited_s": 0.875
+      },
+      "end": "done",
+      "messages": [],
+      "wall_s_indicative": 201.1
+    },
+    "S3": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "message_in_full",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/05-notice.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/06-message-in-full.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/07-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/08-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/09-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S3/10-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S3/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6890,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S3/J-UI-S3.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S3.csv\"",
+          "n": 1592,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S3/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 13337,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S3/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6890,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S3/J-UI-S3.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S3.csv\"",
+          "n": 1592,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S3/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 13337,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        2560,
+        1440
+      ],
+      "scale": 1.8,
+      "taps": 22,
+      "notes": {
+        "fit": {
+          "x": 128,
+          "y": 0,
+          "w": 2304,
+          "h": 1440,
+          "t": "matrix(1.8, 0, 0, 1.8, 128, 0)",
+          "s": 1.8,
+          "iw": 2560,
+          "ih": 1440,
+          "sw": 2560,
+          "sh": 1440,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 1 min left\u00b7Finish about 16:16",
+          "left": {
+            "s": 62.5,
+            "min": 1,
+            "finish": "16:16",
+            "mean_s": 5.3,
+            "from": "nominal",
+            "tubes": 12
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 1 min left\u00b7Finish about 16:16",
+          "estimate": {
+            "s": 59.4,
+            "min": 1,
+            "finish": "16:16",
+            "mean_s": 5.4,
+            "from": "job",
+            "tubes": 11
+          }
+        },
+        "message_in_full": {
+          "id": "M1",
+          "text": "NOTICE \u00b7 M1\n16:15:43 \u00b7 Tube 9\nDestination B3 is not empty\nTIME\n16:15:43\nTYPE\nNotice\nWHERE\nDestination 15 mL B3\nWHAT HAPPENED\nAnother tube was already standing in Destination 15 mL, slot B3.\nWHAT THE ROBOT DID\nPut the tube back in its own slot, Source 15 mL B3, and checked it is seated. This tube is not moved.\nOPERATOR'S ANSWER\nSeen\nClose"
+        },
+        "history": [
+          [
+            [
+              "J-UI-S3",
+              "2026-12-10",
+              "16:14",
+              "15 mL",
+              "11 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 12,
+        "moved": 11,
+        "not_moved": 1,
+        "unconfirmed": 0,
+        "notices": 1,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 64.2,
+        "job_s": 71.203,
+        "working_s": 70.209,
+        "waited_s": 0.994
+      },
+      "end": "done",
+      "messages": [
+        [
+          "M1",
+          "notice",
+          "destination_occupied",
+          "continue"
+        ]
+      ],
+      "wall_s_indicative": 175.2
+    },
+    "S4": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "big_view",
+        "dialog_live",
+        "message_in_full",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/05-live-full-screen.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/06-held.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/07-gripper-not-empty.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/08-area-clear.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/09-message-in-full.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/10-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/11-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/12-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S4/13-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S4/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6549,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S4/J-UI-S4.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S4.csv\"",
+          "n": 1091,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S4/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 11966,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S4/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6549,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S4/J-UI-S4.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S4.csv\"",
+          "n": 1091,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S4/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 11966,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1000,
+        700
+      ],
+      "scale": 0.78125,
+      "taps": 22,
+      "notes": {
+        "fit": {
+          "x": 0,
+          "y": 38,
+          "w": 1000,
+          "h": 625,
+          "t": "matrix(0.78125, 0, 0, 0.78125, 0, 38)",
+          "s": 0.78125,
+          "iw": 1000,
+          "ih": 700,
+          "sw": 1000,
+          "sh": 700,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 1 min left\u00b7Finish about 16:18",
+          "left": {
+            "s": 41.3,
+            "min": 1,
+            "finish": "16:18",
+            "mean_s": 5.3,
+            "from": "nominal",
+            "tubes": 8
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 1 min left\u00b7Finish about 16:19",
+          "estimate": {
+            "s": 37.8,
+            "min": 1,
+            "finish": "16:19",
+            "mean_s": 5.41,
+            "from": "job",
+            "tubes": 7
+          }
+        },
+        "big_view": "opened, large frame 1152 x 720, closed by the button",
+        "dialogs": [
+          {
+            "kind": "held",
+            "live_picture": true,
+            "smallest_text_px": 15
+          },
+          {
+            "kind": "held",
+            "live_picture": true,
+            "smallest_text_px": 15
+          },
+          {
+            "kind": "area_clear",
+            "live_picture": true,
+            "smallest_text_px": 16
+          }
+        ],
+        "message_in_full": {
+          "id": "M2",
+          "text": "STOP \u00b7 M2\n16:18:08 \u00b7 Tube 4\nThe gripper is not confirmed empty\nTIME\n16:18:08\nTYPE\nStop\nWHERE\nSource 15 mL A4\nWHAT HAPPENED\nThe finger opening is 20 mm: something is still between the fingers.\nWHAT THE ROBOT DID\nThe arm stays locked.\nOPERATOR'S ANSWER\nTube removed, 16:18:09\nClose"
+        },
+        "history": [
+          [
+            [
+              "J-UI-S4",
+              "2026-12-10",
+              "16:17",
+              "15 mL",
+              "7 of 8",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S3",
+              "2026-12-10",
+              "16:14",
+              "15 mL",
+              "11 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 8,
+        "moved": 7,
+        "not_moved": 1,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 2,
+        "info": 0,
+        "tube_time_s": 40.2,
+        "job_s": 58.248,
+        "working_s": 53.097,
+        "waited_s": 5.151
+      },
+      "end": "done",
+      "messages": [
+        [
+          "M1",
+          "stop",
+          "rack_not_found_holding",
+          "continue"
+        ],
+        [
+          "M2",
+          "stop",
+          "gripper_not_empty",
+          "tube_removed"
+        ]
+      ],
+      "wall_s_indicative": 123.1
+    },
+    "S5": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "dialog_live",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/05-stop.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/06-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/07-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/08-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S5/09-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S5/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6787,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S5/J-UI-S5.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S5.csv\"",
+          "n": 1396,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S5/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 9778,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S5/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 6787,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S5/J-UI-S5.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S5.csv\"",
+          "n": 1396,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S5/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 9778,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1280,
+        800
+      ],
+      "scale": 1,
+      "taps": 16,
+      "notes": {
+        "fit": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800,
+          "t": "none",
+          "s": 1,
+          "iw": 1280,
+          "ih": 800,
+          "sw": 1280,
+          "sh": 800,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 1 min left\u00b7Finish about 16:21",
+          "left": {
+            "s": 41.3,
+            "min": 1,
+            "finish": "16:21",
+            "mean_s": 5.3,
+            "from": "nominal",
+            "tubes": 8
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 1 min left\u00b7Finish about 16:21",
+          "estimate": {
+            "s": 37.8,
+            "min": 1,
+            "finish": "16:21",
+            "mean_s": 5.4,
+            "from": "job",
+            "tubes": 7
+          }
+        },
+        "dialogs": [
+          {
+            "kind": "stop",
+            "live_picture": true,
+            "smallest_text_px": 15
+          }
+        ],
+        "history": [
+          [
+            [
+              "J-UI-S5",
+              "2026-12-10",
+              "16:19",
+              "15 mL",
+              "3 of 8",
+              "Stopped",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S4",
+              "2026-12-10",
+              "16:17",
+              "15 mL",
+              "7 of 8",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S3",
+              "2026-12-10",
+              "16:14",
+              "15 mL",
+              "11 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 8,
+        "moved": 3,
+        "not_moved": 5,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 1,
+        "info": 0,
+        "tube_time_s": 18.21,
+        "job_s": 23.619,
+        "working_s": 21.239,
+        "waited_s": 2.38
+      },
+      "end": "stopped",
+      "messages": [
+        [
+          "M1",
+          "stop",
+          "rack_not_found",
+          "stop"
+        ]
+      ],
+      "wall_s_indicative": 65.4
+    },
+    "S6": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "dialog_live",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/05-swap.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/06-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/07-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/08-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6/09-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S6/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8754,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S6/J-UI-S6.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S6.csv\"",
+          "n": 2678,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S6/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 22870,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S6/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8754,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S6/J-UI-S6.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S6.csv\"",
+          "n": 2678,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S6/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 22870,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1920,
+        1080
+      ],
+      "scale": 1.35,
+      "taps": 9,
+      "notes": {
+        "fit": {
+          "x": 96,
+          "y": 0,
+          "w": 1728,
+          "h": 1080,
+          "t": "matrix(1.35, 0, 0, 1.35, 96, 0)",
+          "s": 1.35,
+          "iw": 1920,
+          "ih": 1080,
+          "sw": 1920,
+          "sh": 1080,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 3 min left\u00b7Finish about 16:23",
+          "left": {
+            "s": 155,
+            "min": 3,
+            "finish": "16:23",
+            "mean_s": 6.5,
+            "from": "nominal",
+            "tubes": 24
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 2 min left\u00b7Finish about 16:23",
+          "estimate": {
+            "s": 133.9,
+            "min": 2,
+            "finish": "16:23",
+            "mean_s": 5.82,
+            "from": "job",
+            "tubes": 23
+          }
+        },
+        "dialogs": [
+          {
+            "kind": "swap",
+            "live_picture": true,
+            "smallest_text_px": 15
+          }
+        ],
+        "history": [
+          [
+            [
+              "J-UI-S6",
+              "2026-12-10",
+              "16:20",
+              "50 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S5",
+              "2026-12-10",
+              "16:19",
+              "15 mL",
+              "3 of 8",
+              "Stopped",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S4",
+              "2026-12-10",
+              "16:17",
+              "15 mL",
+              "7 of 8",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S3",
+              "2026-12-10",
+              "16:14",
+              "15 mL",
+              "11 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 156.03,
+        "job_s": 167.57,
+        "working_s": 165.109,
+        "waited_s": 2.461
+      },
+      "end": "done",
+      "messages": [
+        [
+          "M1",
+          "attention",
+          "rack_swap",
+          "continue"
+        ]
+      ],
+      "wall_s_indicative": 281.9
+    },
+    "S6b": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "ran": {
+          "pass": true,
+          "problems": []
+        },
+        "fit": {
+          "pass": true,
+          "problems": []
+        },
+        "taps": {
+          "pass": true,
+          "problems": []
+        },
+        "targets": {
+          "pass": true,
+          "problems": []
+        },
+        "dialogs_fit": {
+          "pass": true,
+          "problems": []
+        },
+        "dialog_live": {
+          "pass": true,
+          "problems": []
+        },
+        "time_left": {
+          "pass": true,
+          "problems": []
+        },
+        "big_view": {
+          "pass": true,
+          "problems": []
+        },
+        "message_in_full": {
+          "pass": true,
+          "problems": []
+        },
+        "history": {
+          "pass": true,
+          "problems": []
+        },
+        "downloads": {
+          "pass": true,
+          "problems": []
+        },
+        "same_as_check": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "shown": [
+        "dialog_live",
+        "time_left_nominal",
+        "time_left_running"
+      ],
+      "same_as_check": true,
+      "screenshots": [
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/01-job.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/02-check.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/03-live-tube-1.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/04-live.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/05-swap.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/06-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/07-history.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/08-history-report.png",
+        ".worktrees/coord/benchmark/runs/20261210-1557-T035/browser/S6b/09-printable-report.png"
+      ],
+      "downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S6b/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8758,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S6b/J-UI-S6b.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S6b.csv\"",
+          "n": 2547,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S6b/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 22685,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "history_downloads": [
+        {
+          "k": "print",
+          "href": "/reports/J-UI-S6b/report.html",
+          "status": 200,
+          "type": "text/html",
+          "disp": null,
+          "n": 8758,
+          "download": false,
+          "head": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+        },
+        {
+          "k": "csv",
+          "href": "/reports/J-UI-S6b/J-UI-S6b.csv",
+          "status": 200,
+          "type": "text/csv; charset=utf-8",
+          "disp": "attachment; filename=\"J-UI-S6b.csv\"",
+          "n": 2547,
+          "download": true,
+          "head": "Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To "
+        },
+        {
+          "k": "json",
+          "href": "/reports/J-UI-S6b/report.json",
+          "status": 200,
+          "type": "application/json",
+          "disp": "attachment; filename=\"report.json\"",
+          "n": 22685,
+          "download": true,
+          "head": "{\n  \"format\": \"tube-transfer-report/1\",\n  \"job\": {\n    \"form"
+        }
+      ],
+      "window": [
+        1280,
+        800
+      ],
+      "scale": 1,
+      "taps": 9,
+      "notes": {
+        "fit": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800,
+          "t": "none",
+          "s": 1,
+          "iw": 1280,
+          "ih": 800,
+          "sw": 1280,
+          "sh": 800,
+          "ok": true
+        },
+        "time_left_nominal": {
+          "text": "About 3 min left\u00b7Finish about 16:28",
+          "left": {
+            "s": 155.1,
+            "min": 3,
+            "finish": "16:28",
+            "mean_s": 6.5,
+            "from": "nominal",
+            "tubes": 24
+          },
+          "done": 0
+        },
+        "time_left_running": {
+          "text": "About 2 min left\u00b7Finish about 16:28",
+          "estimate": {
+            "s": 133.5,
+            "min": 2,
+            "finish": "16:28",
+            "mean_s": 5.82,
+            "from": "job",
+            "tubes": 23
+          }
+        },
+        "dialogs": [
+          {
+            "kind": "swap",
+            "live_picture": true,
+            "smallest_text_px": 15
+          }
+        ],
+        "history": [
+          [
+            [
+              "J-UI-S6b",
+              "2026-12-10",
+              "16:25",
+              "50 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S6",
+              "2026-12-10",
+              "16:20",
+              "50 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S5",
+              "2026-12-10",
+              "16:19",
+              "15 mL",
+              "3 of 8",
+              "Stopped",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S4",
+              "2026-12-10",
+              "16:17",
+              "15 mL",
+              "7 of 8",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S3",
+              "2026-12-10",
+              "16:14",
+              "15 mL",
+              "11 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S2",
+              "2026-12-10",
+              "16:11",
+              "50 mL",
+              "12 of 12",
+              "Done",
+              "Operator 0142"
+            ],
+            [
+              "J-UI-S1",
+              "2026-12-10",
+              "16:07",
+              "15 mL",
+              "24 of 24",
+              "Done",
+              "Operator 0142"
+            ]
+          ]
+        ]
+      },
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 156.27,
+        "job_s": 170.209,
+        "working_s": 167.999,
+        "waited_s": 2.21
+      },
+      "end": "done",
+      "messages": [
+        [
+          "M1",
+          "attention",
+          "rack_swap",
+          "continue"
+        ]
+      ],
+      "wall_s_indicative": 205.3
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+ "cryo2": {
+  "transfers": 1000,
+  "placed_ok": 989,
+  "limit_xy_mm": 1.5,
+  "outcomes": {
+   "operator called: placement not confirmed seated after a re-seat": 11,
+   "placed": 59,
+   "placed after 2 re-seats": 2,
+   "placed after re-seat": 13,
+   "placed with correction": 915
+  },
+  "errors": [],
+  "seat_xy_err_mm": {
+   "n": 989,
+   "mean": 0.565,
+   "p95": 1.04,
+   "min": 0.02,
+   "max": 1.27
+  },
+  "seat_z_err_mm": {
+   "n": 989,
+   "mean": -0.584,
+   "p95": -0.54,
+   "min": -0.65,
+   "max": -0.47
+  },
+  "tilt_deg": {
+   "n": 989,
+   "mean": 0.068,
+   "p95": 0.59,
+   "min": 0.0,
+   "max": 1.06
+  },
+  "robot_cycle_s": {
+   "n": 1000,
+   "mean": 7.237,
+   "p95": 7.15,
+   "min": 6.929,
+   "max": 15.528
+  },
+  "min_grip_force_frac": {
+   "n": 1000,
+   "mean": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  },
+  "creep_mm": {
+   "n": 1000,
+   "mean": 0.223,
+   "p95": 0.386,
+   "min": 0.025,
+   "max": 1.228
+  },
+  "creep_tilt_deg": {
+   "n": 1000,
+   "mean": 0.27,
+   "p95": 0.562,
+   "min": 0.01,
+   "max": 0.959
+  },
+  "peak_lower_effort_nm": {
+   "n": 1000,
+   "mean": 5.385,
+   "p95": 5.78,
+   "min": 4.77,
+   "max": 6.58
+  },
+  "grasp_gap_mm": {
+   "n": 1000,
+   "mean": 12.116,
+   "p95": 12.21,
+   "min": 11.95,
+   "max": 12.28
+  },
+  "release_gap_mm": {
+   "n": 1000,
+   "mean": 12.114,
+   "p95": 12.21,
+   "min": 12.01,
+   "max": 12.28
+  },
+  "gate_trips": 0,
+  "non_relook_actions": 26,
+  "relooks": 0,
+  "robot_contact_transfers": 0,
+  "nonpad_contact_transfers": 0,
+  "neighbour_over_2mm": 0,
+  "neighbour_move_mm": {
+   "n": 1000,
+   "mean": 0.03,
+   "p95": 0.27,
+   "min": 0.0,
+   "max": 0.49
+  },
+  "aligned": 1000,
+  "look_move_s": {
+   "n": 1000,
+   "mean": 0.459,
+   "p95": 0.489,
+   "min": 0.434,
+   "max": 0.489
+  },
+  "audit": {
+   "seated": 989
+  },
+  "camera_err_mm": {
+   "n": 743,
+   "mean": 0.293,
+   "p95": 0.503,
+   "min": 0.003,
+   "max": 0.632
+  },
+  "camera_err_mean_xy_mm": [
+   0.177,
+   0.179
+  ]
+ }
+}

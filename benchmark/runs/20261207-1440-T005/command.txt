@@ -1,0 +1,4 @@
+git switch -c coord/T005 main
+RUN="benchmark/runs/20261207-1440-T005"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+.venv/bin/python tools/t005_gates_check.py "$RUN" 2>&1 | tee "$RUN/log.txt"

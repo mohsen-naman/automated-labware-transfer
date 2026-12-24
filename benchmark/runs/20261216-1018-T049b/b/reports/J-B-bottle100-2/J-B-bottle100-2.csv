@@ -1,0 +1,7 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-B-bottle100-2,1,1,100 mL bottle,Source 100 mL plate,A1,Destination 100 mL plate,A1,Destination 100 mL plate,A1,moved,seated,2.5,7.9,,,"placed, corrected"
+J-B-bottle100-2,2,1,100 mL bottle,Source 100 mL plate,A2,Destination 100 mL plate,A2,Destination 100 mL plate,A2,moved,seated,10.4,8.0,,,"placed, corrected"
+J-B-bottle100-2,3,1,100 mL bottle,Source 100 mL plate,A3,Destination 100 mL plate,A3,Destination 100 mL plate,A3,moved,seated,18.3,6.7,,,"placed, corrected"
+J-B-bottle100-2,4,1,100 mL bottle,Source 100 mL plate,B1,Destination 100 mL plate,B1,Destination 100 mL plate,B1,moved,seated,25.0,6.7,,,"placed, corrected"
+J-B-bottle100-2,5,1,100 mL bottle,Source 100 mL plate,B2,Destination 100 mL plate,B2,Destination 100 mL plate,B2,moved,seated,31.7,8.2,,,"placed, corrected"
+J-B-bottle100-2,6,1,100 mL bottle,Source 100 mL plate,B3,Destination 100 mL plate,B3,Destination 100 mL plate,B3,moved,seated,39.9,6.8,,,"placed, corrected"

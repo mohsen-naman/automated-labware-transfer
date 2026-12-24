@@ -1,0 +1,306 @@
+{
+  "format": "tube-transfer-report/1",
+  "job": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-D-cryo2-drawn-p15",
+    "created": "2026-12-16T10:59:58",
+    "item": "cryo2",
+    "from_rack": "c2_src",
+    "to_rack": "c2_dst",
+    "tubes": "all",
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 1,
+    "operator": "Check",
+    "layout": {
+      "format": "labware-layout/1",
+      "name": "Offset cryo2",
+      "cell": "items",
+      "holders": {
+        "c2_src": "F-far",
+        "c2_dst": "BL-far",
+        "b100_src": "FR-far",
+        "b100_dst": "FL-far",
+        "b250_src": "BR-far",
+        "b250_dst": "R-near"
+      },
+      "saved": "2026-12-16T10:52:14",
+      "id": "offset-cryo2"
+    }
+  },
+  "item": {
+    "type": "cryo2",
+    "label": "2 mL cryovial",
+    "word": "vial",
+    "words": "vials",
+    "holder": "rack"
+  },
+  "holders": {
+    "c2_src": {
+      "name": "Source vial rack",
+      "naming": "rows"
+    },
+    "c2_dst": {
+      "name": "Destination vial rack",
+      "naming": "rows"
+    }
+  },
+  "cell": "Cell 1",
+  "settings": "V2",
+  "started": "2026-12-16T11:00:04",
+  "finished": "2026-12-16T11:00:08.177",
+  "end": "cancelled",
+  "precheck": [
+    {
+      "phase": "rest",
+      "t_job_s": 0.0,
+      "wall": "11:00:04",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source vial rack and Destination vial rack found in their places",
+          "phase": "rest"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "0 caps measured: all 2 mL cryovials",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "0 of 12 chosen slots hold a vial",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "not_seen",
+          "result": "later",
+          "detail": "hidden by the arm, checked from the look pose after Start",
+          "slots": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "phase": "rest"
+        },
+        {
+          "name": "gripper",
+          "result": "pass",
+          "detail": "open, 85 mm",
+          "phase": "rest"
+        },
+        {
+          "name": "arm",
+          "result": "pass",
+          "detail": "at its resting pose",
+          "phase": "rest"
+        }
+      ]
+    },
+    {
+      "phase": "look",
+      "t_job_s": 3.889,
+      "wall": "11:00:07",
+      "result": "fix",
+      "items": [
+        {
+          "name": "racks",
+          "result": "fix",
+          "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+          "off_place": [
+            "c2_dst"
+          ],
+          "phase": "look"
+        },
+        {
+          "name": "item_type",
+          "result": "pass",
+          "detail": "12 caps measured: all 2 mL cryovials",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "items_to_move",
+          "result": "pass",
+          "detail": "12 of 12 chosen slots hold a vial",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "look"
+        }
+      ]
+    }
+  ],
+  "swaps": [],
+  "summary": {
+    "planned": 0,
+    "moved": 0,
+    "not_moved": 0,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 0,
+    "info": 0,
+    "tube_time_s": 0.0,
+    "job_s": 4.177,
+    "working_s": 3.75,
+    "waited_s": 0.427
+  },
+  "tubes": [],
+  "messages": [
+    {
+      "id": "M1",
+      "level": "attention",
+      "code": "precheck",
+      "line": null,
+      "tube": null,
+      "where": null,
+      "title": "Something to fix before the first vial",
+      "happened": "racks: Destination vial rack more than 10 mm from its place: put it back on its spot",
+      "robot_did": "Holding still.",
+      "you_do": [
+        "Fix it, then press Check again.",
+        "Or press Start anyway: the affected vials stay where they are."
+      ],
+      "buttons": [
+        "check_again",
+        "start_anyway",
+        "back"
+      ],
+      "answer": "back",
+      "outcome": null,
+      "t_job_s": 3.889,
+      "wall": "11:00:07",
+      "waited_s": 0.268,
+      "answered_wall": "11:00:08"
+    }
+  ],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "11:00:04",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 0.159,
+      "wall": "11:00:04",
+      "state": "running"
+    },
+    {
+      "t_job_s": 3.889,
+      "wall": "11:00:07",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 3.889,
+      "wall": "11:00:07",
+      "state": "attention"
+    },
+    {
+      "t_job_s": 4.177,
+      "wall": "11:00:08",
+      "state": "done"
+    }
+  ],
+  "final_error": null,
+  "development": {
+    "holder_offset_m": {
+      "c2_dst": [
+        0.015,
+        0.0
+      ]
+    }
+  },
+  "layout": {
+    "name": "Offset cryo2",
+    "built_in": false,
+    "places": {
+      "c2_src": 13,
+      "c2_dst": 10,
+      "b100_src": 14,
+      "b100_dst": 12,
+      "b250_src": 16,
+      "b250_dst": 7
+    },
+    "racks": {
+      "c2_src": [
+        "rackSBS24",
+        [
+          0.0,
+          0.58
+        ],
+        true
+      ],
+      "c2_dst": [
+        "rackSBS24",
+        [
+          -0.4101,
+          -0.4101
+        ],
+        false
+      ],
+      "b100_src": [
+        "plateB100",
+        [
+          0.4101,
+          0.4101
+        ],
+        true
+      ],
+      "b100_dst": [
+        "plateB100",
+        [
+          -0.4101,
+          0.4101
+        ],
+        false
+      ],
+      "b250_src": [
+        "plateB250",
+        [
+          0.4101,
+          -0.4101
+        ],
+        true
+      ],
+      "b250_dst": [
+        "plateB250",
+        [
+          0.5,
+          0.0
+        ],
+        false
+      ]
+    },
+    "park": [
+      0.0,
+      -0.36,
+      0.45
+    ]
+  }
+}

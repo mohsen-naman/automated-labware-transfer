@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Job (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { display: grid; grid-template-columns: 450px minmax(0, 1fr); gap: 18px; padding-bottom: 18px; }
+  main > section.panel:last-child { display: flex; flex-direction: column; }
+  .sec + .sec { margin-top: 16px; }
+  .opts { display: grid; gap: 8px; }
+  .racks { display: flex; gap: 18px; align-items: flex-start; }
+  .plan { margin-top: auto !important; display: flex; align-items: center; gap: 18px; margin-top: 16px; padding: 12px 16px; border-radius: 10px; background: #f1f4f6; font-size: 18px; color: var(--ink); }
+  .plan b { font-size: 24px; }
+  .plan span { white-space: nowrap; }
+  .legend-row { display: flex; align-items: center; gap: 16px; }
+  .legend-row .legend { margin-top: 0; }
+  .tools { display: flex; gap: 10px; margin-left: auto; }
+  .arrow { align-self: center; color: var(--muted); margin-top: 30px; }
+  .arrow .icon { width: 34px; height: 34px; }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="1" data-state="idle" data-clock="14:01"></header>
+
+<main>
+  <section class="panel panel-pad">
+    <div class="sec">
+      <div class="label">Tube size</div>
+      <div class="seg">
+        <div class="opt on"><span class="radio"></span>15 mL</div>
+        <div class="opt"><span class="radio"></span>50 mL</div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="label">From</div>
+      <div class="opts">
+        <div class="opt on"><span class="radio"></span><span>Source 15 mL<span class="sub">24 tubes</span></span></div>
+        <div class="opt off"><span class="radio"></span><span>Spare 15 mL<span class="sub">Empty</span></span></div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="label">To</div>
+      <div class="seg">
+        <div class="opt on"><span class="radio"></span><span>Destination<span class="sub">24 free</span></span></div>
+        <div class="opt"><span class="radio"></span><span>Spare<span class="sub">24 free</span></span></div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="label">Tubes</div>
+      <div class="seg" id="mode">
+        <div class="opt" data-m="all"><span class="radio"></span>All tubes</div>
+        <div class="opt" data-m="choose"><span class="radio"></span>Choose slots</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel-pad">
+    <div class="racks" id="racks"></div>
+    <div class="legend-row" style="margin-top:12px"><div id="legend"></div></div>
+    <div class="plan" id="plan"></div>
+  </section>
+</main>
+
+<footer class="bar-bottom">
+  <button class="btn"><i data-i="refresh"></i>Clear</button>
+  <span class="spacer"></span>
+  <span class="hint">Nothing moves until you press Start.</span>
+  <button class="btn primary">Next: check racks<i data-i="play"></i></button>
+</footer>
+
+<script>
+  /* ?slots=choose shows the "Choose slots" variant. */
+  var choose = /slots=choose/.test(location.search);
+  var all = TT.slotNames("r15_src"), pick = choose ? ["A1","A2","A3","A4","A5","A6","B1","B2","B3","B4"] : all;
+  document.querySelector('#mode [data-m="' + (choose ? "choose" : "all") + '"]').classList.add("on");
+  var st = {}, dst = {};
+  all.forEach(function (n) { st[n] = pick.indexOf(n) >= 0 ? "sel" : "full"; });
+  pick.forEach(function (n) { dst[n] = "target"; });
+  document.getElementById("racks").innerHTML =
+    TT.rackHTML("r15_src", { slot: 52, gap: 6, states: st, title: "From: Source 15 mL", count: choose ? "Tap slots to choose" : "" }) +
+    '<span class="arrow">' + TT.icon("carry") + "</span>" +
+    TT.rackHTML("r15_dst", { slot: 32, gap: 6, states: dst, title: "To: Destination 15 mL" });
+  document.getElementById("legend").innerHTML = TT.legendHTML(["sel", "full", "target", "empty"]);
+  document.getElementById("plan").innerHTML =
+    '<span><b class="num">' + pick.length + '</b> tubes</span><span class="muted">·</span>' +
+    '<span>About <b class="num">' + TT.fmtTime(pick.length * 5.4) + "</b></span>" +
+    '<span class="muted">\u00b7</span><span>Same row and column, A1 first</span>';
+  if (choose) document.querySelector(".legend-row").insertAdjacentHTML("beforeend",
+    '<span class="tools"><button class="btn small">Select all</button><button class="btn small">Clear slots</button></span>');
+</script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+{
+  "clean": {
+    "planned": 1200,
+    "transfers": 1000,
+    "succeeded": 1000,
+    "success_ci95": [
+      0.9962,
+      1.0
+    ],
+    "false_stops": 0,
+    "false_stop_ci95": [
+      0.0,
+      0.0038
+    ],
+    "classes": {
+      "completed": 1000,
+      "flagged": 0,
+      "safe_stop": 0,
+      "silent_failure": 0,
+      "unsafe": 0,
+      "not_attempted": 0
+    },
+    "audit_seated_agrees": 1000,
+    "cycle_s": {
+      "mean": 6.691,
+      "p50": 6.75,
+      "p95": 6.922,
+      "max": 6.949
+    },
+    "memory_chain_ok": true,
+    "checks_would_act": 0
+  },
+  "faults": {
+    "missing": {
+      "planned": 0,
+      "cases": 0,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": null,
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 0
+    },
+    "slip_lift": {
+      "planned": 0,
+      "cases": 0,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": null,
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 0
+    },
+    "slip_carry": {
+      "planned": 0,
+      "cases": 0,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": null,
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 0
+    },
+    "blocked": {
+      "planned": 0,
+      "cases": 0,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": null,
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 0
+    },
+    "shifted": {
+      "planned": 0,
+      "cases": 0,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": null,
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 0
+    }
+  },
+  "errors": [],
+  "rack_offsets": {
+    "measurements": 600,
+    "error_mm": {
+      "mean": 0.22,
+      "p95": 0.41,
+      "max": 0.59
+    },
+    "corrections_applied": 561
+  },
+  "totals": {
+    "cases": 1000,
+    "silent_failures": 0,
+    "unsafe": 0,
+    "errors": 0
+  },
+  "batch": null,
+  "registered_run": true,
+  "wall_min_per_shard": [
+    null,
+    null,
+    null,
+    null
+  ]
+}

@@ -1,0 +1,7 @@
+  replay cryo2 blocked 0 (seed base 39900000): record matched, setup matched, 12.4 s; {'class': 'returned_reported', 'outcome': 'operator notified: destination c2_dst [4, 0] occupied, tube returned to its source slot, not transferred', 'seat_xy_err_mm': None}
+1/1 replays matched their records
+  cryo2_blocked: 666 frames (22.2 s), 487 distinct states to render; upright 0.558 deg; view {'robot_closest_to_image_edge_px': 113.8, 'at_state': 0, 'robot_closest_to_camera_m': 2.268, 'racks_in_use': ['c2_src', 'c2_dst', 'b100_src', 'b100_dst', 'b250_src', 'b250_dst'], 'racks_closest_to_image_edge_px': 114.8, 'states_with_a_rack_cut': 0, 'states_checked': 163, 'image': [1920, 1080]}
+  cryo2_blocked: ok 22.2 s video, 3.60 MB, 1939.2 s wall
+1/1 clips rendered, 1 usable, total 3.6 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

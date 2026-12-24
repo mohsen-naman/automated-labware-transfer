@@ -1,0 +1,12 @@
+[v2_missing]
+  replay V2 missing 1: matched, setup matched (6.0 s) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 missing 1: matched, setup matched (cached) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  frames: {'frames': 329, 'rendered_per_view': 209, 'views': {'closeup': [1920, 1080]}}
+    frame    0  FAILURE · tube missing from its slot  [fault set up before the job]
+    frame   73  RESPONSE · empty slot skipped  [response at 3.025 s (acted)]
+    frame  213  RECOVERED · empty slot skipped  [tube seated: release check passed, retract at 8.667 s]
+  on screen: 14 distinct strings, banned words: none; captions: none
+
+1/1 replays matched their records
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

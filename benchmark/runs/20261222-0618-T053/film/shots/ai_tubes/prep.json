@@ -1,0 +1,1454 @@
+{
+ "shot": "ai_tubes",
+ "kind": "ai",
+ "why": "the corner D455's view of the tube table with the AI agent v5's item labels (its report on that frame)",
+ "source": "T016-15",
+ "run": "benchmark/runs/20261208-1623-T016-15",
+ "job": 0,
+ "replay": {
+  "source": "T016-15",
+  "run": "benchmark/runs/20261208-1623-T016-15",
+  "job": 0,
+  "seed_base": 20261214,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "ok": true,
+ "sim_t": 0.001,
+ "state_index": 0,
+ "layout_mode": null,
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.0,
+  "ok": true
+ },
+ "state_sha256": "d45017a8230b532791b1263714fb1acffaf99c1add260210926524f1bbba8f0f",
+ "camera": "d455_corner",
+ "noise": "d455",
+ "noise_seed": 53000000,
+ "frames": 60,
+ "fps": 30,
+ "video_s": 2.0,
+ "speed": null,
+ "model_check": {
+  "body_parentid": true,
+  "body_mass": true,
+  "jnt_type": true,
+  "geom_type": true,
+  "geom_size": true,
+  "geom_pos": true,
+  "geom_quat": true,
+  "geom_bodyid": true,
+  "geom_rgba": true,
+  "geom_group": true,
+  "nq": true,
+  "nbody": true,
+  "d455_overhead": true,
+  "d455_corner": true
+ },
+ "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd",
+ "agent": {
+  "module": "supervisor/agent_id_v5.py",
+  "checkpoint": "agent_id_v5_model.pt",
+  "sha256": "fde76fc2b3aa983662b51fc5be7ba90281d2705e850ae417c55167f9d7721b76",
+  "timing_s": {
+   "ortho": 0.228,
+   "racks_marks": 0.857,
+   "proposals": 0.046,
+   "classify": 0.1,
+   "total": 1.231
+  },
+  "holders": [
+   {
+    "type": "rack15",
+    "centre": [
+     0.52,
+     -0.001
+    ],
+    "yaw": 0.00219,
+    "checked": true,
+    "orientation": "unread"
+   },
+   {
+    "type": "rack15",
+    "centre": [
+     0.4205,
+     0.35975
+    ],
+    "yaw": 0.0,
+    "checked": true,
+    "orientation": "unread"
+   },
+   {
+    "type": "rack50",
+    "centre": [
+     -0.50121,
+     -0.00118
+    ],
+    "yaw": 7e-05,
+    "checked": true,
+    "orientation": "unread"
+   },
+   {
+    "type": "rack50",
+    "centre": [
+     0.05125,
+     -0.50125
+    ],
+    "yaw": 0.0,
+    "checked": true,
+    "orientation": "unread"
+   },
+   {
+    "type": "rack15",
+    "centre": [
+     0.421,
+     -0.3605
+    ],
+    "yaw": 0.0,
+    "checked": true,
+    "orientation": "unread"
+   }
+  ],
+  "proposal_counts": {
+   "slot": 96,
+   "free": 2,
+   "hidden": 0
+  },
+  "notifications": [
+   "rack15 at (0.52, -0.00) m: orientation mark not read (mark not confirmed)",
+   "rack15 at (0.42, 0.36) m: orientation mark not read (mark not confirmed)",
+   "rack50 at (-0.50, -0.00) m: orientation mark not read (mark not confirmed)",
+   "rack50 at (0.05, -0.50) m: orientation mark not read (mark not confirmed)",
+   "rack15 at (0.42, -0.36) m: orientation mark not read (mark-height points at a side corner)"
+  ],
+  "unchecked_holders": []
+ },
+ "items_in_cell": 36,
+ "items": [
+  {
+   "item": "tube_r15_src_0_0",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 139,
+    "d455_corner": 130
+   }
+  },
+  {
+   "item": "tube_r15_src_0_1",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 140,
+    "d455_corner": 99
+   }
+  },
+  {
+   "item": "tube_r15_src_0_2",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 136,
+    "d455_corner": 104
+   }
+  },
+  {
+   "item": "tube_r15_src_0_3",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 131,
+    "d455_corner": 102
+   }
+  },
+  {
+   "item": "tube_r15_src_0_4",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 126,
+    "d455_corner": 98
+   }
+  },
+  {
+   "item": "tube_r15_src_0_5",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 123,
+    "d455_corner": 95
+   }
+  },
+  {
+   "item": "tube_r15_src_1_0",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 142,
+    "d455_corner": 126
+   }
+  },
+  {
+   "item": "tube_r15_src_1_1",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 143,
+    "d455_corner": 107
+   }
+  },
+  {
+   "item": "tube_r15_src_1_2",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 137,
+    "d455_corner": 108
+   }
+  },
+  {
+   "item": "tube_r15_src_1_3",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 136,
+    "d455_corner": 104
+   }
+  },
+  {
+   "item": "tube_r15_src_1_4",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 133,
+    "d455_corner": 105
+   }
+  },
+  {
+   "item": "tube_r15_src_1_5",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 127,
+    "d455_corner": 99
+   }
+  },
+  {
+   "item": "tube_r15_src_2_0",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 147,
+    "d455_corner": 122
+   }
+  },
+  {
+   "item": "tube_r15_src_2_1",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 146,
+    "d455_corner": 108
+   }
+  },
+  {
+   "item": "tube_r15_src_2_2",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 144,
+    "d455_corner": 114
+   }
+  },
+  {
+   "item": "tube_r15_src_2_3",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 143,
+    "d455_corner": 103
+   }
+  },
+  {
+   "item": "tube_r15_src_2_4",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 142,
+    "d455_corner": 108
+   }
+  },
+  {
+   "item": "tube_r15_src_2_5",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 131,
+    "d455_corner": 111
+   }
+  },
+  {
+   "item": "tube_r15_src_3_0",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 151,
+    "d455_corner": 128
+   }
+  },
+  {
+   "item": "tube_r15_src_3_1",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 144,
+    "d455_corner": 124
+   }
+  },
+  {
+   "item": "tube_r15_src_3_2",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 144,
+    "d455_corner": 122
+   }
+  },
+  {
+   "item": "tube_r15_src_3_3",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 143,
+    "d455_corner": 120
+   }
+  },
+  {
+   "item": "tube_r15_src_3_4",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 142,
+    "d455_corner": 121
+   }
+  },
+  {
+   "item": "tube_r15_src_3_5",
+   "holder": "r15_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 137,
+    "d455_corner": 119
+   }
+  },
+  {
+   "item": "tube_r50_src_0_0",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 295,
+    "d455_corner": 217
+   }
+  },
+  {
+   "item": "tube_r50_src_0_1",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 288,
+    "d455_corner": 198
+   }
+  },
+  {
+   "item": "tube_r50_src_0_2",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 285,
+    "d455_corner": 203
+   }
+  },
+  {
+   "item": "tube_r50_src_0_3",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 284,
+    "d455_corner": 190
+   }
+  },
+  {
+   "item": "tube_r50_src_1_0",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 291,
+    "d455_corner": 224
+   }
+  },
+  {
+   "item": "tube_r50_src_1_1",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 290,
+    "d455_corner": 213
+   }
+  },
+  {
+   "item": "tube_r50_src_1_2",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 283,
+    "d455_corner": 198
+   }
+  },
+  {
+   "item": "tube_r50_src_1_3",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 275,
+    "d455_corner": 200
+   }
+  },
+  {
+   "item": "tube_r50_src_2_0",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 298,
+    "d455_corner": 250
+   }
+  },
+  {
+   "item": "tube_r50_src_2_1",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 288,
+    "d455_corner": 245
+   }
+  },
+  {
+   "item": "tube_r50_src_2_2",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 291,
+    "d455_corner": 240
+   }
+  },
+  {
+   "item": "tube_r50_src_2_3",
+   "holder": "r50_src",
+   "labelled": true,
+   "visible_px": {
+    "d455_overhead": 286,
+    "d455_corner": 231
+   }
+  }
+ ],
+ "labels": [
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    0,
+    0
+   ],
+   "centre": [
+    0.0012,
+    -0.5762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    497.6,
+    432.6
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    0,
+    1
+   ],
+   "centre": [
+    0.0012,
+    -0.5262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    511.7,
+    422.9
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    0,
+    2
+   ],
+   "centre": [
+    0.0012,
+    -0.4762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    525.3,
+    413.5
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    0,
+    3
+   ],
+   "centre": [
+    0.0012,
+    -0.4262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    538.6,
+    404.3
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    1,
+    0
+   ],
+   "centre": [
+    0.0512,
+    -0.5762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    508.2,
+    442.5
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    1,
+    1
+   ],
+   "centre": [
+    0.0512,
+    -0.5262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    522.3,
+    432.6
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    1,
+    2
+   ],
+   "centre": [
+    0.0512,
+    -0.4762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    536.0,
+    422.9
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    1,
+    3
+   ],
+   "centre": [
+    0.0512,
+    -0.4262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    549.4,
+    413.5
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    2,
+    0
+   ],
+   "centre": [
+    0.1013,
+    -0.5762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    519.1,
+    452.8
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    2,
+    1
+   ],
+   "centre": [
+    0.1013,
+    -0.5262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    533.2,
+    442.5
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    2,
+    2
+   ],
+   "centre": [
+    0.1013,
+    -0.4762
+   ],
+   "top_m": 0.1195,
+   "px": [
+    547.0,
+    432.6
+   ]
+  },
+  {
+   "class": "tube50",
+   "text": "50 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 3,
+   "rack_type": "rack50",
+   "slot": [
+    2,
+    3
+   ],
+   "centre": [
+    0.1013,
+    -0.4262
+   ],
+   "top_m": 0.1195,
+   "px": [
+    560.4,
+    422.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    0
+   ],
+   "centre": [
+    0.367,
+    -0.4505
+   ],
+   "top_m": 0.1245,
+   "px": [
+    617.5,
+    481.8
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    1
+   ],
+   "centre": [
+    0.367,
+    -0.4145
+   ],
+   "top_m": 0.1245,
+   "px": [
+    627.1,
+    473.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    2
+   ],
+   "centre": [
+    0.367,
+    -0.3785
+   ],
+   "top_m": 0.1245,
+   "px": [
+    636.5,
+    466.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    3
+   ],
+   "centre": [
+    0.367,
+    -0.3425
+   ],
+   "top_m": 0.1245,
+   "px": [
+    645.8,
+    458.4
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    4
+   ],
+   "centre": [
+    0.367,
+    -0.3065
+   ],
+   "top_m": 0.1245,
+   "px": [
+    654.8,
+    450.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    0,
+    5
+   ],
+   "centre": [
+    0.367,
+    -0.2705
+   ],
+   "top_m": 0.1245,
+   "px": [
+    663.7,
+    443.5
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    0
+   ],
+   "centre": [
+    0.403,
+    -0.4505
+   ],
+   "top_m": 0.1245,
+   "px": [
+    626.8,
+    490.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    1
+   ],
+   "centre": [
+    0.403,
+    -0.4145
+   ],
+   "top_m": 0.1245,
+   "px": [
+    636.5,
+    481.8
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    2
+   ],
+   "centre": [
+    0.403,
+    -0.3785
+   ],
+   "top_m": 0.1245,
+   "px": [
+    645.9,
+    473.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    3
+   ],
+   "centre": [
+    0.403,
+    -0.3425
+   ],
+   "top_m": 0.1245,
+   "px": [
+    655.2,
+    466.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    4
+   ],
+   "centre": [
+    0.403,
+    -0.3065
+   ],
+   "top_m": 0.1245,
+   "px": [
+    664.2,
+    458.4
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    1,
+    5
+   ],
+   "centre": [
+    0.403,
+    -0.2705
+   ],
+   "top_m": 0.1245,
+   "px": [
+    673.1,
+    450.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    0
+   ],
+   "centre": [
+    0.439,
+    -0.4505
+   ],
+   "top_m": 0.1245,
+   "px": [
+    636.4,
+    498.3
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    1
+   ],
+   "centre": [
+    0.439,
+    -0.4145
+   ],
+   "top_m": 0.1245,
+   "px": [
+    646.0,
+    490.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    2
+   ],
+   "centre": [
+    0.439,
+    -0.3785
+   ],
+   "top_m": 0.1245,
+   "px": [
+    655.5,
+    481.8
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    3
+   ],
+   "centre": [
+    0.439,
+    -0.3425
+   ],
+   "top_m": 0.1245,
+   "px": [
+    664.7,
+    473.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    4
+   ],
+   "centre": [
+    0.439,
+    -0.3065
+   ],
+   "top_m": 0.1245,
+   "px": [
+    673.8,
+    466.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    2,
+    5
+   ],
+   "centre": [
+    0.439,
+    -0.2705
+   ],
+   "top_m": 0.1245,
+   "px": [
+    682.7,
+    458.4
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    0
+   ],
+   "centre": [
+    0.475,
+    -0.4505
+   ],
+   "top_m": 0.1245,
+   "px": [
+    646.2,
+    506.8
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    1
+   ],
+   "centre": [
+    0.475,
+    -0.4145
+   ],
+   "top_m": 0.1245,
+   "px": [
+    655.8,
+    498.3
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    2
+   ],
+   "centre": [
+    0.475,
+    -0.3785
+   ],
+   "top_m": 0.1245,
+   "px": [
+    665.2,
+    490.0
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    3
+   ],
+   "centre": [
+    0.475,
+    -0.3425
+   ],
+   "top_m": 0.1245,
+   "px": [
+    674.5,
+    481.8
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    4
+   ],
+   "centre": [
+    0.475,
+    -0.3065
+   ],
+   "top_m": 0.1245,
+   "px": [
+    683.5,
+    473.9
+   ]
+  },
+  {
+   "class": "tube15",
+   "text": "15 mL tube",
+   "conf": 1.0,
+   "kind": "slot",
+   "rack": 4,
+   "rack_type": "rack15",
+   "slot": [
+    3,
+    5
+   ],
+   "centre": [
+    0.475,
+    -0.2705
+   ],
+   "top_m": 0.1245,
+   "px": [
+    692.4,
+    466.0
+   ]
+  }
+ ],
+ "not_labelled": [],
+ "label_truth": [
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_0_0",
+   "item_type": "50ml",
+   "dist_mm": 0.8
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_0_1",
+   "item_type": "50ml",
+   "dist_mm": 1.2
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_0_2",
+   "item_type": "50ml",
+   "dist_mm": 1.3
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_0_3",
+   "item_type": "50ml",
+   "dist_mm": 1.0
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_1_0",
+   "item_type": "50ml",
+   "dist_mm": 1.2
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_1_1",
+   "item_type": "50ml",
+   "dist_mm": 0.9
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_1_2",
+   "item_type": "50ml",
+   "dist_mm": 1.6
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_1_3",
+   "item_type": "50ml",
+   "dist_mm": 1.4
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_2_0",
+   "item_type": "50ml",
+   "dist_mm": 0.4
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_2_1",
+   "item_type": "50ml",
+   "dist_mm": 0.9
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_2_2",
+   "item_type": "50ml",
+   "dist_mm": 1.6
+  },
+  {
+   "text": "50 mL tube",
+   "nearest_item": "tube_r50_src_2_3",
+   "item_type": "50ml",
+   "dist_mm": 0.1
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_0",
+   "item_type": "15ml",
+   "dist_mm": 2.6
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_1",
+   "item_type": "15ml",
+   "dist_mm": 1.7
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_2",
+   "item_type": "15ml",
+   "dist_mm": 2.0
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_3",
+   "item_type": "15ml",
+   "dist_mm": 2.3
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_4",
+   "item_type": "15ml",
+   "dist_mm": 2.1
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_0_5",
+   "item_type": "15ml",
+   "dist_mm": 2.0
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_0",
+   "item_type": "15ml",
+   "dist_mm": 2.4
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_1",
+   "item_type": "15ml",
+   "dist_mm": 0.4
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_2",
+   "item_type": "15ml",
+   "dist_mm": 2.0
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_3",
+   "item_type": "15ml",
+   "dist_mm": 1.5
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_4",
+   "item_type": "15ml",
+   "dist_mm": 1.7
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_1_5",
+   "item_type": "15ml",
+   "dist_mm": 2.3
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_0",
+   "item_type": "15ml",
+   "dist_mm": 1.4
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_1",
+   "item_type": "15ml",
+   "dist_mm": 1.3
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_2",
+   "item_type": "15ml",
+   "dist_mm": 1.7
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_3",
+   "item_type": "15ml",
+   "dist_mm": 1.7
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_4",
+   "item_type": "15ml",
+   "dist_mm": 0.6
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_2_5",
+   "item_type": "15ml",
+   "dist_mm": 2.6
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_0",
+   "item_type": "15ml",
+   "dist_mm": 1.6
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_1",
+   "item_type": "15ml",
+   "dist_mm": 2.2
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_2",
+   "item_type": "15ml",
+   "dist_mm": 1.5
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_3",
+   "item_type": "15ml",
+   "dist_mm": 2.1
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_4",
+   "item_type": "15ml",
+   "dist_mm": 1.4
+  },
+  {
+   "text": "15 mL tube",
+   "nearest_item": "tube_r15_src_3_5",
+   "item_type": "15ml",
+   "dist_mm": 2.3
+  }
+ ],
+ "on_screen": [
+  "15 mL tube",
+  "50 mL tube"
+ ]
+}

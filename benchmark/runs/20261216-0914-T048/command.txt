@@ -1,0 +1,14 @@
+#!/bin/zsh
+# T048: three layout stills, one after the other
+set -o pipefail
+M=".worktrees/coord-b"; R=".worktrees/coord-b/benchmark/runs/20261216-0914-T048"; cd "$M"
+echo "== step 1 tube $(date)"
+nice -n 10 .venv/bin/python tools/t040_layout_stills.py "$R" tube_layout --run "$M/benchmark/runs/20261215-1147-T039j/clean_tube50" --job 3 2>&1 | tee "$R/tube_log.txt"
+echo "== step 1 exit $? $(date)"
+echo "== step 2 cryo $(date)"
+nice -n 10 .venv/bin/python tools/t040_layout_stills.py "$R" cryo_layout --run "$M/benchmark/runs/20261215-2215-T039k/clean_random" --job 2 2>&1 | tee "$R/cryo_log.txt"
+echo "== step 2 exit $? $(date)"
+echo "== step 3 bottle $(date)"
+C=/tmp/T048_code_1ce5e08; rm -rf "$C"; mkdir -p "$C" && git archive 1ce5e08 | tar -x -C "$C" && cp tools/t040_*.py "$C/tools/"
+(cd "$C" && nice -n 10 "$M/.venv/bin/python" tools/t040_layout_stills.py "$R" bottle_layout --run "$M/benchmark/runs/20261214-1552-T039h/clean_bottle250" --job 0) 2>&1 | tee "$R/bottle_log.txt"
+echo "== step 3 exit $? $(date)"

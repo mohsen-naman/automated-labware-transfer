@@ -1,0 +1,8 @@
+# T039b-C, run from .worktrees/coord on coord/T039b-clean (from main 5dc8528)
+git switch -c coord/T039b-clean main
+RUN=benchmark/runs/20261211-0608-T039b-clean
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; uptime; } > "$RUN/env.txt" 2>&1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+for I in cryo2 bottle100 bottle250; do .venv/bin/python tools/t034_check.py "$RUN/clean_$I" --items $I --transfers 1000 --seed-base 39300000 > "$RUN/clean_$I.log" 2>&1 & done; wait
+for I in cryo2 bottle100 bottle250; do echo "== $I"; tail -40 "$RUN/clean_$I.log"; done
+# report tables: ../../../.venv/bin/python report_stats.py > report_stats.txt (run from the run directory; script copied unchanged from the T039-C run)

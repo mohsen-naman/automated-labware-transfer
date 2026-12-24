@@ -1,0 +1,22 @@
+# T053 official film render. Run with: caffeinate -i bash command.txt   (from the repository root of the worktree)
+# Commands of docs/T053-film.md section 10.1; the run directory is absolute because two steps change folder.
+# Added around them: stop at the first failure, logs, start/end times, caffeinate (no idle sleep).
+set -e -o pipefail
+cd .worktrees/coord-b
+R=.worktrees/coord-b/benchmark/runs/20261222-0618-T053; OUT=$R/film; M=$PWD
+trap 'echo "exit $? at $(date "+%F %T")" >> $R/times.log' EXIT
+echo "start $(date '+%F %T')" >> $R/times.log
+{
+for c in 14401e4 17d5a56; do C=$OUT/../code_$c; mkdir -p $C; git archive $c | tar -x -C $C
+  cp tools/t040_*.py tools/t053_*.py $C/tools/; echo $c > $C/CODE_COMMIT; done
+for s in T016-15 T016-50; do nice -n 10 .venv/bin/python tools/t053_film.py prepare $OUT source=$s; done
+nice -n 10 .venv/bin/python tools/t053_film.py ai-state $OUT ai_tubes
+nice -n 10 .venv/bin/python tools/t053_film.py ai $OUT ai_tubes
+(cd $OUT/../code_17d5a56 && for s in T039d-bottle250 T039d-bottle100; do
+  T053_RUNS_ROOT=$M nice -n 10 $M/.venv/bin/python tools/t053_film.py prepare $OUT source=$s; done)
+(cd $OUT/../code_14401e4 && T053_RUNS_ROOT=$M nice -n 10 $M/.venv/bin/python tools/t053_film.py prepare $OUT source=T039f-cryo2)
+} > $R/prepare.log 2>&1
+echo "prepared $(date '+%F %T')" >> $R/times.log
+nice -n 10 .venv/bin/python -u tools/t053_film.py render $OUT film > $R/render.log 2>&1
+echo "rendered $(date '+%F %T')" >> $R/times.log
+nice -n 10 .venv/bin/python tools/t053_film.py cut $OUT cell_film --shots film --bitrate 2400 --stills $OUT/stills > $R/cut.log 2>&1

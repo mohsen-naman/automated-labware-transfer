@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>System and simulation architecture</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; color: #222; }
+  .page { page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  h1 { font-size: 22pt; margin: 0 0 2mm; font-weight: 700; }
+  h2 { font-size: 12pt; margin: 4mm 0 1mm; font-weight: 700; }
+  .sub { font-size: 11pt; color: #555; margin: 0 0 3mm; }
+  svg.sys { height: 150mm; width: auto; max-width: 100%; display: block; margin: 3mm auto 0; }
+  svg.loop { height: 44mm; width: auto; max-width: 100%; display: block; margin: 0 auto 3mm; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.8pt; line-height: 1.35; }
+  th, td { text-align: left; vertical-align: top; padding: 1.7mm 3mm; border-bottom: 0.3mm solid #d6d6d2; }
+  thead th { font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.06em; color: #666; border-bottom: 0.5mm solid #888; }
+  tbody th { width: 30mm; font-weight: 600; }
+  .foot { font-size: 8.5pt; color: #777; margin-top: 3mm; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <h1>System architecture</h1>
+  <p class="sub">Pick-and-place of capped Falcon tubes between racks.</p>
+  <svg class="sys" viewBox="0 0 1130 510" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="System architecture of the tube pick-and-place robot"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a4a46"/></marker>
+      <style>
+        .t { font: 700 14.5px -apple-system, Helvetica, Arial, sans-serif; fill: #1f1f1d; text-anchor: middle; }
+        .l { font: 12px -apple-system, Helvetica, Arial, sans-serif; fill: #3a3a37; text-anchor: middle; }
+        .lab { font: italic 11.5px -apple-system, Helvetica, Arial, sans-serif; fill: #55554f; }
+        .box { fill: #ffffff; stroke: #8f8f8a; stroke-width: 1.3; }
+        .hbox { fill: #ecece8; stroke: #6f6f6a; stroke-width: 1.5; }
+        .obox { fill: #fbf3df; stroke: #b59a5a; stroke-width: 1.3; }
+        .solid { stroke: #4a4a46; stroke-width: 1.7; fill: none; }
+      </style></defs>
+    <rect x="60" y="20" width="150" height="110" rx="9" class="box"/>
+    <text x="135.0" y="59.0" class="t">Cell plan</text>
+    <text x="135.0" y="81.0" class="l">Rack positions,</text>
+    <text x="135.0" y="99.0" class="l">slots, job list</text>
+    <rect x="232" y="20" width="150" height="110" rx="9" class="box"/>
+    <text x="307.0" y="50.0" class="t">Task controller</text>
+    <text x="307.0" y="72.0" class="l">pick · lift · carry</text>
+    <text x="307.0" y="90.0" class="l">lower · release</text>
+    <text x="307.0" y="108.0" class="l">next tube</text>
+    <rect x="404" y="20" width="150" height="110" rx="9" class="box"/>
+    <text x="479.0" y="59.0" class="t">Motion planner</text>
+    <text x="479.0" y="81.0" class="l">Paths, inverse</text>
+    <text x="479.0" y="99.0" class="l">kinematics</text>
+    <rect x="576" y="20" width="150" height="110" rx="9" class="box"/>
+    <text x="651.0" y="50.0" class="t">Arm control</text>
+    <text x="651.0" y="72.0" class="l">Joint position servo,</text>
+    <text x="651.0" y="90.0" class="l">gravity compensation,</text>
+    <text x="651.0" y="108.0" class="l">gripper open / close</text>
+    <rect x="748" y="20" width="150" height="110" rx="9" class="hbox"/>
+    <text x="823.0" y="50.0" class="t">Robot</text>
+    <text x="823.0" y="72.0" class="l">UR5e arm,</text>
+    <text x="823.0" y="90.0" class="l">Robotiq 2F-85</text>
+    <text x="823.0" y="108.0" class="l">gripper</text>
+    <rect x="920" y="20" width="150" height="110" rx="9" class="hbox"/>
+    <text x="995.0" y="50.0" class="t">Racks and tubes</text>
+    <text x="995.0" y="72.0" class="l">Six racks,</text>
+    <text x="995.0" y="90.0" class="l">15 and 50 mL</text>
+    <text x="995.0" y="108.0" class="l">Falcon tubes</text>
+    <rect x="60" y="200" width="322" height="110" rx="9" class="box"/>
+    <text x="221.0" y="239.0" class="t">Guard</text>
+    <text x="221.0" y="261.0" class="l">Lets the task controller continue</text>
+    <text x="221.0" y="279.0" class="l">only on an allowed state</text>
+    <rect x="404" y="200" width="150" height="110" rx="9" class="box"/>
+    <text x="479.0" y="221.0" class="t">Recovery</text>
+    <text x="479.0" y="243.0" class="l">skip · spare slot</text>
+    <text x="479.0" y="261.0" class="l">correct · regrasp</text>
+    <text x="479.0" y="279.0" class="l">slow down · re-seat</text>
+    <text x="479.0" y="297.0" class="l">call the operator</text>
+    <rect x="576" y="200" width="150" height="110" rx="9" class="obox"/>
+    <text x="651.0" y="230.0" class="t">Operator</text>
+    <text x="651.0" y="252.0" class="l">Called when the</text>
+    <text x="651.0" y="270.0" class="l">cell cannot recover</text>
+    <text x="651.0" y="288.0" class="l">safely</text>
+    <rect x="748" y="200" width="150" height="110" rx="9" class="box"/>
+    <text x="823.0" y="230.0" class="t">Robot signals</text>
+    <text x="823.0" y="252.0" class="l">Finger gap,</text>
+    <text x="823.0" y="270.0" class="l">gripper force,</text>
+    <text x="823.0" y="288.0" class="l">joint efforts</text>
+    <rect x="920" y="200" width="150" height="110" rx="9" class="box"/>
+    <text x="995.0" y="221.0" class="t">Vision</text>
+    <text x="995.0" y="243.0" class="l">Overhead depth camera:</text>
+    <text x="995.0" y="261.0" class="l">slot full or empty,</text>
+    <text x="995.0" y="279.0" class="l">cap position,</text>
+    <text x="995.0" y="297.0" class="l">rack offset</text>
+    <rect x="60" y="380" width="322" height="110" rx="9" class="box"/>
+    <text x="221.0" y="419.0" class="t">Memory</text>
+    <text x="221.0" y="441.0" class="l">Every check recorded,</text>
+    <text x="221.0" y="459.0" class="l">each record linked to the one before</text>
+    <rect x="404" y="380" width="150" height="110" rx="9" class="box"/>
+    <text x="479.0" y="410.0" class="t">Evidence fusion</text>
+    <text x="479.0" y="432.0" class="l">Physical evidence first;</text>
+    <text x="479.0" y="450.0" class="l">the camera can stop</text>
+    <text x="479.0" y="468.0" class="l">a step, never approve one</text>
+    <rect x="576" y="380" width="494" height="110" rx="9" class="box"/>
+    <text x="823.0" y="419.0" class="t">Eight checks</text>
+    <text x="823.0" y="441.0" class="l">source · grasp · hold · destination</text>
+    <text x="823.0" y="459.0" class="l">lower · release · seated · gripper force</text>
+    <path d="M210 75.0H228" class="solid" marker-end="url(#a)"/>
+    <path d="M382 75.0H400" class="solid" marker-end="url(#a)"/>
+    <path d="M554 75.0H572" class="solid" marker-end="url(#a)"/>
+    <path d="M726 75.0H744" class="solid" marker-end="url(#a)"/>
+    <path d="M898 75.0H916" class="solid" marker-end="url(#a)"/>
+    <text x="737.0" y="13" class="lab" text-anchor="middle">commands</text>
+    <path d="M823 130V196" class="solid" marker-end="url(#a)"/>
+    <path d="M995 130V196" class="solid" marker-end="url(#a)"/>
+    <text x="1003" y="169.0" class="lab" text-anchor="start">camera view</text>
+    <path d="M823 310V376" class="solid" marker-end="url(#a)"/>
+    <path d="M995 310V376" class="solid" marker-end="url(#a)"/>
+    <path d="M576 435.0H558" class="solid" marker-end="url(#a)"/>
+    <path d="M404 435.0H386" class="solid" marker-end="url(#a)"/>
+    <path d="M220 380V314" class="solid" marker-end="url(#a)"/>
+    <path d="M382 255.0H400" class="solid" marker-end="url(#a)"/>
+    <path d="M554 255.0H572" class="solid" marker-end="url(#a)"/>
+    <path d="M262 200V134" class="solid" marker-end="url(#a)"/>
+    <text x="254" y="169.0" class="lab" text-anchor="end">continue / halt</text>
+    <path d="M424 200V173.0H347V134" class="solid" marker-end="url(#a)"/>
+    <text x="354" y="163.0" class="lab" text-anchor="start">skip · spare slot</text>
+    <path d="M509 200V134" class="solid" marker-end="url(#a)"/>
+    <text x="517" y="155.0" class="lab" text-anchor="start">corrections</text>
+  </svg>
+</section>
+
+<section class="page">
+  <h1>Simulation architecture</h1>
+  <p class="sub">Everything here is simulation. The robot system runs inside a physics simulation; the test draws each case and scores it.</p>
+  <h2>The simulation loop</h2>
+  <svg class="loop" viewBox="0 0 1130 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simulation loop"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a4a46"/></marker>
+      <style>
+        .t { font: 700 14.5px -apple-system, Helvetica, Arial, sans-serif; fill: #1f1f1d; text-anchor: middle; }
+        .l { font: 12px -apple-system, Helvetica, Arial, sans-serif; fill: #3a3a37; text-anchor: middle; }
+        .lab { font: italic 11.5px -apple-system, Helvetica, Arial, sans-serif; fill: #55554f; }
+        .box { fill: #ffffff; stroke: #8f8f8a; stroke-width: 1.3; }
+        .hbox { fill: #ecece8; stroke: #6f6f6a; stroke-width: 1.5; }
+        .obox { fill: #fbf3df; stroke: #b59a5a; stroke-width: 1.3; }
+        .solid { stroke: #4a4a46; stroke-width: 1.7; fill: none; }
+      </style></defs>
+    <rect x="40" y="20" width="230" height="120" rx="9" class="box"/>
+    <text x="155.0" y="55.0" class="t">Test cases</text>
+    <text x="155.0" y="77.0" class="l">Each case drawn at random:</text>
+    <text x="155.0" y="95.0" class="l">rack placement, tube play,</text>
+    <text x="155.0" y="113.0" class="l">fill, friction; injected failures</text>
+    <rect x="320" y="20" width="270" height="120" rx="9" class="hbox"/>
+    <text x="455.0" y="55.0" class="t">MuJoCo physics</text>
+    <text x="455.0" y="77.0" class="l">The true state of the robot,</text>
+    <text x="455.0" y="95.0" class="l">racks and tubes,</text>
+    <text x="455.0" y="113.0" class="l">stepped every 1 ms</text>
+    <rect x="690" y="20" width="230" height="120" rx="9" class="box"/>
+    <text x="805.0" y="55.0" class="t">Robot system</text>
+    <text x="805.0" y="77.0" class="l">The system on page 1:</text>
+    <text x="805.0" y="95.0" class="l">it sees only its own sensors</text>
+    <text x="805.0" y="113.0" class="l">and sends commands</text>
+    <rect x="960" y="20" width="130" height="120" rx="9" class="obox"/>
+    <text x="1025.0" y="55.0" class="t">Scoring</text>
+    <text x="1025.0" y="77.0" class="l">Placement error,</text>
+    <text x="1025.0" y="95.0" class="l">seated, neighbours,</text>
+    <text x="1025.0" y="113.0" class="l">robot contact</text>
+    <path d="M270 80H316" class="solid" marker-end="url(#a)"/>
+    <path d="M590 62H686" class="solid" marker-end="url(#a)"/>
+    <text x="640" y="54" class="lab" text-anchor="middle">sensor readings</text>
+    <path d="M690 98H594" class="solid" marker-end="url(#a)"/>
+    <text x="640" y="116" class="lab" text-anchor="middle">commands</text>
+    <path d="M455 140V170H1025V144" class="solid" marker-end="url(#a)"/>
+    <text x="752" y="186" class="lab" text-anchor="middle">true positions go only to scoring, never to the robot system</text>
+  </svg>
+  <h2>Components of the test: robot, gripper, tubes, racks, simulator</h2>
+  <table>
+    <thead><tr><th scope="col">Part</th><th scope="col">In the model</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Robot</th><td>Universal Robots UR5e, six joints, 850&nbsp;mm reach (UR datasheet). Base at the centre of the table. MuJoCo Menagerie model, unmodified.</td></tr>
+      <tr><th scope="row">Gripper</th><td>Robotiq 2F-85 parallel gripper with 8&nbsp;mm pads, closing on the tube cap. MuJoCo Menagerie model, unmodified.</td></tr>
+      <tr><th scope="row">15&nbsp;mL tube</th><td>17&nbsp;mm diameter, 120&nbsp;mm long (Corning). Cap 21&nbsp;mm across, 13&nbsp;mm high. Empty tube and cap 7&nbsp;g.</td></tr>
+      <tr><th scope="row">50&nbsp;mL tube</th><td>30&nbsp;mm diameter, 115&nbsp;mm long (Corning). Cap 34&nbsp;mm across, 15&nbsp;mm high. Empty tube and cap 13&nbsp;g.</td></tr>
+      <tr><th scope="row">Fill levels</th><td>Empty, half and full, assigned to slots in that repeating order. The liquid is modelled as water, 1&nbsp;g per mL.</td></tr>
+      <tr><th scope="row">Racks</th><td>Six racks on the table: for each tube size a source, a destination and a spare rack. 15&nbsp;mL racks hold 4&nbsp;×&nbsp;6 tubes at 36&nbsp;mm pitch; 50&nbsp;mL racks hold 3&nbsp;×&nbsp;4 tubes at 50&nbsp;mm pitch. The pitch was sized for the gripper pads. The gripper closes along the rack diagonal, where neighbouring caps are √2 times the pitch apart, so the finger linkage clears them.</td></tr>
+      <tr><th scope="row">Starting load</th><td>The two source racks are full, 36 tubes in total; the other four racks are empty.</td></tr>
+      <tr><th scope="row">Simulator</th><td>MuJoCo 3.8.1 on CPU, 1&nbsp;ms timestep.</td></tr>
+    </tbody>
+  </table>
+  <p class="foot">Simulation study, December 2026.</p>
+</section>
+
+</body>
+</html>

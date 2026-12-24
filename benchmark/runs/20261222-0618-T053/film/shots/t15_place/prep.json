@@ -1,0 +1,149 @@
+{
+ "shot": "t15_place",
+ "ok": true,
+ "why": "bench level, rack focus from the tube in the gripper to the slot as it is seated",
+ "source": "T016-15",
+ "run": "benchmark/runs/20261208-1623-T016-15",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 44,
+ "fps": 30,
+ "video_s": 1.467,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 2,
+ "item": "t15",
+ "sim_window_s": [
+  16.7357,
+  18.169
+ ],
+ "start": [
+  "phase",
+  2,
+  "place_approach",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.58,
+     "az_out": 20,
+     "el": 6,
+     "fovy": 28,
+     "fmix": 1.0,
+     "tmix": 0.55
+    }
+   ],
+   [
+    0.7,
+    {
+     "dist": 0.5,
+     "az_out": 26,
+     "el": 6,
+     "fovy": 28,
+     "fmix": 1.0,
+     "tmix": 0.25
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.46,
+     "az_out": 30,
+     "el": 7,
+     "fovy": 28,
+     "fmix": 0.0,
+     "tmix": 0.1
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "2",
+   "end",
+   "-0.02"
+  ],
+  "target2": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   0.5631,
+   0.6661,
+   0.2487
+  ],
+  "last_pos": [
+   0.4864,
+   0.5374,
+   0.1568
+  ],
+  "first_dir": [
+   0.0184,
+   -0.9944,
+   -0.1045
+  ],
+  "last_dir": [
+   0.1904,
+   -0.9741,
+   -0.1219
+  ],
+  "lowest_z": 0.1568,
+  "focus_m": [
+   0.46,
+   0.5779
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.073,
+  "at": [
+   0,
+   "tube_r15_src_3_5"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-15",
+  "run": "benchmark/runs/20261208-1623-T016-15",
+  "job": 0,
+  "seed_base": 20261214,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "00bf1945079dec617a10cad01d45ce52f0eff1d70a5e5ac23beaff80e07c7c46"
+}

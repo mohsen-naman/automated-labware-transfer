@@ -1,0 +1,10 @@
+[ok] setup (0.28 s)
+[ok] gripper_calibration (1.7 s)
+[ok] open_grip (0.94 s)
+[ok] planned_reach (2.71 s)
+[ok] grasp_15ml_full (4.82 s)
+[ok] grasp_15ml_empty (4.69 s)
+[ok] grasp_50ml_full (4.74 s)
+[ok] grasp_50ml_empty (4.71 s)
+
+8/8 checks ran; planned slots: 108/108; grasp tests passed: 4/4 (strict: 4/4)

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Report (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 12px; padding-bottom: 16px; }
+  .jobline { display: flex; align-items: center; gap: 14px; font-size: 17px; color: var(--ink); }
+  .jobline b { font-size: 21px; }
+  .jobline .sep { color: var(--line); }
+  .lower { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 14px; min-height: 0; }
+  .scroll { overflow: hidden; min-height: 0; position: relative; }
+  .scroll.nofade::after { display: none; }
+  table.tubes td.r { white-space: nowrap; }
+  .scroll::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: linear-gradient(transparent, #fff); }
+  .tablehead { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--line-soft); }
+  .tablehead .label { margin: 0; }
+  .filter { margin-left: auto; display: flex; gap: 6px; }
+  .filter .opt { min-height: 48px; font-size: 16px; padding: 4px 14px; }
+  .msgs { list-style: none; margin: 0; padding: 0; }
+  .msgs li { display: grid; grid-template-columns: 70px 1fr; gap: 4px 10px; padding: 10px 2px; border-bottom: 1px solid var(--line-soft); font-size: 16px; }
+  .msgs li:last-child { border-bottom: 0; }
+  .msgs .t { color: var(--muted); }
+  .msgs .ttl { color: var(--ink); font-weight: 700; }
+  .msgs .ans { grid-column: 2; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="4" data-state="done" data-clock="14:06"></header>
+
+<main>
+  <div class="jobline" id="jobline"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="lower">
+    <section class="panel" style="display:flex;flex-direction:column;min-height:0">
+      <div class="tablehead"><span class="label">Each tube</span>
+        <div class="filter"><span class="opt on"><span class="radio"></span>All 24</span><span class="opt"><span class="radio"></span>Messages only (4)</span></div>
+      </div>
+      <div class="scroll" id="scroll"><table class="tubes" id="tubes"></table></div>
+    </section>
+    <section class="panel" style="display:flex;flex-direction:column;min-height:0">
+      <div class="tablehead"><span class="label">Messages</span></div>
+      <div style="padding:0 14px;overflow:hidden"><ul class="msgs" id="msgs"></ul></div>
+    </section>
+  </div>
+</main>
+
+<footer class="bar-bottom">
+  <a class="btn" href="07-report-print.html" style="text-decoration:none"><i data-i="print"></i>Print report</a>
+  <button class="btn" onclick="TT.downloadCSV()"><i data-i="download"></i>Download spreadsheet</button>
+  <span class="spacer"></span>
+  <span class="hint">Saved as J-20261210-007</span>
+  <button class="btn primary"><i data-i="plus"></i>New job</button>
+</footer>
+
+<script>
+  var S = TT.summary();
+  document.getElementById("jobline").innerHTML =
+    "<b>Job done</b><span class=sep>|</span><span>" + TT.job.job_id + "</span><span class=sep>|</span><span>15 mL · Source 15 mL → Destination 15 mL</span>" +
+    '<span class=sep>|</span><span class="num">14:02:50 to ' + TT.wall(S.cell_time_s) + "</span>";
+  var notMoved = TT.tubes.filter(function (t) { return t.result !== "moved"; }).map(function (t) { return t.from; });
+  var stopTubes = TT.messages.filter(function (m) { return m.level === "stop"; }).map(function (m) { return m.tube; });
+  var noticeTubes = TT.messages.filter(function (m) { return m.level === "notice"; }).map(function (m) { return m.tube; });
+  document.getElementById("tiles").innerHTML =
+    '<div class="tile t-done"><div class="cap">' + TT.icon("checkCircle") + 'Moved</div><div class="big num">' + S.moved + "<small> of " + S.planned + '</small></div><div class="sub">Placed and checked seated</div></div>' +
+    '<div class="tile"><div class="cap">' + TT.icon("dash") + 'Not moved</div><div class="big num">' + S.not_moved + '</div><div class="sub">B3 put back in its slot \u00b7 D6 was empty</div></div>' +
+    '<div class="tile t-notice"><div class="cap">' + TT.icon("noticeLine") + 'Notices</div><div class="big num">' + S.notices + '</div><div class="sub">' + noticeTubes.join(", ") + " · handled by the robot</div></div>" +
+    '<div class="tile t-stop"><div class="cap">' + TT.icon("stopLine") + 'Stops</div><div class="big num">' + S.stops + '</div><div class="sub">' + stopTubes.join(", ") + " · fixed, then Continue</div></div>" +
+    '<div class="tile"><div class="cap">' + TT.icon("run") + 'Time</div><div class="big num" style="font-size:28px;padding:3px 0">' + TT.fmtTime(S.cell_time_s) +
+    '</div><div class="sub">Robot working. Waited for you: ' + TT.fmtTime(S.paused_s) + "</div></div>";
+
+  var lvl = {}; TT.messages.forEach(function (m) { lvl[m.tube] = m.level; });
+  var only = /filter=messages/.test(location.search);
+  if (only) document.getElementById("scroll").classList.add("nofade");
+  if (only) { var f = document.querySelectorAll(".filter .opt"); f[0].classList.remove("on"); f[1].classList.add("on"); }
+  var rows = "<thead><tr><th>#</th><th>From</th><th>To</th><th>Result</th><th class=r>Time</th><th>Notes</th></tr></thead><tbody>";
+  TT.tubes.forEach(function (t) {
+    if (only && !lvl[t.from]) return;
+    var res = t.result === "moved" ? '<span class="tag moved">' + TT.icon("check") + "Moved</span>" : '<span class="tag notice">' + TT.icon("dash") + "Not moved</span>";
+    var cls = lvl[t.from] === "stop" ? "flag-stop" : (lvl[t.from] === "notice" ? "flag" : "");
+    var mark = lvl[t.from] === "stop" ? '<span class="tag stop">' + TT.icon("stopLine") + "Stop</span> " :
+               lvl[t.from] === "notice" ? '<span class="tag notice">' + TT.icon("noticeLine") + "Notice</span> " :
+               lvl[t.from] === "info" ? '<span class="tag info">' + TT.icon("info") + "Info</span> " : "";
+    rows += '<tr class="' + cls + '"><td class="num">' + t.line + "</td><td>" + t.from + "</td><td>" + (t.result === "moved" ? t.to : "–") + "</td><td>" + res +
+            '</td><td class="r num">' + t.cell_time_s.toFixed(1) + " s</td><td>" + mark + (TT.notes[t.from] || "") + "</td></tr>";
+  });
+  document.getElementById("tubes").innerHTML = rows + "</tbody>";
+
+  document.getElementById("msgs").innerHTML = TT.messages.map(function (m) {
+    var tag = { notice: ["notice", "noticeLine", "Notice"], stop: ["stop", "stopLine", "Stop"], info: ["info", "info", "Info"] }[m.level];
+    var ans = m.level === "stop" ? "Continue at " + m.answered_wall.slice(0, 5) + " · waited " + TT.fmtTime(m.paused_s) :
+              m.level === "notice" ? "Seen by the operator" : "No action needed";
+    return '<li><span class="t num">' + m.wall.slice(0, 5) + '</span><span><span class="tag ' + tag[0] + '">' + TT.icon(tag[1]) + tag[2] + '</span> <span class="ttl">' + m.title +
+           '</span></span><span class="ans">' + ans + "</span></li>";
+  }).join("");
+</script>
+</body>
+</html>

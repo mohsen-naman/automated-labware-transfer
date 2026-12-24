@@ -1,0 +1,65 @@
+{
+ "task": "T038",
+ "run": "benchmark/runs/20261211-1339-T039c",
+ "studies": {
+  "V2-15": {
+   "record_dir": "benchmark/runs/20261209-2040-T023-V2-15",
+   "record_cases_sha256": "8e38efe1e44aebd8d18771dbadb8b4c5792b33feb44931ca28d1600169951300",
+   "cases_record": 100,
+   "cases_new": 100,
+   "identical": true,
+   "differences": [],
+   "n_differences": 0,
+   "cell_xml": {
+    "shard0": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    },
+    "shard1": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    },
+    "shard2": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    }
+   }
+  },
+  "V2-50": {
+   "record_dir": "benchmark/runs/20261209-2040-T023-V2-50",
+   "record_cases_sha256": "d5128f343e9be37af2354400b70c75cc9422118181f3e00e62323b3f5335c966",
+   "cases_record": 100,
+   "cases_new": 100,
+   "identical": true,
+   "differences": [],
+   "n_differences": 0,
+   "cell_xml": {
+    "shard0": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    },
+    "shard1": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    },
+    "shard2": {
+     "record": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "new": "512f083b9f533d1da1bd877032cb860ef46593c1e33837baa113868eeda61319",
+     "equal": true
+    }
+   }
+  }
+ },
+ "criteria": {
+  "G1 V2-15 identical": true,
+  "G2 V2-50 identical": true,
+  "G3 cell unchanged": true,
+  "G4 replays": true
+ },
+ "all_pass": true
+}

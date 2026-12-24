@@ -1,0 +1,15 @@
+{
+ "clip": "bottle250_moved",
+ "file": "bottle250_moved.mp4",
+ "sha256": "c48dddf24b08b874ca559ef72a3e8ead54f4c71897f477c0183dd5cbd78c3f27",
+ "bytes": 5075948,
+ "evidence": "rendered media from a replayed simulation run (D49)",
+ "what": "a 250 mL media bottle holder is moved and turned during the job: the camera finds it again and the job finishes",
+ "run": ".worktrees/coord-b/benchmark/runs/20261211-1339-T039c/faults_bottle250",
+ "item": "bottle250",
+ "kind": "moved",
+ "case": 0,
+ "seed_base": 39600000,
+ "replay_check": "matched",
+ "setup_check": "matched"
+}

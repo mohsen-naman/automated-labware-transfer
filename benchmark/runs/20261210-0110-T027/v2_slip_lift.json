@@ -1,0 +1,55 @@
+{
+ "clip": "v2_slip_lift",
+ "file": "v2_slip_lift.mp4",
+ "sha256": "95dca4ad42d0c123339ae0ea5c532ef5a1499f2774cef4a9de7c3d2bd59cf331",
+ "bytes": 2108202,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "15 mL weak grip in the lift (V2 slip_lift 44): put back, grasped again, placed 0.09 mm.",
+ "sides": [
+  {
+   "label": "checks off: replayed and checked, not shown (D55)",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "slip_lift",
+   "case": 44,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed after put_back and regrasp",
+    "actions": [
+     "grip_put_back",
+     "regrasp"
+    ],
+    "seat_xy_err_mm": 0.09,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "full system: shown",
+   "study": "V2",
+   "run": "benchmark/runs/20261209-1930-T023-V2",
+   "kind": "slip_lift",
+   "case": 44,
+   "seed_base": 20261216,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed after put_back and regrasp",
+    "actions": [
+     "grip_put_back",
+     "regrasp"
+    ],
+    "seat_xy_err_mm": 0.09,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

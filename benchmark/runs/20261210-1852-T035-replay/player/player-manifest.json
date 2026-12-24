@@ -1,0 +1,88 @@
+{
+ "format": "tube-transfer-replay/1",
+ "recordings": {
+  "15": {
+   "manifest_sha256": "e223ce2aa692b850d0d6b80dbb5e029cf8facd9eb29048cdf0b9f0522f00b2bd",
+   "commit": "a289c930876f8af2aadeceda4d97aad063f19dc6",
+   "seed": [
+    35200000,
+    1,
+    0
+   ],
+   "job_id": "J-DEMO-15"
+  },
+  "50": {
+   "manifest_sha256": "02c66a1768207941db39d7a854f2c75c46ae47929b05d808235f69be2d1a4adf",
+   "commit": "a289c930876f8af2aadeceda4d97aad063f19dc6",
+   "seed": [
+    35200000,
+    2,
+    0
+   ],
+   "job_id": "J-DEMO-50"
+  }
+ },
+ "total_bytes": 7619343,
+ "files": {
+  "app.css": {
+   "bytes": 6635,
+   "sha256": "c7ef54de27bd86219fc70fc3b35b4d0b30819e106083bdddbefa30fbc95f7ea0"
+  },
+  "app.js": {
+   "bytes": 39694,
+   "sha256": "08b5ee7f27518a84c62f7dcdb94a1b708ec56f873dc27e58d1c05607c21f74d9"
+  },
+  "data-15.js": {
+   "bytes": 392607,
+   "sha256": "f123ddd9c0ffecfdbeecdc2d0357230a533c65f625b2f667002894a26f8e37cb"
+  },
+  "data-50.js": {
+   "bytes": 196253,
+   "sha256": "c5197375e2d411f88e6d39849e4d972d633db942de156c20ba42d7237e3c7639"
+  },
+  "index.html": {
+   "bytes": 640,
+   "sha256": "27c88519b251a09e84891bf2d72319f0fdabf3f89b65f29de3ade6d965fd2d7c"
+  },
+  "rec15/J-DEMO-15.csv": {
+   "bytes": 2881,
+   "sha256": "471b3acc965cc32c6d6276d555c2999f7468491e58ccbcc74419085dd49a8afd"
+  },
+  "rec15/live.mp4": {
+   "bytes": 4191511,
+   "sha256": "f46b876da87890ad60f80d85e4763d0ba97a45d94667001cf404bd30af99a0a4"
+  },
+  "rec15/report.html": {
+   "bytes": 8039,
+   "sha256": "275d66a4044f906bd25a62ac9e2c488106dd24423bc46584ed9d1703120fbe2a"
+  },
+  "rec15/report.json": {
+   "bytes": 19719,
+   "sha256": "a0911ecc25e58e05501c5567099fb236bc2e37eea78ee611550859dd95bae629"
+  },
+  "rec50/J-DEMO-50.csv": {
+   "bytes": 1508,
+   "sha256": "89046b5e9c5c75b6ea30f19939eae52b610f2000fb4df75e40eb2c745addd187"
+  },
+  "rec50/live.mp4": {
+   "bytes": 2721438,
+   "sha256": "2f01f409467e0da3b1acabd0bec2ca553866427e04613a26f9473f53ee970d6e"
+  },
+  "rec50/report.html": {
+   "bytes": 6439,
+   "sha256": "e9d8d55baf1254c736dee25bc9fe7a66851f4f4a53fb349d2ae83b69a07f78c2"
+  },
+  "rec50/report.json": {
+   "bytes": 11861,
+   "sha256": "3cfb06a1571ab79f476f7778141451a2f6c83d8bc8c4576b227d5362c6edf8cc"
+  },
+  "replay.js": {
+   "bytes": 6980,
+   "sha256": "f3c782ad85bf0ef75670117ae26b563e0a39ac047304889b61220f9817785229"
+  },
+  "style.css": {
+   "bytes": 13138,
+   "sha256": "1ac8d62a958633cf8b08363c7f3ca69b847341b69ef3fa2aefa4e31785e5d5e6"
+  }
+ }
+}

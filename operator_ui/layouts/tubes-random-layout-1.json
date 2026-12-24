@@ -1,0 +1,19 @@
+{
+ "format": "labware-layout/1",
+ "name": "Random layout 1",
+ "cell": "tubes",
+ "holders": {
+  "r15_src": "FR-far",
+  "r15_dst": "FL-near",
+  "r15_aux": "B-near",
+  "r50_src": "BR-near",
+  "r50_dst": "R-near",
+  "r50_aux": "F-far"
+ },
+ "saved": "2026-12-19T12:30:00",
+ "validated": {
+  "source": "benchmark/runs/20261218-1147-T052i/layouts-tubes/layouts.json",
+  "slug": "tubes-layout-2",
+  "why": "T052i, every transfer placed (its tube layout 1 is left out)"
+ }
+}

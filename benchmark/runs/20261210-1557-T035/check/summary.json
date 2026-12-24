@@ -1,0 +1,754 @@
+{
+  "tool": "t035_check",
+  "run": {
+    "command": "python tools/t035_check.py benchmark/runs/20261210-1557-T035/check --procs 3 --seed-base 35100000 --official",
+    "cwd": ".worktrees/coord",
+    "commit": "172861577aa352f245bc0399633cb048cceb489a",
+    "dirty": false,
+    "dirty_files": [],
+    "seed_base": 35100000,
+    "official": true
+  },
+  "seed_base": 35100000,
+  "official": true,
+  "scenarios_run": [
+    "S1",
+    "S2",
+    "R1",
+    "R2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S6b"
+  ],
+  "wall_s_indicative": 573.5,
+  "scenarios": {
+    "S1": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 122.54,
+        "job_s": 151.599,
+        "working_s": 128.599,
+        "waited_s": 23.0
+      },
+      "messages": [],
+      "end": "done",
+      "clock": {
+        "job_s": 151.599,
+        "working_s": 128.599,
+        "waited_s": 23.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:04:31.599",
+        "scripted_wait_s": 23.0
+      },
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 24,
+          "mean_xy_mm": 0.21,
+          "max_xy_mm": 0.57
+        }
+      },
+      "seed": [
+        35100000,
+        1,
+        0
+      ],
+      "wall_s_indicative": 250.0
+    },
+    "S2": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 12,
+        "moved": 12,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 78.01,
+        "job_s": 88.262,
+        "working_s": 85.262,
+        "waited_s": 3.0
+      },
+      "messages": [],
+      "end": "done",
+      "clock": {
+        "job_s": 88.262,
+        "working_s": 85.262,
+        "waited_s": 3.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:03:28.262",
+        "scripted_wait_s": 3.0
+      },
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 12,
+          "mean_xy_mm": 0.22,
+          "max_xy_mm": 0.4
+        }
+      },
+      "seed": [
+        35100000,
+        2,
+        0
+      ],
+      "wall_s_indicative": 166.0
+    },
+    "R1": {
+      "ok": true,
+      "error": null,
+      "checks": {},
+      "problems": null,
+      "summary": null,
+      "messages": null,
+      "end": null,
+      "clock": null,
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": null,
+      "seed": [
+        35100000,
+        1,
+        0
+      ],
+      "wall_s_indicative": 251.2
+    },
+    "R2": {
+      "ok": true,
+      "error": null,
+      "checks": {},
+      "problems": null,
+      "summary": null,
+      "messages": null,
+      "end": null,
+      "clock": null,
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": null,
+      "seed": [
+        35100000,
+        2,
+        0
+      ],
+      "wall_s_indicative": 160.1
+    },
+    "S3": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 12,
+        "moved": 11,
+        "not_moved": 1,
+        "unconfirmed": 0,
+        "notices": 1,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 64.2,
+        "job_s": 73.209,
+        "working_s": 70.209,
+        "waited_s": 3.0
+      },
+      "messages": [
+        [
+          "M1",
+          "notice",
+          "destination_occupied",
+          "B3",
+          "continue"
+        ]
+      ],
+      "end": "done",
+      "clock": {
+        "job_s": 73.209,
+        "working_s": 70.209,
+        "waited_s": 3.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:03:13.209",
+        "scripted_wait_s": 3.0
+      },
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 11,
+          "mean_xy_mm": 0.22,
+          "max_xy_mm": 0.41
+        }
+      },
+      "seed": [
+        35100000,
+        3,
+        0
+      ],
+      "wall_s_indicative": 115.1
+    },
+    "S4": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        },
+        "held_tube": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 8,
+        "moved": 7,
+        "not_moved": 1,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 2,
+        "info": 0,
+        "tube_time_s": 40.2,
+        "job_s": 110.097,
+        "working_s": 53.097,
+        "waited_s": 57.0
+      },
+      "messages": [
+        [
+          "M1",
+          "stop",
+          "rack_not_found_holding",
+          "A4",
+          "continue"
+        ],
+        [
+          "M2",
+          "stop",
+          "gripper_not_empty",
+          "A4",
+          "tube_removed"
+        ]
+      ],
+      "end": "done",
+      "clock": {
+        "job_s": 110.097,
+        "working_s": 53.097,
+        "waited_s": 57.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:03:50.097",
+        "scripted_wait_s": 57.0
+      },
+      "held_tube": {
+        "checks": [
+          {
+            "gap_mm": 19.86,
+            "camera_points_before": 111,
+            "camera_points_after": 110,
+            "camera_saw_tube_before": true,
+            "empty": false
+          },
+          {
+            "gap_mm": 0.4,
+            "camera_points_before": 111,
+            "camera_points_after": 0,
+            "camera_saw_tube_before": true,
+            "empty": true
+          }
+        ],
+        "gap_limit_mm": 14.0,
+        "camera_min_points": 15,
+        "checks_before_removal": 1,
+        "problems": []
+      },
+      "rack_swap": null,
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 7,
+          "mean_xy_mm": 0.31,
+          "max_xy_mm": 0.53
+        }
+      },
+      "seed": [
+        35100000,
+        4,
+        0
+      ],
+      "wall_s_indicative": 80.3
+    },
+    "S5": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 8,
+        "moved": 3,
+        "not_moved": 5,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 1,
+        "info": 0,
+        "tube_time_s": 18.21,
+        "job_s": 39.239,
+        "working_s": 21.239,
+        "waited_s": 18.0
+      },
+      "messages": [
+        [
+          "M1",
+          "stop",
+          "rack_not_found",
+          "A4",
+          "stop"
+        ]
+      ],
+      "end": "stopped",
+      "clock": {
+        "job_s": 39.239,
+        "working_s": 21.239,
+        "waited_s": 18.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:02:39.239",
+        "scripted_wait_s": 18.0
+      },
+      "held_tube": null,
+      "rack_swap": null,
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 3,
+          "mean_xy_mm": 0.22,
+          "max_xy_mm": 0.38
+        }
+      },
+      "seed": [
+        35100000,
+        5,
+        0
+      ],
+      "wall_s_indicative": 35.0
+    },
+    "S6": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        },
+        "rack_swap": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 156.03,
+        "job_s": 258.109,
+        "working_s": 165.109,
+        "waited_s": 93.0
+      },
+      "messages": [
+        [
+          "M1",
+          "attention",
+          "rack_swap",
+          null,
+          "continue"
+        ]
+      ],
+      "end": "done",
+      "clock": {
+        "job_s": 258.109,
+        "working_s": 165.109,
+        "waited_s": 93.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:06:18.109",
+        "scripted_wait_s": 93.0
+      },
+      "held_tube": null,
+      "rack_swap": {
+        "racks": [
+          {
+            "load": 2,
+            "rack": "r50_src",
+            "found_centre_m": [
+              0.0498,
+              -0.4995
+            ],
+            "true_centre_m": [
+              0.04975,
+              -0.49958
+            ],
+            "error_mm": 0.1,
+            "found_turn_deg": 0.0,
+            "true_turn_deg": 0.0,
+            "error_deg": 0.0
+          },
+          {
+            "load": 2,
+            "rack": "r50_dst",
+            "found_centre_m": [
+              0.0491,
+              0.4998
+            ],
+            "true_centre_m": [
+              0.0491,
+              0.4998
+            ],
+            "error_mm": 0.0,
+            "found_turn_deg": -0.03,
+            "true_turn_deg": 0.0,
+            "error_deg": 0.03
+          }
+        ],
+        "problems": [],
+        "limits": null
+      },
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 12,
+          "mean_xy_mm": 0.23,
+          "max_xy_mm": 0.31
+        },
+        "load 2": {
+          "n": 12,
+          "mean_xy_mm": 0.26,
+          "max_xy_mm": 0.4
+        }
+      },
+      "seed": [
+        35100000,
+        6,
+        0
+      ],
+      "wall_s_indicative": 313.6
+    },
+    "S6b": {
+      "ok": true,
+      "error": null,
+      "checks": {
+        "truth": {
+          "pass": true,
+          "problems": []
+        },
+        "report_fields": {
+          "pass": true,
+          "problems": []
+        },
+        "contact": {
+          "pass": true,
+          "problems": []
+        },
+        "messages": {
+          "pass": true,
+          "problems": []
+        },
+        "expected": {
+          "pass": true,
+          "problems": []
+        },
+        "clock": {
+          "pass": true,
+          "problems": []
+        },
+        "words": {
+          "pass": true,
+          "problems": []
+        },
+        "rack_swap": {
+          "pass": true,
+          "problems": []
+        }
+      },
+      "problems": [],
+      "summary": {
+        "planned": 24,
+        "moved": 24,
+        "not_moved": 0,
+        "unconfirmed": 0,
+        "notices": 0,
+        "stops": 0,
+        "info": 0,
+        "tube_time_s": 156.27,
+        "job_s": 260.999,
+        "working_s": 167.999,
+        "waited_s": 93.0
+      },
+      "messages": [
+        [
+          "M1",
+          "attention",
+          "rack_swap",
+          null,
+          "continue"
+        ]
+      ],
+      "end": "done",
+      "clock": {
+        "job_s": 260.999,
+        "working_s": 167.999,
+        "waited_s": 93.0,
+        "started": "2026-12-10T14:02:00",
+        "finished": "2026-12-10T14:06:20.999",
+        "scripted_wait_s": 93.0
+      },
+      "held_tube": null,
+      "rack_swap": {
+        "racks": [
+          {
+            "load": 2,
+            "rack": "r50_src",
+            "found_centre_m": [
+              0.0586,
+              -0.506
+            ],
+            "true_centre_m": [
+              0.05863,
+              -0.506
+            ],
+            "error_mm": 0.03,
+            "found_turn_deg": 1.5,
+            "true_turn_deg": 1.5,
+            "error_deg": 0.0
+          },
+          {
+            "load": 2,
+            "rack": "r50_dst",
+            "found_centre_m": [
+              0.0431,
+              0.5113
+            ],
+            "true_centre_m": [
+              0.04311,
+              0.51136
+            ],
+            "error_mm": 0.06,
+            "found_turn_deg": -2.0,
+            "true_turn_deg": -2.0,
+            "error_deg": 0.0
+          }
+        ],
+        "problems": [],
+        "limits": [
+          1.0,
+          0.5
+        ]
+      },
+      "seat_errors_mm": {
+        "load 1": {
+          "n": 12,
+          "mean_xy_mm": 0.18,
+          "max_xy_mm": 0.42
+        },
+        "load 2": {
+          "n": 12,
+          "mean_xy_mm": 0.14,
+          "max_xy_mm": 0.22
+        }
+      },
+      "seed": [
+        35100000,
+        7,
+        0
+      ],
+      "wall_s_indicative": 292.8
+    }
+  },
+  "regression_S1_R1": {
+    "identical": true,
+    "differences": [],
+    "transfers": 24
+  },
+  "regression_S2_R2": {
+    "identical": true,
+    "differences": [],
+    "transfers": 12
+  }
+}

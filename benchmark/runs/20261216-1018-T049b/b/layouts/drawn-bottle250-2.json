@@ -1,0 +1,14 @@
+{
+ "format": "labware-layout/1",
+ "name": "Drawn bottle250 2",
+ "cell": "items",
+ "holders": {
+  "c2_src": "BL-near",
+  "c2_dst": "F-far",
+  "b100_src": "B-near",
+  "b100_dst": "FL-far",
+  "b250_src": "R-near",
+  "b250_dst": "BR-far"
+ },
+ "saved": "2026-12-16T10:38:48"
+}

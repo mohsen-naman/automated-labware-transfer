@@ -1,0 +1,142 @@
+{
+ "shot": "f_open",
+ "ok": true,
+ "why": "opening: tight on the gripper's fingers, then a pull-back revealing the robot and the bench",
+ "source": "T016-15",
+ "run": "benchmark/runs/20261208-1623-T016-15",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 102,
+ "fps": 30,
+ "video_s": 3.4,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": true,
+ "hold": false,
+ "transfer": null,
+ "item": null,
+ "sim_window_s": [
+  0.001,
+  3.3677
+ ],
+ "start": [
+  "job",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.16,
+     "az_rel": 10,
+     "el": 6,
+     "fovy": 30,
+     "tmix": 0.0
+    }
+   ],
+   [
+    0.2,
+    {
+     "dist": 0.24,
+     "az_rel": 6,
+     "el": 8,
+     "fovy": 30,
+     "tmix": 0.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 2.4,
+     "az_rel": -45,
+     "el": 24,
+     "fovy": 34,
+     "tmix": 1.0
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "target2": [
+   "point",
+   "(0.3, 0.0, 0.12)"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   -0.2077,
+   0.6329,
+   0.3495
+  ],
+  "last_pos": [
+   1.3699,
+   1.9137,
+   1.0962
+  ],
+  "first_dir": [
+   0.4327,
+   -0.8955,
+   -0.1045
+  ],
+  "last_dir": [
+   -0.4458,
+   -0.7974,
+   -0.4067
+  ],
+  "lowest_z": 0.3495,
+  "focus_m": [
+   0.16,
+   2.4
+  ]
+ },
+ "chained": false,
+ "frame_step_s": 0.03333,
+ "fstop": 2.8,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.015,
+  "at": [
+   4,
+   "tube_r15_src_1_0"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-15",
+  "run": "benchmark/runs/20261208-1623-T016-15",
+  "job": 0,
+  "seed_base": 20261214,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "edf1ecef066c59a21f0ef555c0e2851b924dd7cff75457ea0989f0a2a813432d"
+}

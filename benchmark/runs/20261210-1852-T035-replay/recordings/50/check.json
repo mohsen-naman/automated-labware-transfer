@@ -1,0 +1,225 @@
+{
+ "phase": "job",
+ "question": {
+  "id": 1,
+  "kind": "ready",
+  "message": null,
+  "buttons": [
+   "start",
+   "back"
+  ],
+  "check": {
+   "phase": "rest",
+   "t_job_s": 0.0,
+   "wall": "10:00:00",
+   "result": "pass",
+   "items": [
+    {
+     "name": "racks",
+     "result": "pass",
+     "detail": "Source 50 mL and Destination 50 mL found in their places",
+     "phase": "rest"
+    },
+    {
+     "name": "tube_size",
+     "result": "pass",
+     "detail": "12 caps measured: all 50 mL",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "tubes_to_move",
+     "result": "pass",
+     "detail": "12 of 12 chosen slots hold a tube",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "destination_slots",
+     "result": "pass",
+     "detail": "4 of 12 free",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "not_seen",
+     "result": "later",
+     "detail": "hidden by the arm, checked from the look pose after Start",
+     "slots": [
+      "to A1",
+      "to A2",
+      "to A3",
+      "to A4",
+      "to B1",
+      "to B2",
+      "to B3",
+      "to B4"
+     ],
+     "phase": "rest"
+    },
+    {
+     "name": "gripper",
+     "result": "pass",
+     "detail": "open, 85 mm",
+     "phase": "rest"
+    },
+    {
+     "name": "arm",
+     "result": "pass",
+     "detail": "at its resting pose",
+     "phase": "rest"
+    }
+   ]
+  }
+ },
+ "state": "checking",
+ "job": {
+  "format": "tube-transfer-job/1",
+  "job_id": "J-DEMO-50",
+  "created": "2026-12-10T10:00:00",
+  "tube_size_ml": 50,
+  "from_rack": "r50_src",
+  "to_rack": "r50_dst",
+  "tubes": "all",
+  "slot_map": "same",
+  "order": "rows",
+  "loads": 1,
+  "operator": "Demo"
+ },
+ "src": "r50_src",
+ "dst": "r50_dst",
+ "racks": {
+  "src": {
+   "A1": "full",
+   "A2": "full",
+   "A3": "full",
+   "A4": "full",
+   "B1": "full",
+   "B2": "full",
+   "B3": "full",
+   "B4": "full",
+   "C1": "full",
+   "C2": "full",
+   "C3": "full",
+   "C4": "full"
+  },
+  "dst": {
+   "A1": "empty",
+   "A2": "empty",
+   "A3": "empty",
+   "A4": "empty",
+   "B1": "empty",
+   "B2": "empty",
+   "B3": "empty",
+   "B4": "empty",
+   "C1": "empty",
+   "C2": "empty",
+   "C3": "empty",
+   "C4": "empty"
+  },
+  "marks": {
+   "src": {},
+   "dst": {}
+  },
+  "chosen": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "C1",
+   "C2",
+   "C3",
+   "C4"
+  ]
+ },
+ "current": null,
+ "progress": {
+  "done": 0,
+  "moved": 0,
+  "total": 12,
+  "load": 1,
+  "loads": 1
+ },
+ "clock": "10:00:00",
+ "t_job_s": 0.0,
+ "working_s": 0.0,
+ "waited_s": 0.0,
+ "left": {
+  "s": 78.0,
+  "min": 1,
+  "finish": "10:01",
+  "mean_s": 6.5,
+  "from": "nominal",
+  "tubes": 12
+ },
+ "messages": [],
+ "prechecks": [
+  {
+   "phase": "rest",
+   "t_job_s": 0.0,
+   "wall": "10:00:00",
+   "result": "pass",
+   "items": [
+    {
+     "name": "racks",
+     "result": "pass",
+     "detail": "Source 50 mL and Destination 50 mL found in their places",
+     "phase": "rest"
+    },
+    {
+     "name": "tube_size",
+     "result": "pass",
+     "detail": "12 caps measured: all 50 mL",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "tubes_to_move",
+     "result": "pass",
+     "detail": "12 of 12 chosen slots hold a tube",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "destination_slots",
+     "result": "pass",
+     "detail": "4 of 12 free",
+     "slots": [],
+     "phase": "rest"
+    },
+    {
+     "name": "not_seen",
+     "result": "later",
+     "detail": "hidden by the arm, checked from the look pose after Start",
+     "slots": [
+      "to A1",
+      "to A2",
+      "to A3",
+      "to A4",
+      "to B1",
+      "to B2",
+      "to B3",
+      "to B4"
+     ],
+     "phase": "rest"
+    },
+    {
+     "name": "gripper",
+     "result": "pass",
+     "detail": "open, 85 mm",
+     "phase": "rest"
+    },
+    {
+     "name": "arm",
+     "result": "pass",
+     "detail": "at its resting pose",
+     "phase": "rest"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+bottle100 missing 0: completed skipped: source empty (9.6 s wall)
+bottle100 missing 1: completed skipped: source empty (9.6 s wall)
+bottle100 missing 2: completed skipped: source empty (9.3 s wall)
+bottle100 missing 3: completed skipped: source empty (9.5 s wall)
+bottle100 missing 4: completed skipped: source empty (9.4 s wall)
+bottle100 missing 5: completed skipped: source empty (9.4 s wall)
+bottle100 missing 6: completed skipped: source empty (10.0 s wall)
+bottle100 missing 7: completed skipped: source empty (9.6 s wall)
+bottle100 missing 8: completed skipped: source empty (9.6 s wall)
+bottle100 missing 9: completed skipped: source empty (9.3 s wall)
+bottle100 blocked 0: returned_reported operator notified: destination b100_dst [1, 0] occupied, tube returned to its source slot, not transferred (12.2 s wall)
+bottle100 blocked 1: returned_reported operator notified: destination b100_dst [1, 2] occupied, tube returned to its source slot, not transferred (12.9 s wall)
+bottle100 blocked 2: returned_reported operator notified: destination b100_dst [1, 0] occupied, tube returned to its source slot, not transferred (12.5 s wall)
+bottle100 blocked 3: returned_reported operator notified: destination b100_dst [1, 2] occupied, tube returned to its source slot, not transferred (12.4 s wall)
+bottle100 blocked 4: returned_reported operator notified: destination b100_dst [0, 2] occupied, tube returned to its source slot, not transferred (13.2 s wall)
+bottle100 blocked 5: returned_reported operator notified: destination b100_dst [0, 0] occupied, tube returned to its source slot, not transferred (12.4 s wall)
+bottle100 blocked 6: returned_reported operator notified: destination b100_dst [0, 0] occupied, tube returned to its source slot, not transferred (13.4 s wall)
+bottle100 blocked 7: returned_reported operator notified: destination b100_dst [0, 0] occupied, tube returned to its source slot, not transferred (12.7 s wall)
+bottle100 blocked 8: returned_reported operator notified: destination b100_dst [0, 1] occupied, tube returned to its source slot, not transferred (13.3 s wall)
+bottle100 blocked 9: returned_reported operator notified: destination b100_dst [1, 0] occupied, tube returned to its source slot, not transferred (13.5 s wall)
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:308: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:333: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord/supervisor/vision.py:333: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord/supervisor/vision.py:333: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord/supervisor/vision.py:337: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord/supervisor/vision.py:337: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord/supervisor/vision.py:337: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:351: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+bottle100 moved 0: completed  (56.0 s wall)
+bottle100 moved 1: completed  (44.4 s wall)
+bottle100 moved 2: completed  (51.1 s wall)
+bottle100 moved 3: completed  (49.7 s wall)
+bottle100 moved 4: completed  (50.2 s wall)
+bottle100 moved 5: completed  (41.0 s wall)
+bottle100 moved 6: completed  (53.7 s wall)
+bottle100 moved 7: completed  (37.6 s wall)
+bottle100 moved 8: completed  (51.6 s wall)
+bottle100 moved 9: completed  (38.9 s wall)
+{
+ "bottle100 missing": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "skipped: source empty"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "bottle100 blocked": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "returned_reported": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "operator notified: destination b100_dst [0, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination b100_dst [0, 1] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination b100_dst [0, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination b100_dst [1, 0] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination b100_dst [1, 2] occupied, tube returned to its source slot, not transferred"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "bottle100 moved": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "completed"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 1.37
+ }
+}
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

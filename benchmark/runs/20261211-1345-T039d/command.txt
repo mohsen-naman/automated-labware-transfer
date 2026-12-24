@@ -1,0 +1,9 @@
+# T039d, ALT Coordinator B, .worktrees/coord-b, main 17d5a56
+git switch -c coord/T039d main
+RUN=benchmark/runs/20261211-1345-T039d; mkdir -p "$RUN"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy, torch; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__, 'torch', torch.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+date >> "$RUN/start_end.txt"
+for I in cryo2 bottle100 bottle250; do .venv/bin/python tools/t034_check.py "$RUN/clean_$I" --items $I --transfers 1000 --seed-base 39700000 --layout default > "$RUN/clean_$I.log" 2>&1 & done; wait
+date >> "$RUN/start_end.txt"
+python3 "$RUN/clean_tables.py" "$RUN" > "$RUN/clean_tables.txt"   # Coordinator, read-only over jobs.jsonl

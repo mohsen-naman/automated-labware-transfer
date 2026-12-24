@@ -1,0 +1,23 @@
+## cryo2: 1000 transfers
+  cycle_s: n 1000 mean 7.437 p95 7.350 max 15.728
+  robot_cycle_s: n 1000 mean 7.237 p95 7.150 max 15.528
+  outcomes with a re-seat: 26
+  CALL tube_c2_src_4_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.19 neighbour=0.31 robot_contact=0 creep=0.305
+  CALL tube_c2_src_0_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.09 neighbour=0.39 robot_contact=0 creep=0.456
+  CALL tube_c2_src_2_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.89 neighbour=0.47 robot_contact=0 creep=0.305
+  CALL tube_c2_src_2_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.85 neighbour=0.0 robot_contact=0 creep=0.302
+  CALL tube_c2_src_3_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.16 neighbour=0.41 robot_contact=0 creep=0.409
+  CALL tube_c2_src_3_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=2.69 neighbour=0.0 robot_contact=0 creep=0.467
+  CALL tube_c2_src_0_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=3.35 neighbour=0.13 robot_contact=0 creep=0.237
+  CALL tube_c2_src_5_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.85 neighbour=0.49 robot_contact=0 creep=0.241
+  CALL tube_c2_src_5_2: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=2.36 neighbour=0.0 robot_contact=0 creep=0.284
+  CALL tube_c2_src_2_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.25 neighbour=0.0 robot_contact=0 creep=0.328
+  CALL tube_c2_src_5_0: operator called: placement not confirmed seated after a re-seat actions=['reseat_after_look', 'reseat_after_look', 'operator'] placed_at=None seated=None xy=None z=None tilt=1.77 neighbour=0.0 robot_contact=0 creep=0.25
+## bottle100: 1000 transfers
+  cycle_s: n 1000 mean 10.622 p95 14.396 max 15.398
+  robot_cycle_s: n 1000 mean 10.422 p95 14.196 max 15.198
+  outcomes with a re-seat: 51
+## bottle250: 1000 transfers
+  cycle_s: n 1000 mean 12.159 p95 14.685 max 17.048
+  robot_cycle_s: n 1000 mean 11.959 p95 14.485 max 16.848
+  outcomes with a re-seat: 44

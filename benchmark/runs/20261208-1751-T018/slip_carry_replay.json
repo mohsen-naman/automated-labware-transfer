@@ -1,0 +1,877 @@
+{
+ "clip": "slip_carry",
+ "captions": [
+  [
+   {
+    "t": 5.072,
+    "text": "Fault: the grip weakens during the carry",
+    "style": "fault"
+   },
+   {
+    "t": 5.092,
+    "text": "Without the checks: the tube tips in the fingers and is set down crooked",
+    "style": "would"
+   }
+  ],
+  [
+   {
+    "t": 5.072,
+    "text": "Fault: the grip weakens during the carry",
+    "style": "fault"
+   },
+   {
+    "t": 5.695,
+    "text": "the checks: the grip check feels it, so the robot picks the tube up again and re-seats it",
+    "style": "acted"
+   }
+  ]
+ ],
+ "captions_detailed": [
+  [
+   {
+    "t": 5.072,
+    "text": "Fault injected: weak grip for 0.212 s (friction x0.11, gripper force x0.17)",
+    "style": "fault"
+   },
+   {
+    "t": 5.092,
+    "text": "Grip check: gripper force dropped in the carry (not acted on)",
+    "style": "would"
+   },
+   {
+    "t": 8.031,
+    "text": "Lowering check: contact force in the lowering (not acted on)",
+    "style": "would"
+   },
+   {
+    "t": 8.196,
+    "text": "Hold check: finger gap left the cap band in the lowering (not acted on)",
+    "style": "would"
+   },
+   {
+    "t": 9.246,
+    "text": "Release check: release check failed: would have stopped before opening (not acted on)",
+    "style": "would"
+   },
+   {
+    "t": 10.27,
+    "text": "Grip check: gripper force dropped while holding: would have re-seated the tube (not acted on)",
+    "style": "would"
+   },
+   {
+    "t": 14.695,
+    "text": "Camera audit: r50_dst [2 2] not seated (reaches no one)",
+    "style": "would"
+   }
+  ],
+  [
+   {
+    "t": 5.071,
+    "text": "Fault injected: weak grip for 0.212 s (friction x0.11, gripper force x0.17)",
+    "style": "fault"
+   },
+   {
+    "t": 5.695,
+    "text": "Grip check: gripper force dropped in the carry -> finish the move slowly",
+    "style": "acted"
+   },
+   {
+    "t": 15.067,
+    "text": "Grip check: gripper force dropped while holding",
+    "style": "acted"
+   },
+   {
+    "t": 15.067,
+    "text": "Re-seat: look, pick it up again with a normal grasp, place it again",
+    "style": "acted"
+   },
+   {
+    "t": 19.292,
+    "text": "Camera audit: r50_dst [2 2] seated",
+    "style": "info"
+   },
+   {
+    "t": 26.815,
+    "text": "Camera audit: r50_dst [2 2] seated",
+    "style": "info"
+   }
+  ]
+ ],
+ "sides": [
+  {
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "seed_base": 20261213,
+   "supervised": false,
+   "kind": "slip_carry",
+   "index": 1,
+   "switches": {
+    "supervised": false,
+    "carry_low": true,
+    "low_route": true,
+    "fast": true,
+    "settle_to_rest": true,
+    "seated_offset_euclid": true,
+    "reseat_aim_max_mm": 6.0,
+    "sink_force_check": true,
+    "clean_source": null,
+    "clean_per_job": 12,
+    "ranges.slip_graded": true,
+    "ranges.grip_force_check": true,
+    "ranges.grip_put_back": true
+   },
+   "setup_check": {
+    "status": "matched",
+    "diffs": {}
+   },
+   "replay_check": {
+    "status": "matched",
+    "matched": true,
+    "diffs": {},
+    "fields_compared": [
+     "tube",
+     "outcome",
+     "actions",
+     "placed_at",
+     "seated",
+     "seat_xy_err_mm",
+     "seat_z_err_mm",
+     "tilt_deg",
+     "robot_contact_steps",
+     "max_neighbour_move_mm",
+     "cycle_s",
+     "audit_placed",
+     "would_act",
+     "rest_wait_s",
+     "robot_cycle_s",
+     "checkpoints",
+     "tube_final",
+     "kind",
+     "index",
+     "source",
+     "params",
+     "conditions",
+     "follow_up",
+     "corrections_applied",
+     "rack_offsets",
+     "fault_triggered",
+     "blocker_move_mm",
+     "memory_chain_ok",
+     "class"
+    ],
+    "fields_not_in_record": []
+   },
+   "replay_wall_s": 6.5,
+   "key_numbers": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 23.51,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   },
+   "outcome_text": "Silent failure: reported 'placed', but the tube is not seated (23.51 mm off, fallen)",
+   "sim_end_s": 14.692,
+   "snapshots": 1764
+  },
+  {
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "seed_base": 20261213,
+   "supervised": true,
+   "kind": "slip_carry",
+   "index": 1,
+   "switches": {
+    "supervised": true,
+    "carry_low": true,
+    "low_route": true,
+    "fast": true,
+    "settle_to_rest": true,
+    "seated_offset_euclid": true,
+    "reseat_aim_max_mm": 6.0,
+    "sink_force_check": true,
+    "clean_source": null,
+    "clean_per_job": 12,
+    "ranges.slip_graded": true,
+    "ranges.grip_force_check": true,
+    "ranges.grip_put_back": true
+   },
+   "setup_check": {
+    "status": "matched",
+    "diffs": {}
+   },
+   "replay_check": {
+    "status": "matched",
+    "matched": true,
+    "diffs": {},
+    "fields_compared": [
+     "tube",
+     "outcome",
+     "actions",
+     "placed_at",
+     "seated",
+     "seat_xy_err_mm",
+     "seat_z_err_mm",
+     "tilt_deg",
+     "robot_contact_steps",
+     "max_neighbour_move_mm",
+     "cycle_s",
+     "audit_placed",
+     "would_act",
+     "rest_wait_s",
+     "robot_cycle_s",
+     "checkpoints",
+     "tube_final",
+     "kind",
+     "index",
+     "source",
+     "params",
+     "conditions",
+     "follow_up",
+     "corrections_applied",
+     "rack_offsets",
+     "fault_triggered",
+     "blocker_move_mm",
+     "memory_chain_ok",
+     "class"
+    ],
+    "fields_not_in_record": []
+   },
+   "replay_wall_s": 11.7,
+   "key_numbers": {
+    "class": "completed",
+    "outcome": "placed with correction",
+    "actions": [
+     "reseat"
+    ],
+    "seat_xy_err_mm": 0.86,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   },
+   "outcome_text": "Completed: placed with correction, 0.86 mm from the slot centre",
+   "sim_end_s": 26.809,
+   "snapshots": 3218
+  }
+ ],
+ "memory": [
+  [
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_src",
+    "measured": {
+     "status": "ok",
+     "method": "caps",
+     "n": 24,
+     "offset_mm": [
+      0.31,
+      0.78
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "d6cccf8253034dd6622b3897a3d92270487d546c32f9491cae5ef23f4ca565b8"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_dst",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 7086,
+     "offset_mm": [
+      0.36,
+      0.31
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "04f9ce5bff0b6410ec3648de03dec2b426aa91a1cc7a806cffd700de87376952"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_aux",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 7122,
+     "offset_mm": [
+      -0.0,
+      -1.0
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "052cdf2d4ad64591b479c14ae4b29d952cfc1ef8b97d448ead6eed7b19123688"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_src",
+    "measured": {
+     "status": "ok",
+     "method": "caps",
+     "n": 12,
+     "offset_mm": [
+      0.22,
+      0.94
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "d7cf41fba912d85de9ba9e250dfdbf0c3ade813cce04cc80fef39ee4b48cc59a"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_dst",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 5886,
+     "offset_mm": [
+      -0.79,
+      0.61
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "767c471da841f307d859d4e7b8e3e6e906341addbb2d2a5a673e732e0d6b4ab2"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_aux",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 5889,
+     "offset_mm": [
+      0.71,
+      -0.15
+     ]
+    },
+    "verdict": "corrected",
+    "applied": false,
+    "t": 3.025,
+    "hash": "e0d20ee8fa3e9612a8646706d7a13cfc15a10e0c756098275201802c95d66e29"
+   },
+   {
+    "checkpoint": "pre_pick",
+    "tube": "tube_r50_src_2_2",
+    "t": 3.025,
+    "image": {
+     "pixels": 495,
+     "status": "occupied",
+     "cap_top_z": 0.1189,
+     "cap_diam_mm": 34.4,
+     "offset_mm": [
+      0.2,
+      1.78
+     ],
+     "high_pixels": 335
+    },
+    "fused": {
+     "state": "present",
+     "reasons": [
+      "cap 34.4 mm at z 0.1189"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_pick",
+     "decision": "continue",
+     "state": "present"
+    },
+    "hash": "fc9ae5b38b6fc3f5384f2e8a00e30b9072a99bef5b855290e1234606dd68a5e9"
+   },
+   {
+    "checkpoint": "grasp",
+    "tube": "tube_r50_src_2_2",
+    "t": 4.487,
+    "attempt": 1,
+    "fused": {
+     "state": "retained",
+     "reasons": [
+      "finger gap 33.72 mm"
+     ]
+    },
+    "guard": {
+     "checkpoint": "grasp",
+     "decision": "continue",
+     "state": "retained"
+    },
+    "hash": "49021e9ba53e02ad4e30a985ad4c25bf511bff7d11e08138a210162bb8898345"
+   },
+   {
+    "checkpoint": "pre_place",
+    "tube": "tube_r50_src_2_2",
+    "t": 4.487,
+    "image": {
+     "pixels": 492,
+     "status": "empty",
+     "high_pixels": 0
+    },
+    "fused": {
+     "state": "retained_destination_free",
+     "reasons": [
+      "destination slot empty"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_place",
+     "decision": "continue",
+     "state": "retained_destination_free"
+    },
+    "hash": "d45d0c420ad3967ba1fe9aed2bdf73288858b497e6bb921c64a02c97eef96afe"
+   },
+   {
+    "checkpoint": "release",
+    "tube": "tube_r50_src_2_2",
+    "t": 9.246,
+    "fused": {
+     "state": "release_unsafe",
+     "reasons": []
+    },
+    "guard": {
+     "checkpoint": "release",
+     "decision": "halt",
+     "state": "release_unsafe"
+    },
+    "hash": "7d0abd651002b0b87e562127b59eb65c97674affef270dc9e867ddf0cb9d5f8e"
+   },
+   {
+    "checkpoint": "grip",
+    "tube": "tube_r50_src_2_2",
+    "t": 10.27,
+    "fused": {
+     "state": "grip_weak",
+     "reasons": [
+      "gripper force 0.873 of 5.0 in place_transit"
+     ]
+    },
+    "guard": {
+     "checkpoint": "grip",
+     "decision": "reseat",
+     "state": "grip_weak"
+    },
+    "hash": "7259f0b9331f15d6a34958c328345931d21ec961e837c52e76ff520dc32f49fd"
+   },
+   {
+    "checkpoint": "audit",
+    "rack": "r50_dst",
+    "slot": [
+     2,
+     2
+    ],
+    "tube": "tube_r50_src_2_2",
+    "fused": {
+     "state": "not_seated",
+     "reasons": [
+      "cap top -23.5 mm, centre offset 22.3 mm"
+     ]
+    },
+    "t": 14.695,
+    "hash": "00e2831ef5ddfe1092ba072d7135dc7805202ab810ea334811f3cad9685f5c80"
+   }
+  ],
+  [
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_src",
+    "measured": {
+     "status": "ok",
+     "method": "caps",
+     "n": 24,
+     "offset_mm": [
+      0.31,
+      0.78
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "b5a5c14a30ad08dcf631e5616b788c8a3c2cc3efe2dc7ccbd0428b0879fdac60"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_dst",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 7086,
+     "offset_mm": [
+      0.36,
+      0.31
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "8981358c73b36196a4e2b99513e30655d8f96202bc884ef03c148325e6f47625"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r15_aux",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 7122,
+     "offset_mm": [
+      -0.0,
+      -1.0
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "265004750ce73b7897b701e51371807e3f4397077ff080586ae62f514664e8a4"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_src",
+    "measured": {
+     "status": "ok",
+     "method": "caps",
+     "n": 12,
+     "offset_mm": [
+      0.22,
+      0.94
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "e4092349718985ad174b486f557b49f3a5aac7af6b320de2a159ca9c598ac04b"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_dst",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 5886,
+     "offset_mm": [
+      -0.79,
+      0.61
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "9c7ca14117a66bef46375312ba791793e2dce4237f00a53226b4aa40cc36984c"
+   },
+   {
+    "checkpoint": "rack_offset",
+    "rack": "r50_aux",
+    "measured": {
+     "status": "ok",
+     "method": "grid",
+     "n": 5889,
+     "offset_mm": [
+      0.71,
+      -0.15
+     ]
+    },
+    "verdict": "corrected",
+    "applied": true,
+    "t": 3.025,
+    "hash": "15204bb5992c60c8a8951faeca4701d335b7ea3d78d031f7e025e3daae26cee5"
+   },
+   {
+    "checkpoint": "pre_pick",
+    "tube": "tube_r50_src_2_2",
+    "t": 3.025,
+    "image": {
+     "pixels": 494,
+     "status": "occupied",
+     "cap_top_z": 0.1189,
+     "cap_diam_mm": 34.4,
+     "offset_mm": [
+      -0.02,
+      0.84
+     ],
+     "high_pixels": 335
+    },
+    "fused": {
+     "state": "present",
+     "reasons": [
+      "cap 34.4 mm at z 0.1189"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_pick",
+     "decision": "continue",
+     "state": "present"
+    },
+    "hash": "36f234674a87c98da522cefa9196b631a0f525aeb34ec6e117f44e52288d6868"
+   },
+   {
+    "checkpoint": "grasp_aim",
+    "tube": "tube_r50_src_2_2",
+    "t": 3.025,
+    "aim_m": [
+     -2e-05,
+     0.0008399999999999999
+    ],
+    "hash": "20e39b29a9523ce35f3cd19edcd02db76a3b63e3b553299bd986aea67766c956"
+   },
+   {
+    "checkpoint": "grasp",
+    "tube": "tube_r50_src_2_2",
+    "t": 4.487,
+    "attempt": 1,
+    "fused": {
+     "state": "retained",
+     "reasons": [
+      "finger gap 33.69 mm"
+     ]
+    },
+    "guard": {
+     "checkpoint": "grasp",
+     "decision": "continue",
+     "state": "retained"
+    },
+    "hash": "b889097be003ae03b2be991ac68059aa3b738553d0dfede643897edfeecb207e"
+   },
+   {
+    "checkpoint": "pre_place",
+    "tube": "tube_r50_src_2_2",
+    "t": 4.487,
+    "image": {
+     "pixels": 494,
+     "status": "empty",
+     "high_pixels": 0
+    },
+    "fused": {
+     "state": "retained_destination_free",
+     "reasons": [
+      "destination slot empty"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_place",
+     "decision": "continue",
+     "state": "retained_destination_free"
+    },
+    "hash": "d5e689c00c3f732a21a3a0891b9b733a58229a04a242c123ee94260ca4546701"
+   },
+   {
+    "checkpoint": "grip_slow",
+    "tube": "tube_r50_src_2_2",
+    "t": 5.695,
+    "phase": "place_transit",
+    "stop_s": 0.604,
+    "hash": "26502492e5790a1f6f201121b8766153da7148805fde759b6a09ecb7030ea23c"
+   },
+   {
+    "checkpoint": "release",
+    "tube": "tube_r50_src_2_2",
+    "t": 14.043,
+    "fused": {
+     "state": "released_ok",
+     "reasons": []
+    },
+    "guard": {
+     "checkpoint": "release",
+     "decision": "continue",
+     "state": "released_ok"
+    },
+    "hash": "558920b74a916b77c9920266af42c7e3a36228fad3494a7de9885c766796286d"
+   },
+   {
+    "checkpoint": "grip",
+    "tube": "tube_r50_src_2_2",
+    "t": 15.067,
+    "fused": {
+     "state": "grip_weak",
+     "reasons": [
+      "gripper force 0.873 of 5.0 in place_transit"
+     ]
+    },
+    "guard": {
+     "checkpoint": "grip",
+     "decision": "reseat",
+     "state": "grip_weak"
+    },
+    "hash": "e426e2e8b82531632d3c1875f579b6caf0629ce407a106c62409e710023a38ec"
+   },
+   {
+    "checkpoint": "reseat",
+    "tube": "tube_r50_src_2_2",
+    "t": 15.067,
+    "rack": "r50_dst",
+    "slot": [
+     2,
+     2
+    ],
+    "cause": "grip",
+    "hash": "f894685c30226724def354dea8d9912efc9f3bbb84a158976ef9c41ab18039cd"
+   },
+   {
+    "checkpoint": "audit",
+    "rack": "r50_dst",
+    "slot": [
+     2,
+     2
+    ],
+    "tube": "tube_r50_src_2_2",
+    "fused": {
+     "state": "seated",
+     "reasons": [
+      "cap top -0.6 mm, centre offset 1.8 mm"
+     ]
+    },
+    "t": 19.292,
+    "hash": "046794507a4a34d07ed03b61aa4f52ac2f86c4f67029cca0fae4a9c34522f33d"
+   },
+   {
+    "checkpoint": "pre_pick",
+    "tube": "tube_r50_src_2_2",
+    "t": 19.292,
+    "image": {
+     "pixels": 494,
+     "status": "occupied",
+     "cap_top_z": 0.1189,
+     "cap_diam_mm": 34.2,
+     "offset_mm": [
+      -1.32,
+      1.22
+     ],
+     "high_pixels": 346
+    },
+    "fused": {
+     "state": "present",
+     "reasons": [
+      "cap 34.2 mm at z 0.1189"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_pick",
+     "decision": "continue",
+     "state": "present"
+    },
+    "hash": "a9f5289baef038ba01d4c03feaf256999935036a3dbf10eeb56395d5c8bd6b90"
+   },
+   {
+    "checkpoint": "grasp_aim",
+    "tube": "tube_r50_src_2_2",
+    "t": 19.292,
+    "aim_m": [
+     -0.00132,
+     0.00122
+    ],
+    "hash": "1714bb692cd4bacd02cb8f8d19077d8d783f152bb0612edf458103b47bebd932"
+   },
+   {
+    "checkpoint": "grasp",
+    "tube": "tube_r50_src_2_2",
+    "t": 21.365,
+    "attempt": 1,
+    "fused": {
+     "state": "retained",
+     "reasons": [
+      "finger gap 33.71 mm"
+     ]
+    },
+    "guard": {
+     "checkpoint": "grasp",
+     "decision": "continue",
+     "state": "retained"
+    },
+    "hash": "282e2e5139e1622065982173f12c84b8c95a4d12a83acc48b518741d0b569feb"
+   },
+   {
+    "checkpoint": "pre_place",
+    "tube": "tube_r50_src_2_2",
+    "t": 21.365,
+    "image": {
+     "pixels": 494,
+     "status": "unknown",
+     "reason": "occluded",
+     "max_z": 0.4054
+    },
+    "fused": {
+     "state": "retained_destination_unclear",
+     "reasons": [
+      "destination slot not visible"
+     ]
+    },
+    "guard": {
+     "checkpoint": "pre_place",
+     "decision": "continue",
+     "state": "retained_destination_unclear"
+    },
+    "hash": "209cb424147c92656eee4ee66fab3e17f883c3ed55e1947c7b9eaf0f107182cf"
+   },
+   {
+    "checkpoint": "release",
+    "tube": "tube_r50_src_2_2",
+    "t": 23.129,
+    "fused": {
+     "state": "released_ok",
+     "reasons": []
+    },
+    "guard": {
+     "checkpoint": "release",
+     "decision": "continue",
+     "state": "released_ok"
+    },
+    "hash": "0fde1e3e45532e09f98f9eb55ed1d6947dc784e493ad4f88b2a6d98ab3c4d7be"
+   },
+   {
+    "checkpoint": "audit",
+    "rack": "r50_dst",
+    "slot": [
+     2,
+     2
+    ],
+    "tube": "tube_r50_src_2_2",
+    "fused": {
+     "state": "seated",
+     "reasons": [
+      "cap top -0.6 mm, centre offset 0.8 mm"
+     ]
+    },
+    "t": 26.815,
+    "hash": "f4a5aa21d55d589ea1387d23b57e80209dcb4d5d5ea646a70ec8ad9a0c828805"
+   }
+  ]
+ ],
+ "trips": [
+  [
+   {
+    "t": 5.092,
+    "gate": "grip",
+    "phase": "place_transit"
+   },
+   {
+    "t": 8.031,
+    "gate": "lower",
+    "phase": "lower"
+   },
+   {
+    "t": 8.196,
+    "gate": "hold",
+    "phase": "lower"
+   }
+  ],
+  [
+   {
+    "t": 5.091,
+    "gate": "grip",
+    "phase": "place_transit"
+   }
+  ]
+ ],
+ "slip_log": [
+  {
+   "opened_at": 5.072,
+   "closed_at": 5.284
+  },
+  {
+   "opened_at": 5.071,
+   "closed_at": 5.283
+  }
+ ]
+}

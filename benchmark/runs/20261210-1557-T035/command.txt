@@ -1,0 +1,15 @@
+# T035 official check, run by the ALT Coordinator in .worktrees/coord, 10 December 2026
+# Step 0
+pwd; git status --short --branch
+git switch -c coord/T035 main
+T=$(date +%Y%m%d-%H%M) && RUN="benchmark/runs/$T-T035" && mkdir -p "$RUN" && echo "$RUN"   # -> benchmark/runs/20261210-1557-T035
+BASE=35100000
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; ls "/Applications/Google Chrome.app" >/dev/null && echo chrome-present; } > "$RUN/env.txt" 2>&1; cat "$RUN/env.txt"
+# Step 1
+.venv/bin/python tools/t035_check.py "$RUN/check" --procs 3 --seed-base $BASE --official > "$RUN/check.log" 2>&1; echo "exit $?"; tail -12 "$RUN/check.log"
+# Step 2
+.venv/bin/python tools/t035_browser.py "$RUN/browser" --compare "$RUN/check" --seed-base $BASE --official > "$RUN/browser.log" 2>&1; echo "exit $?"; tail -9 "$RUN/browser.log"
+# Step 3
+.venv/bin/python tools/t035_criteria.py "$RUN/check" "$RUN/browser" > "$RUN/criteria.txt" 2>&1; echo "exit $?" | tee -a "$RUN/criteria.txt"; cat "$RUN/criteria.txt"
+# Report checks (read only): check/summary.json and browser/summary.json fields; grep of warnings in the logs
+find $RUN -name '*.png' | sort | xargs shasum -a 256 | sed "s#$RUN/##" > $RUN/png_sha256.txt

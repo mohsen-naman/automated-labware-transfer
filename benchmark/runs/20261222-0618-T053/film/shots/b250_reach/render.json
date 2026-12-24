@@ -1,0 +1,29 @@
+{
+ "runs": [
+  {
+   "size": [
+    1920,
+    1080
+   ],
+   "samples": 32,
+   "timing": [
+    {
+     "frames": 24,
+     "wall_s": 140.3,
+     "stopped_for_memory": false,
+     "lowest_free_memory_pct": 53,
+     "view": "closeup",
+     "size": [
+      1920,
+      1080
+     ],
+     "engine": "EEVEE",
+     "build_s": 3.2,
+     "render_s": 132.2,
+     "s_per_frame": 5.509,
+     "samples": 32
+    }
+   ]
+  }
+ ]
+}

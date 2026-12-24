@@ -1,0 +1,5 @@
+# T002 cell check, run from . on main at 3c88780
+git switch main && git switch -c coord/T002
+RUN="benchmark/runs/20261207-1312-T002"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt
+.venv/bin/python tools/t002_cell_check.py "$RUN"

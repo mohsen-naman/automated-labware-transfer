@@ -1,0 +1,216 @@
+{
+ "clips": [
+  {
+   "clip": "bottles_job",
+   "kind": "clean_job",
+   "view": "hero",
+   "camera_mode": "hero",
+   "why": "the top card's media bottle clip: one whole 100 mL job, then one whole 250 mL job, full view, 2x",
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": 30,
+   "speed": 2.0,
+   "segments": [
+    {
+     "item": "bottle100",
+     "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100",
+     "job": 0,
+     "seed_base": 39700000,
+     "replay_check": "matched",
+     "setup_check": "matched",
+     "sim_window": [
+      0.001,
+      57.175
+     ],
+     "frames": 904,
+     "summary": {
+      "text": "All 5 placed \u00b7 worst 1.35 mm",
+      "source": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100/jobs.jsonl, bottle100 job 0: transfers[].placed_ok and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)"
+     },
+     "upright_check": {
+      "limit_deg": 10.0,
+      "worst_tilt_deg": 0.129,
+      "at": [
+       455,
+       "tube_b100_src_1_1"
+      ],
+      "ok": true
+     },
+     "view_check": {
+      "robot_closest_to_image_edge_px": 136.9,
+      "at_state": 27,
+      "robot_closest_to_camera_m": 1.839,
+      "racks_in_use": [
+       "c2_src",
+       "c2_dst",
+       "b100_src",
+       "b100_dst",
+       "b250_src",
+       "b250_dst"
+      ],
+      "racks_closest_to_image_edge_px": 115.2,
+      "states_with_a_rack_cut": 0,
+      "states_checked": 287,
+      "image": [
+       1920,
+       1080
+      ]
+     },
+     "held_frames": [
+      859,
+      903
+     ]
+    },
+    {
+     "item": "bottle250",
+     "run": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250",
+     "job": 0,
+     "seed_base": 39700000,
+     "replay_check": "matched",
+     "setup_check": "matched",
+     "sim_window": [
+      0.001,
+      62.309
+     ],
+     "frames": 981,
+     "summary": {
+      "text": "All 5 placed \u00b7 worst 1.20 mm",
+      "source": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250/jobs.jsonl, bottle250 job 0: transfers[].placed_ok and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)"
+     },
+     "upright_check": {
+      "limit_deg": 10.0,
+      "worst_tilt_deg": 0.144,
+      "at": [
+       588,
+       "tube_b250_src_1_2"
+      ],
+      "ok": true
+     },
+     "view_check": {
+      "robot_closest_to_image_edge_px": 136.9,
+      "at_state": 27,
+      "robot_closest_to_camera_m": 1.965,
+      "racks_in_use": [
+       "c2_src",
+       "c2_dst",
+       "b100_src",
+       "b100_dst",
+       "b250_src",
+       "b250_dst"
+      ],
+      "racks_closest_to_image_edge_px": 115.6,
+      "states_with_a_rack_cut": 0,
+      "states_checked": 312,
+      "image": [
+       1920,
+       1080
+      ]
+     },
+     "held_frames": [
+      1840,
+      1884
+     ]
+    }
+   ],
+   "on_screen": [
+    "100 mL bottle job",
+    "250 mL bottle job",
+    "2\u00d7 speed",
+    "5 bottles",
+    "5 bottles to place",
+    "All 5 placed \u00b7 worst 1.20 mm",
+    "All 5 placed \u00b7 worst 1.35 mm",
+    "Bottle 1 of 5 placed \u00b7 0.35 mm from the slot centre",
+    "Bottle 1 of 5 placed \u00b7 1.35 mm from the slot centre",
+    "Bottle 2 of 5 placed \u00b7 1.13 mm from the slot centre",
+    "Bottle 2 of 5 placed \u00b7 1.20 mm from the slot centre",
+    "Bottle 3 of 5 placed \u00b7 0.63 mm from the slot centre",
+    "Bottle 3 of 5 placed \u00b7 0.99 mm from the slot centre",
+    "Bottle 4 of 5 placed \u00b7 0.64 mm from the slot centre",
+    "Bottle 4 of 5 placed \u00b7 0.72 mm from the slot centre",
+    "Bottle 5 of 5 placed \u00b7 0.61 mm from the slot centre",
+    "Bottle 5 of 5 placed \u00b7 1.18 mm from the slot centre",
+    "Simulation"
+   ],
+   "banned_on_screen": [],
+   "poster": "bottles_job_poster.png",
+   "poster_sha256": "9a519ce99b135f880efee18f5549ecbfdf1bdbff15c3ddfddd36cf9a13525a0a",
+   "poster_frame": 0,
+   "start_still": "bottles_job_start.png",
+   "camera": {
+    "pos": [
+     1.9,
+     -1.55,
+     1.3
+    ],
+    "target": [
+     0.12,
+     0.0,
+     0.25
+    ],
+    "fovy": 33.0,
+    "fstop": 8.0
+   },
+   "blender_timing": [
+    [
+     {
+      "stream": "bottles_job_0",
+      "view": "hero",
+      "size": [
+       1920,
+       1080
+      ],
+      "engine": "EEVEE",
+      "frames": 859,
+      "build_s": 2.0,
+      "render_s": 3304.3,
+      "s_per_frame": 3.847,
+      "samples": 24
+     }
+    ],
+    [
+     {
+      "stream": "bottles_job_1",
+      "view": "hero",
+      "size": [
+       1920,
+       1080
+      ],
+      "engine": "EEVEE",
+      "frames": 936,
+      "build_s": 2.0,
+      "render_s": 3247.0,
+      "s_per_frame": 3.469,
+      "samples": 24
+     }
+    ]
+   ],
+   "ok": true,
+   "usable": true,
+   "not_usable_because": [],
+   "frames": 1885,
+   "video_s": 62.8,
+   "file": "bottles_job.mp4",
+   "bytes": 10046817,
+   "sha256": "8dd1602d83ae45c5ba2dd2d97df4fa3ce3bd7692adb1f4cc1fc64571083fa0a8",
+   "bitrate_kbps": 1500,
+   "over_d24_clip_limit": false,
+   "wall_s": 6661.0
+  }
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "quick": false,
+ "posters_only": false,
+ "runs": {
+  "bottle100": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle100",
+  "bottle250": ".worktrees/coord/benchmark/runs/20261211-1345-T039d/clean_bottle250"
+ },
+ "fault_runs": {},
+ "wall_s": 6714.8
+}

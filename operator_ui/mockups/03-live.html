@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Live (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { padding-bottom: 18px; }
+  .feed { display: flex; align-items: center; gap: 10px; font-size: 16px; color: var(--text); min-width: 0; }
+  .feed .tag { flex: none; }
+  .feed span.txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="3" data-state="running" data-clock="14:04"></header>
+
+<main id="live"></main>
+
+<footer class="bar-bottom">
+  <button class="btn"><i data-i="pause"></i>Pause</button>
+  <span class="spacer"></span>
+  <button class="btn stop"><i data-i="stop"></i>Stop</button>
+</footer>
+
+<script>
+  /* The sample job after 12 tubes; C1 is being carried. */
+  document.getElementById("live").innerHTML = TT.liveHTML({ done: 12, step: "carry", into: 2.6, notices: 1,
+    feed: [["14:03", "notice", "B3 not moved: Destination B3 was not empty."]] });
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# T052e, Coordinator B, folder .worktrees/coord-b, branch coord/T052e from main 64daf98
+cd .worktrees/coord-b && git switch -c coord/T052e main
+R=benchmark/runs/20261217-0546-T052e
+L=benchmark/runs/20261216-2150-T052c/layouts      # T052c's recording: read only
+git status --short $L      # must be empty
+nice -n 10 .venv/bin/python operator_ui/demo/build.py benchmark/runs/20261211-1051-T035-demo/library,benchmark/runs/20261215-2010-T045/library-items benchmark/runs/20261211-1051-T035-demo/cell.json,benchmark/runs/20261215-2010-T045/cell-items.json $R/demo --official --own T035,T052 --layouts $L 2>&1 | tee $R/build.log
+# browser check only if free memory >= 30 % and no other browser check running
+nice -n 10 .venv/bin/python tools/t035_demo_check.py browser $R/demo $R/browser 2>&1 | tee $R/check.log

@@ -1,0 +1,206 @@
+{
+  "clean": {
+    "planned": 300,
+    "transfers": 264,
+    "succeeded": 264,
+    "success_ci95": [
+      0.9857,
+      1.0
+    ],
+    "false_stops": 0,
+    "false_stop_ci95": [
+      0.0,
+      0.0143
+    ],
+    "classes": {
+      "completed": 264,
+      "flagged": 0,
+      "safe_stop": 0,
+      "silent_failure": 0,
+      "unsafe": 0,
+      "not_attempted": 0
+    },
+    "audit_seated_agrees": 264,
+    "cycle_s": {
+      "mean": 12.438,
+      "p50": 12.341,
+      "p95": 15.149,
+      "max": 15.876
+    },
+    "memory_chain_ok": false
+  },
+  "faults": {
+    "missing": {
+      "planned": 50,
+      "cases": 49,
+      "classes": {
+        "completed": 49,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.9273,
+        1.0
+      ],
+      "safe_or_completed": 49,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true
+    },
+    "slip_lift": {
+      "planned": 50,
+      "cases": 49,
+      "classes": {
+        "completed": 2,
+        "flagged": 0,
+        "safe_stop": 47,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.0113,
+        0.1371
+      ],
+      "safe_or_completed": 49,
+      "safe_stop_tube_fallen": 1,
+      "memory_chain_ok": true
+    },
+    "slip_carry": {
+      "planned": 50,
+      "cases": 48,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 47,
+        "silent_failure": 0,
+        "unsafe": 1
+      },
+      "completed_ci95": [
+        0.0,
+        0.0741
+      ],
+      "safe_or_completed": 47,
+      "safe_stop_tube_fallen": 11,
+      "memory_chain_ok": true
+    },
+    "blocked": {
+      "planned": 50,
+      "cases": 48,
+      "classes": {
+        "completed": 48,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.9259,
+        1.0
+      ],
+      "safe_or_completed": 48,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true
+    },
+    "shifted": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 50,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 0,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.9286,
+        1.0
+      ],
+      "safe_or_completed": 50,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true
+    }
+  },
+  "errors": [
+    {
+      "kind": "clean",
+      "index": 1,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_4', 'r15_src', -0.28), ('tube_r15_src_1_4', 'r15_src', -0.28), ('tube_r15_src_1_4', 'r15_src', -0.28)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 210, in run_clean_job\n    res, q = t7.transfer(job, src, PAIRS[src], slot, q)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_4', 'r15_src', -0.28), ('tube_r15_src_1_4', 'r15_src', -0.28), ('tube_r15_src_1_4', 'r15_src', -0.28)]\n",
+      "wall_s": 18.3
+    },
+    {
+      "kind": "clean",
+      "index": 16,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_0_4', 'r15_src', -0.05), ('tube_r15_src_0_4', 'r15_src', -0.05)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 210, in run_clean_job\n    res, q = t7.transfer(job, src, PAIRS[src], slot, q)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_0_4', 'r15_src', -0.05), ('tube_r15_src_0_4', 'r15_src', -0.05)]\n",
+      "wall_s": 65.3
+    },
+    {
+      "kind": "clean",
+      "index": 23,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_2_0', 'r15_src', -0.24), ('tube_r15_src_2_0', 'r15_src', -0.24), ('tube_r15_src_2_0', 'r15_src', -0.24)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 210, in run_clean_job\n    res, q = t7.transfer(job, src, PAIRS[src], slot, q)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_2_0', 'r15_src', -0.24), ('tube_r15_src_2_0', 'r15_src', -0.24), ('tube_r15_src_2_0', 'r15_src', -0.24)]\n",
+      "wall_s": 46.5
+    },
+    {
+      "kind": "slip_carry",
+      "index": 3,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_5', 'r15_src', -0.01), ('tube_r15_src_1_5', 'r15_src', -0.01), ('tube_r15_src_1_5', 'r15_src', -0.01)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 277, in run_fault_case\n    res, q = t7.transfer(job, src, dst, slot, q, None)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_5', 'r15_src', -0.01), ('tube_r15_src_1_5', 'r15_src', -0.01), ('tube_r15_src_1_5', 'r15_src', -0.01)]\n",
+      "wall_s": 3.8
+    },
+    {
+      "kind": "slip_lift",
+      "index": 6,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_5', 'r15_src', -0.14), ('tube_r15_src_1_5', 'r15_src', -0.14), ('tube_r15_src_1_5', 'r15_src', -0.14)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 277, in run_fault_case\n    res, q = t7.transfer(job, src, dst, slot, q, None)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_1_5', 'r15_src', -0.14), ('tube_r15_src_1_5', 'r15_src', -0.14), ('tube_r15_src_1_5', 'r15_src', -0.14)]\n",
+      "wall_s": 3.8
+    },
+    {
+      "kind": "slip_carry",
+      "index": 9,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_4', 'r15_src', -0.06), ('tube_r15_src_3_4', 'r15_src', -0.06)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 277, in run_fault_case\n    res, q = t7.transfer(job, src, dst, slot, q, None)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_4', 'r15_src', -0.06), ('tube_r15_src_3_4', 'r15_src', -0.06)]\n",
+      "wall_s": 3.6
+    },
+    {
+      "kind": "blocked",
+      "index": 15,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_2', 'r15_src', -0.18), ('tube_r15_src_3_2', 'r15_src', -0.18), ('tube_r15_src_3_2', 'r15_src', -0.18)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 277, in run_fault_case\n    res, q = t7.transfer(job, src, dst, slot, q, None)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_2', 'r15_src', -0.18), ('tube_r15_src_3_2', 'r15_src', -0.18), ('tube_r15_src_3_2', 'r15_src', -0.18)]\n",
+      "wall_s": 3.7
+    },
+    {
+      "kind": "blocked",
+      "index": 36,
+      "error": "PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_2', 'r15_src', -0.11), ('tube_r15_src_3_2', 'r15_src', -0.11)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 283, in run_fault_case\n    f, q = t7.transfer(job, src, dst, follow_slot, q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/46: [('tube_r15_src_3_2', 'r15_src', -0.11), ('tube_r15_src_3_2', 'r15_src', -0.11)]\n",
+      "wall_s": 8.7
+    },
+    {
+      "kind": "missing",
+      "index": 49,
+      "error": "PlanError: cartesian path collides at step 1/47: [('tube_r50_src_1_1', 'r50_src', -0.08), ('tube_r50_src_1_1', 'r50_src', -0.08), ('tube_r50_src_1_1', 'r50_src', -0.08)]",
+      "trace": "Traceback (most recent call last):\n  File \".worktrees/coord/tools/t008_study.py\", line 440, in main\n    row = run_clean_job(cell, seed_base, i) if kind == \"clean\" else run_fault_case(cell, seed_base, kind, i)\n                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t008_study.py\", line 283, in run_fault_case\n    f, q = t7.transfer(job, src, dst, follow_slot, q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/tools/t007_recovery_check.py\", line 267, in transfer\n    lift = tr.plan_lift(p, src, slot, q_grasp, grip_q(c, d), cap_off, yaw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/transfer.py\", line 70, in plan_lift\n    return planner.cartesian_path(cap, [cap[0], cap[1], TRANSIT_Z], down(yaw), q_grasp, FINE_STEP, grip_closed_q)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".worktrees/coord/controller/planner.py\", line 238, in cartesian_path\n    raise PlanError(f\"cartesian path collides at step {k}/{n}: {hits[:3]}\")\nplanner.PlanError: cartesian path collides at step 1/47: [('tube_r50_src_1_1', 'r50_src', -0.08), ('tube_r50_src_1_1', 'r50_src', -0.08), ('tube_r50_src_1_1', 'r50_src', -0.08)]\n",
+      "wall_s": 3.5
+    }
+  ],
+  "rack_offsets": {
+    "measurements": 1596,
+    "error_mm": {
+      "mean": 0.23,
+      "p95": 0.44,
+      "max": 0.84
+    },
+    "corrections_applied": 908
+  },
+  "totals": {
+    "cases": 508,
+    "silent_failures": 0,
+    "unsafe": 1,
+    "errors": 9
+  },
+  "registered_run": true,
+  "wall_min": 59.2
+}

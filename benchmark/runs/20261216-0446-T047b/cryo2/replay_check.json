@@ -1,0 +1,88 @@
+[
+ {
+  "run": ".worktrees/coord-b/benchmark/runs/20261214-1211-T039e/faults_cryo2",
+  "item": "cryo2",
+  "kind": "blocked",
+  "index": 0,
+  "seed_base": 39900000,
+  "chosen": "the run's first blocked case of class returned_reported, returned at the first try (actions destination_not_empty > returned_to_source > operator_notified), follow-up placed",
+  "check": {
+   "status": "matched",
+   "diffs": {},
+   "fields_compared": [
+    "tube",
+    "outcome",
+    "actions",
+    "placed_at",
+    "tilt_deg",
+    "robot_contact_steps",
+    "max_neighbour_move_mm",
+    "cycle_s",
+    "would_act",
+    "rest_wait_s",
+    "robot_cycle_s",
+    "returned_seat_xy_err_mm",
+    "returned_seat_z_err_mm",
+    "returned_seated",
+    "checkpoints",
+    "item",
+    "kind",
+    "index",
+    "source",
+    "params",
+    "conditions",
+    "follow_up",
+    "tube_final",
+    "fault_triggered",
+    "blocker_move_mm",
+    "memory_chain_ok",
+    "corrections_applied",
+    "offsets_again",
+    "relook",
+    "held_retreat_z",
+    "look_move",
+    "probe",
+    "plan_errors",
+    "class",
+    "final_pose",
+    "word",
+    "recovery",
+    "after_place",
+    "set_downs",
+    "drop_safe",
+    "rack_check_min_share",
+    "rack_moved_detections",
+    "rack_checks_hidden",
+    "rack_checks_n",
+    "relocations_n",
+    "not_transferred",
+    "layout"
+   ],
+   "fields_not_in_record": []
+  },
+  "setup_check": {
+   "status": "matched",
+   "diffs": {},
+   "fields": [
+    "fast_settings",
+    "grip_by_weight",
+    "settings"
+   ]
+  },
+  "replay_wall_s": 12.4,
+  "record": {
+   "class": "returned_reported",
+   "outcome": "operator notified: destination c2_dst [4, 0] occupied, tube returned to its source slot, not transferred",
+   "follow_up": {
+    "tube": "tube_c2_src_0_2",
+    "outcome": "placed with correction",
+    "seated": true,
+    "robot_contact_steps": 0,
+    "seat_xy_err_mm": 0.35,
+    "ok": true,
+    "plan_errors": []
+   }
+  },
+  "transfers": []
+ }
+]

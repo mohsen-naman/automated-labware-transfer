@@ -1,0 +1,653 @@
+{
+  "format": "tube-transfer-report/1",
+  "job": {
+    "format": "tube-transfer-job/1",
+    "job_id": "J-B-tube50-2",
+    "created": "2026-12-16T10:34:31",
+    "tube_size_ml": 50,
+    "from_rack": "r50_src",
+    "to_rack": "r50_dst",
+    "tubes": "all",
+    "slot_map": "same",
+    "order": "rows",
+    "loads": 1,
+    "operator": "Check",
+    "layout": {
+      "format": "labware-layout/1",
+      "name": "Drawn tube50 2",
+      "cell": "tubes",
+      "holders": {
+        "r15_src": "F-near",
+        "r15_dst": "BL-near",
+        "r15_aux": "B-near",
+        "r50_src": "R-far",
+        "r50_dst": "FL-near",
+        "r50_aux": "FR-near"
+      },
+      "saved": "2026-12-16T10:34:31",
+      "id": "drawn-tube50-2"
+    }
+  },
+  "cell": "Cell 1",
+  "settings": "V2",
+  "started": "2026-12-16T10:34:31",
+  "finished": "2026-12-16T10:35:56.595",
+  "end": "done",
+  "precheck": [
+    {
+      "phase": "rest",
+      "t_job_s": 0.0,
+      "wall": "10:34:31",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 50 mL and Destination 50 mL found in their places",
+          "phase": "rest"
+        },
+        {
+          "name": "tube_size",
+          "result": "pass",
+          "detail": "12 caps measured: all 50 mL",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "tubes_to_move",
+          "result": "pass",
+          "detail": "12 of 12 chosen slots hold a tube",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "rest"
+        },
+        {
+          "name": "gripper",
+          "result": "pass",
+          "detail": "open, 85 mm",
+          "phase": "rest"
+        },
+        {
+          "name": "arm",
+          "result": "pass",
+          "detail": "at its resting pose",
+          "phase": "rest"
+        }
+      ]
+    },
+    {
+      "phase": "look",
+      "t_job_s": 4.092,
+      "wall": "10:34:35",
+      "result": "pass",
+      "items": [
+        {
+          "name": "racks",
+          "result": "pass",
+          "detail": "Source 50 mL and Destination 50 mL found in their places",
+          "phase": "look"
+        },
+        {
+          "name": "tube_size",
+          "result": "pass",
+          "detail": "12 caps measured: all 50 mL",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "tubes_to_move",
+          "result": "pass",
+          "detail": "12 of 12 chosen slots hold a tube",
+          "slots": [],
+          "phase": "look"
+        },
+        {
+          "name": "destination_slots",
+          "result": "pass",
+          "detail": "12 of 12 free",
+          "slots": [],
+          "phase": "look"
+        }
+      ]
+    }
+  ],
+  "swaps": [],
+  "summary": {
+    "planned": 12,
+    "moved": 12,
+    "not_moved": 0,
+    "unconfirmed": 0,
+    "notices": 0,
+    "stops": 0,
+    "info": 0,
+    "tube_time_s": 77.97,
+    "job_s": 85.595,
+    "working_s": 85.233,
+    "waited_s": 0.362
+  },
+  "tubes": [
+    {
+      "line": 1,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "A1"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "A1"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "A1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 4.09,
+      "cell_time_s": 5.65,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "A1"
+          ],
+          "robot_cycle_s": 5.648
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "A2"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "A2"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "A2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 9.74,
+      "cell_time_s": 6.27,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "A2"
+          ],
+          "robot_cycle_s": 6.273
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "A3"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "A3"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "A3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 16.01,
+      "cell_time_s": 6.12,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "A3"
+          ],
+          "robot_cycle_s": 6.116
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "A4"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "A4"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "A4"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 22.13,
+      "cell_time_s": 6.17,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "A4"
+          ],
+          "robot_cycle_s": 6.17
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "B1"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "B1"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "B1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 28.3,
+      "cell_time_s": 7.58,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "B1"
+          ],
+          "robot_cycle_s": 7.584
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "B2"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "B2"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "B2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 35.88,
+      "cell_time_s": 6.25,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "B2"
+          ],
+          "robot_cycle_s": 6.249
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "B3"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "B3"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "B3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 42.13,
+      "cell_time_s": 6.25,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "B3"
+          ],
+          "robot_cycle_s": 6.251
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "B4"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "B4"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "B4"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 48.38,
+      "cell_time_s": 6.11,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "B4"
+          ],
+          "robot_cycle_s": 6.114
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "C1"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "C1"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "C1"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 54.5,
+      "cell_time_s": 7.61,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "C1"
+          ],
+          "robot_cycle_s": 7.614
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "C2"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "C2"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "C2"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 62.11,
+      "cell_time_s": 6.37,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "C2"
+          ],
+          "robot_cycle_s": 6.37
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "C3"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "C3"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "C3"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 68.48,
+      "cell_time_s": 6.23,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "C3"
+          ],
+          "robot_cycle_s": 6.226
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "load": 1,
+      "from": {
+        "rack": "r50_src",
+        "slot": "C4"
+      },
+      "to": {
+        "rack": "r50_dst",
+        "slot": "C4"
+      },
+      "final": {
+        "rack": "r50_dst",
+        "slot": "C4"
+      },
+      "result": "moved",
+      "reason": null,
+      "camera_after": "seated",
+      "start_s": 74.71,
+      "cell_time_s": 7.36,
+      "messages": [],
+      "note": "",
+      "stops": [],
+      "attempts": [
+        {
+          "outcome": "placed with correction",
+          "actions": [],
+          "placed_at": [
+            "r50_dst",
+            "C4"
+          ],
+          "robot_cycle_s": 7.358
+        }
+      ]
+    }
+  ],
+  "messages": [],
+  "events": [
+    {
+      "t_job_s": 0.0,
+      "wall": "10:34:31",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 0.362,
+      "wall": "10:34:31",
+      "state": "running"
+    },
+    {
+      "t_job_s": 4.092,
+      "wall": "10:34:35",
+      "state": "checking"
+    },
+    {
+      "t_job_s": 4.092,
+      "wall": "10:34:35",
+      "state": "running"
+    },
+    {
+      "t_job_s": 85.595,
+      "wall": "10:35:56",
+      "state": "done"
+    }
+  ],
+  "final_error": null,
+  "development": null,
+  "layout": {
+    "name": "Drawn tube50 2",
+    "built_in": false,
+    "places": {
+      "r15_src": 5,
+      "r15_dst": 2,
+      "r15_aux": 1,
+      "r50_src": 15,
+      "r50_dst": 4,
+      "r50_aux": 6
+    },
+    "racks": {
+      "r15_src": [
+        "rack15",
+        [
+          0.0,
+          0.5
+        ],
+        true
+      ],
+      "r15_dst": [
+        "rack15",
+        [
+          -0.3536,
+          -0.3536
+        ],
+        false
+      ],
+      "r15_aux": [
+        "rack15",
+        [
+          0.0,
+          -0.5
+        ],
+        false
+      ],
+      "r50_src": [
+        "rack50",
+        [
+          0.58,
+          0.0
+        ],
+        true
+      ],
+      "r50_dst": [
+        "rack50",
+        [
+          -0.3536,
+          0.3536
+        ],
+        false
+      ],
+      "r50_aux": [
+        "rack50",
+        [
+          0.3536,
+          0.3536
+        ],
+        false
+      ]
+    },
+    "park": [
+      0.2546,
+      -0.2546,
+      0.45
+    ]
+  }
+}

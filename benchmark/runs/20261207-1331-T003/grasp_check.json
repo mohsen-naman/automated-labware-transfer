@@ -1,0 +1,383 @@
+{
+  "setup": {
+    "ok": true,
+    "value": {
+      "plan_margin_mm": 2.0,
+      "transit_z_m": 0.3,
+      "grasp_yaw_deg": 45.0,
+      "home_in_family": true,
+      "home_collisions": []
+    },
+    "seconds": 0.28
+  },
+  "gripper_calibration": {
+    "ok": true,
+    "value": [
+      {
+        "ctrl": 0,
+        "inner_gap_mm": 85.14
+      },
+      {
+        "ctrl": 25,
+        "inner_gap_mm": 77.82
+      },
+      {
+        "ctrl": 50,
+        "inner_gap_mm": 70.11
+      },
+      {
+        "ctrl": 75,
+        "inner_gap_mm": 62.03
+      },
+      {
+        "ctrl": 100,
+        "inner_gap_mm": 53.64
+      },
+      {
+        "ctrl": 125,
+        "inner_gap_mm": 44.98
+      },
+      {
+        "ctrl": 150,
+        "inner_gap_mm": 36.11
+      },
+      {
+        "ctrl": 175,
+        "inner_gap_mm": 27.06
+      },
+      {
+        "ctrl": 200,
+        "inner_gap_mm": 17.89
+      },
+      {
+        "ctrl": 225,
+        "inner_gap_mm": 8.66
+      },
+      {
+        "ctrl": 250,
+        "inner_gap_mm": 0.5
+      }
+    ],
+    "seconds": 1.7
+  },
+  "open_grip": {
+    "ok": true,
+    "value": {
+      "15ml": {
+        "ctrl": 175.2,
+        "joint_q": [
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528,
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528
+        ]
+      },
+      "50ml": {
+        "ctrl": 139.0,
+        "joint_q": [
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194,
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194
+        ]
+      }
+    },
+    "seconds": 0.94
+  },
+  "planned_reach": {
+    "ok": true,
+    "value": {
+      "r15_src": {
+        "planned": 24,
+        "slots": 24,
+        "failed": []
+      },
+      "r15_dst": {
+        "planned": 24,
+        "slots": 24,
+        "failed": []
+      },
+      "r15_aux": {
+        "planned": 24,
+        "slots": 24,
+        "failed": []
+      },
+      "r50_src": {
+        "planned": 12,
+        "slots": 12,
+        "failed": []
+      },
+      "r50_dst": {
+        "planned": 12,
+        "slots": 12,
+        "failed": []
+      },
+      "r50_aux": {
+        "planned": 12,
+        "slots": 12,
+        "failed": []
+      }
+    },
+    "seconds": 2.71
+  },
+  "grasp_15ml_full": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r15_src_1_2",
+      "fill": 1.0,
+      "open_ctrl": 175.2,
+      "q_transit": [
+        -4.142,
+        -1.466,
+        1.542,
+        -1.647,
+        -1.571,
+        2.927
+      ],
+      "q_grasp": [
+        -4.142,
+        -1.334,
+        1.877,
+        -2.113,
+        -1.571,
+        2.927
+      ],
+      "waypoints": {
+        "transit": 59,
+        "approach": 11,
+        "descend": 21,
+        "lift": 30
+      },
+      "tracking": {
+        "transit": {
+          "err_rad": 0.00113,
+          "wait_s": 1.0
+        },
+        "approach": {
+          "err_rad": 0.00098,
+          "wait_s": 0.72
+        },
+        "descend": {
+          "err_rad": 0.00097,
+          "wait_s": 0.76
+        },
+        "lift": {
+          "err_rad": 0.00095,
+          "wait_s": 0.76
+        }
+      },
+      "rise_mm": 119.8,
+      "slip_mm": 0.03,
+      "tilt_deg": 0.04,
+      "max_neighbour_move_mm": 0.0,
+      "worst_neighbour": "tube_r15_src_1_0",
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 0,
+      "robot_contact_steps": 0,
+      "robot_contact_steps_by_phase": {},
+      "first": null,
+      "sim_time_s": 11.334,
+      "pass": true,
+      "pass_strict": true,
+      "image": "grasp_15ml_full.png"
+    },
+    "seconds": 4.82
+  },
+  "grasp_15ml_empty": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r15_src_1_3",
+      "fill": 0.0,
+      "open_ctrl": 175.2,
+      "q_transit": [
+        -4.103,
+        -1.524,
+        1.605,
+        -1.652,
+        -1.571,
+        2.965
+      ],
+      "q_grasp": [
+        -4.103,
+        -1.387,
+        1.944,
+        -2.127,
+        -1.571,
+        2.965
+      ],
+      "waypoints": {
+        "transit": 60,
+        "approach": 11,
+        "descend": 21,
+        "lift": 30
+      },
+      "tracking": {
+        "transit": {
+          "err_rad": 0.00112,
+          "wait_s": 1.0
+        },
+        "approach": {
+          "err_rad": 0.00095,
+          "wait_s": 0.73
+        },
+        "descend": {
+          "err_rad": 0.00095,
+          "wait_s": 0.77
+        },
+        "lift": {
+          "err_rad": 0.00099,
+          "wait_s": 0.77
+        }
+      },
+      "rise_mm": 120.0,
+      "slip_mm": 0.11,
+      "tilt_deg": 0.01,
+      "max_neighbour_move_mm": 0.0,
+      "worst_neighbour": "tube_r15_src_3_3",
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 0,
+      "robot_contact_steps": 0,
+      "robot_contact_steps_by_phase": {},
+      "first": null,
+      "sim_time_s": 11.392,
+      "pass": true,
+      "pass_strict": true,
+      "image": "grasp_15ml_empty.png"
+    },
+    "seconds": 4.69
+  },
+  "grasp_50ml_full": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r50_src_1_1",
+      "fill": 1.0,
+      "open_ctrl": 139.0,
+      "q_transit": [
+        1.409,
+        -1.526,
+        1.607,
+        -1.653,
+        -1.57,
+        2.194
+      ],
+      "q_grasp": [
+        1.409,
+        -1.38,
+        1.953,
+        -2.144,
+        -1.571,
+        2.194
+      ],
+      "waypoints": {
+        "transit": 60,
+        "approach": 11,
+        "descend": 20,
+        "lift": 30
+      },
+      "tracking": {
+        "transit": {
+          "err_rad": 0.00106,
+          "wait_s": 1.0
+        },
+        "approach": {
+          "err_rad": 0.00096,
+          "wait_s": 0.74
+        },
+        "descend": {
+          "err_rad": 0.001,
+          "wait_s": 0.77
+        },
+        "lift": {
+          "err_rad": 0.00097,
+          "wait_s": 0.76
+        }
+      },
+      "rise_mm": 119.5,
+      "slip_mm": 0.09,
+      "tilt_deg": 0.09,
+      "max_neighbour_move_mm": 0.0,
+      "worst_neighbour": "tube_r15_src_1_0",
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 0,
+      "robot_contact_steps": 0,
+      "robot_contact_steps_by_phase": {},
+      "first": null,
+      "sim_time_s": 11.347,
+      "pass": true,
+      "pass_strict": true,
+      "image": "grasp_50ml_full.png"
+    },
+    "seconds": 4.74
+  },
+  "grasp_50ml_empty": {
+    "ok": true,
+    "value": {
+      "tube": "tube_r50_src_1_2",
+      "fill": 0.0,
+      "open_ctrl": 139.0,
+      "q_transit": [
+        1.391,
+        -1.647,
+        1.727,
+        -1.651,
+        -1.57,
+        2.176
+      ],
+      "q_grasp": [
+        1.391,
+        -1.493,
+        2.085,
+        -2.163,
+        -1.571,
+        2.177
+      ],
+      "waypoints": {
+        "transit": 60,
+        "approach": 11,
+        "descend": 20,
+        "lift": 30
+      },
+      "tracking": {
+        "transit": {
+          "err_rad": 0.00107,
+          "wait_s": 1.0
+        },
+        "approach": {
+          "err_rad": 0.00096,
+          "wait_s": 0.75
+        },
+        "descend": {
+          "err_rad": 0.00097,
+          "wait_s": 0.79
+        },
+        "lift": {
+          "err_rad": 0.00096,
+          "wait_s": 0.79
+        }
+      },
+      "rise_mm": 119.9,
+      "slip_mm": 0.05,
+      "tilt_deg": 0.01,
+      "max_neighbour_move_mm": 0.0,
+      "worst_neighbour": "tube_r15_src_1_0",
+      "neighbour_tube_steps": 0,
+      "arm_contact_steps": 0,
+      "robot_contact_steps": 0,
+      "robot_contact_steps_by_phase": {},
+      "first": null,
+      "sim_time_s": 11.354,
+      "pass": true,
+      "pass_strict": true,
+      "image": "grasp_50ml_empty.png"
+    },
+    "seconds": 4.71
+  }
+}

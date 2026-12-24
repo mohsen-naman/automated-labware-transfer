@@ -1,0 +1,227 @@
+{
+ "run": {
+  "command": "python tools/t035_demo_check.py browser benchmark/runs/20261217-0546-T052e/demo benchmark/runs/20261217-0546-T052e/browser",
+  "cwd": ".worktrees/coord-b",
+  "commit": "64daf989f700bf8598e0b55ceff5d724d938a7e0",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": null,
+  "official": false
+ },
+ "demo": ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/demo",
+ "size": {
+  "total_bytes": 3226902,
+  "total_mb": 3.23,
+  "under_limit": true,
+  "manifest_ok": true,
+  "mismatch": [],
+  "unlisted": [],
+  "by_file": {
+   "app.css": 13865,
+   "app.js": 67809,
+   "data-15.js": 1267038,
+   "data-50.js": 279922,
+   "data-bottle100--layout-1.js": 39750,
+   "data-bottle100--layout-2.js": 59330,
+   "data-bottle100.js": 128061,
+   "data-bottle250--layout-1.js": 39518,
+   "data-bottle250--layout-2.js": 62290,
+   "data-bottle250.js": 137665,
+   "data-cell.js": 572217,
+   "data-cryo2--layout-1.js": 52274,
+   "data-cryo2--layout-2.js": 49350,
+   "data-cryo2.js": 352145,
+   "data-layouts.js": 1848,
+   "demo-manifest.json": 12445,
+   "demo.js": 12275,
+   "engine.js": 45039,
+   "index.html": 1232,
+   "report-css.js": 2541,
+   "robot-model-licence.txt": 2994,
+   "style.css": 13141,
+   "view3d.js": 14153
+  }
+ },
+ "sessions": {
+  "file": {
+   "window": [
+    1440,
+    900
+   ],
+   "base": "file",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "view": "pass",
+    "pause": "pass",
+    "stop": "pass",
+    "swap": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass",
+    "items": "pass",
+    "hook": "pass",
+    "layout": "pass"
+   },
+   "problems": [],
+   "taps": 110,
+   "screenshots": [
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/01-hook-default.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/02-job-15.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/03-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/04-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/05-paused.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/06-report-15.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/07-job-50.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/08-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/09-swap.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/10-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/11-report-50.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/12-job-cryo2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/13-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/14-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/15-live-look-after-place.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/16-paused.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/17-report-cryo2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/18-job-bottle250.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/19-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/20-swap.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/21-report-bottle250.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/22-layout-standard.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/23-layout-random-layout-1.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/24-layout-random-layout-2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/25-layout-too-close.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/26-layout-out-of-reach.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/27-layout-off-the-spots.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/28-layout-unrecorded.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/29-job-with-layout.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/30-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/31-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/32-report-cryo2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/33-layout-standard.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/34-layout-random-layout-1.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/35-layout-random-layout-2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/36-layout-too-close.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/37-layout-out-of-reach.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/38-layout-off-the-spots.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/39-layout-unrecorded.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/40-job-with-layout.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/41-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/42-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/file/43-report-bottle250.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 900,
+     "s": 1.125,
+     "sw": 1440,
+     "sh": 900,
+     "ok": true
+    },
+    "layout_jobs": [
+     {
+      "layout": "Random layout 1",
+      "type": "cryo2",
+      "key": "cryo2@layout-1",
+      "moved": 12
+     },
+     {
+      "layout": "Random layout 2",
+      "type": "bottle250",
+      "key": "bottle250@layout-2",
+      "moved": 6
+     }
+    ],
+    "resources": 20
+   }
+  },
+  "web": {
+   "window": [
+    390,
+    844
+   ],
+   "base": "static web folder",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "view": "pass",
+    "pause": "pass",
+    "stop": "pass",
+    "swap": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass",
+    "items": "pass",
+    "hook": "pass",
+    "layout": "pass"
+   },
+   "problems": [],
+   "taps": 61,
+   "screenshots": [
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/01-hook-default.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/02-job-50.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/03-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/04-swap.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/05-report-50.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/06-job-15.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/07-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/08-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/09-view-turned.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/10-report-15.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/11-job-bottle100.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/12-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/13-live-look-after-place.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/14-report-bottle100.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/15-layout-standard.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/16-layout-random-layout-1.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/17-layout-random-layout-2.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/18-layout-too-close.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/19-layout-out-of-reach.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/20-layout-off-the-spots.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/21-layout-unrecorded.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/22-job-with-layout.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/23-check.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/24-live.png",
+    ".worktrees/coord-b/benchmark/runs/20261217-0546-T052e/browser/web/25-report-bottle100.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 300,
+     "w": 390,
+     "h": 243.75,
+     "s": 0.3046875,
+     "sw": 390,
+     "sh": 844,
+     "ok": true
+    },
+    "layout_jobs": [
+     {
+      "layout": "Random layout 1",
+      "type": "bottle100",
+      "key": "bottle100@layout-1",
+      "moved": 6
+     }
+    ],
+    "resources": 40
+   }
+  }
+ },
+ "wall_s_indicative": 353.9,
+ "all_pass": true
+}

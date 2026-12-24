@@ -1,0 +1,129 @@
+{
+ "shot": "b250_carry2",
+ "ok": true,
+ "why": "orbit around the arm as it brings the bottle to the plate",
+ "source": "T039d-bottle250",
+ "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 100,
+ "fps": 30,
+ "video_s": 3.333,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 4,
+ "item": "b250",
+ "sim_window_s": [
+  54.725,
+  58.025
+ ],
+ "start": [
+  "phase_end",
+  4,
+  "lift",
+  3.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 1.2,
+     "az_rel": -130,
+     "el": 34,
+     "fovy": 34
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 1.1,
+     "az_rel": -50,
+     "el": 30,
+     "fovy": 34
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.1",
+   "0.06"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   -0.2112,
+   -0.7784,
+   0.7858
+  ],
+  "last_pos": [
+   0.7194,
+   -1.2656,
+   0.6642
+  ],
+  "first_dir": [
+   0.4881,
+   0.6701,
+   -0.5592
+  ],
+  "last_dir": [
+   -0.6009,
+   0.6237,
+   -0.5
+  ],
+  "lowest_z": 0.6642,
+  "focus_m": [
+   1.1,
+   1.2
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.087,
+  "at": [
+   51,
+   "tube_b250_src_1_1"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039d-bottle250",
+  "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+  "job": 0,
+  "seed_base": 39700000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 5,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "17d5a56",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "2b9506448b38646e5a89107b5a81443a26c5c39e7b612bfe4a5cd4fdaab66328"
+}

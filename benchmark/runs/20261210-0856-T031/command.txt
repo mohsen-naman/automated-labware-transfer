@@ -1,0 +1,6 @@
+t014_render_compare.py benchmark/runs/20261210-0856-T031 --clips v2_missing [--check-only]
+# Run by the ALT Coordinator in .worktrees/coord, 10 December 2026, branch coord/T031 from main def1ded
+.venv/bin/python tools/t014_render_compare.py benchmark/runs/20261210-0856-T031 --clips v2_missing --check-only 2>&1 | tee benchmark/runs/20261210-0856-T031/check_log.txt   # 08:56:52-08:57:01
+.venv/bin/python tools/t014_render_compare.py benchmark/runs/20261210-0856-T031 --clips v2_missing 2>&1 | tee benchmark/runs/20261210-0856-T031/render_log.txt          # 08:57:03-09:09:40
+# Checks (read only): shasum -a 256 of the mp4, poster and stills against render_manifest.json; on_screen strings and captions searched for the banned words;
+# frames at 0.1, 2.0, 4.5, 6.5, 8.5 and 10.9 s grabbed with an AVFoundation script into the session scratchpad (not committed)

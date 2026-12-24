@@ -1,0 +1,21 @@
+# T045, ALT Coordinator B, .worktrees/coord-b on coord/T045 (from main b1da1d9)
+git switch -c coord/T045 main
+R=benchmark/runs/20261215-2010-T045; mkdir -p "$R"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; echo "node $(node --version 2>&1)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$R/env.txt" 2>&1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+T=benchmark/runs/20261211-1051-T035-demo
+SEED=45350000; JOBSEED=45350777
+# step 1
+.venv/bin/python operator_ui/demo/record_library.py $R/library-items --seed-base $SEED --official --procs 3 --sizes cryo2,bottle100,bottle250 > $R/library-items.log 2>&1
+# step 2
+.venv/bin/python operator_ui/demo/export_cell.py $R/cell-items.json --seed-base $SEED --official --cell items > $R/cell-items.log 2>&1
+# step 3 needs the reviewed tube library's .json.gz files (not committed). By the Main Reviewer's choice (b), library/15, library/50 and library/tasks were copied from .worktrees/coord/$T/library into this folder's $T/library (untracked, cp -Rn); the 224 manifest files were checked against the manifest SHA-256 (224/224 match), and diff -rq showed all 665 files identical to the source.
+# step 3
+.venv/bin/python operator_ui/demo/build.py $T/library,$R/library-items $T/cell.json,$R/cell-items.json $R/demo --official > $R/build.log 2>&1
+shasum -a 256 $T/demo/data-15.js $R/demo/data-15.js $T/demo/data-50.js $R/demo/data-50.js
+# step 4
+.venv/bin/python tools/t035_demo_check.py jobs $R/jobs --official --seed-base $SEED --job-seed $JOBSEED --n 0 --items 30 --procs 3 > $R/jobs.log 2>&1
+# step 5
+.venv/bin/python tools/t035_demo_check.py compare $R/demo $R/jobs $R/compare > $R/compare.log 2>&1
+# step 6
+.venv/bin/python tools/t035_demo_check.py browser $R/demo $R/browser > $R/browser.log 2>&1

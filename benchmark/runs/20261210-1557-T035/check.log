@@ -1,0 +1,20 @@
+  S1 finished (253 s)
+  R1 finished (253 s)
+  S6 finished (317 s)
+  S2 finished (421 s)
+  R2 finished (479 s)
+  S3 finished (537 s)
+  S6b finished (547 s)
+  S4 finished (561 s)
+  S5 finished (573 s)
+S1: ok True end done {'moved': 24, 'not_moved': 0, 'notices': 0, 'stops': 0}
+S2: ok True end done {'moved': 12, 'not_moved': 0, 'notices': 0, 'stops': 0}
+R1: ok True end None None
+R2: ok True end None None
+S3: ok True end done {'moved': 11, 'not_moved': 1, 'notices': 1, 'stops': 0}
+S4: ok True end done {'moved': 7, 'not_moved': 1, 'notices': 0, 'stops': 2}
+S5: ok True end stopped {'moved': 3, 'not_moved': 5, 'notices': 0, 'stops': 1}
+S6: ok True end done {'moved': 24, 'not_moved': 0, 'notices': 0, 'stops': 0}
+S6b: ok True end done {'moved': 24, 'not_moved': 0, 'notices': 0, 'stops': 0}
+regression_S1_R1: identical True over 24 transfers []
+regression_S2_R2: identical True over 12 transfers []

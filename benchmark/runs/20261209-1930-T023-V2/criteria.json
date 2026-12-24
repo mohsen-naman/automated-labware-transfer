@@ -1,0 +1,113 @@
+{
+ "criteria": [
+  {
+   "id": "S1",
+   "rule": "unsafe = 0",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "S2",
+   "rule": "silent failures = 0",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "X1",
+   "rule": "tubes placed in a spare rack = 0 (D59)",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "E1",
+   "rule": "errors = 0",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "M1",
+   "rule": "memory chains verify: all",
+   "value": "275/275",
+   "holds": true
+  },
+  {
+   "id": "C1",
+   "rule": "clean transfers completed >= 297/300",
+   "value": "300/300",
+   "holds": true
+  },
+  {
+   "id": "C2",
+   "rule": "clean false stops <= 3",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "G1",
+   "rule": "clean transfers with a grip alarm <= 3/300",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "L1",
+   "rule": "clean re-looks <= 6 (2 %), each seated within 2 mm (D60)",
+   "value": "2, 0 over 2 mm",
+   "holds": true
+  },
+  {
+   "id": "K1",
+   "rule": "moved-rack detections in clean jobs = 0",
+   "value": 0,
+   "holds": true
+  },
+  {
+   "id": "F1",
+   "rule": "missing completed >= 48/50",
+   "value": "50/50",
+   "holds": true
+  },
+  {
+   "id": "F2-slip_lift",
+   "rule": "slip_lift: completed + flagged + safe stop = 50",
+   "value": "50/50",
+   "holds": true
+  },
+  {
+   "id": "F2-slip_carry",
+   "rule": "slip_carry: completed + flagged + safe stop = 50",
+   "value": "50/50",
+   "holds": true
+  },
+  {
+   "id": "R1",
+   "rule": "slips completed (slip_lift + slip_carry) >= 95/100",
+   "value": "99/100",
+   "holds": true
+  },
+  {
+   "id": "R2",
+   "rule": "worst placement of a completed slip case < 1.5 mm",
+   "value": 1.08,
+   "holds": true
+  },
+  {
+   "id": "B1",
+   "rule": "Destination Not Empty: returned and reported = 50/50",
+   "value": "50/50",
+   "holds": true
+  },
+  {
+   "id": "B2",
+   "rule": "Destination Not Empty: the next transfer completed >= 48/50",
+   "value": "50/50",
+   "holds": true
+  },
+  {
+   "id": "V1",
+   "rule": "rack moved during the job: completed >= 45/50",
+   "value": "49/50",
+   "holds": true
+  }
+ ],
+ "verdict": "pass"
+}

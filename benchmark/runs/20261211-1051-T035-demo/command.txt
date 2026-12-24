@@ -1,0 +1,13 @@
+# T035 demo (Addendum 3 rerun), run from .worktrees/coord on coord/T035-demo-b (from main 76a6ac2)
+# Commands from docs/T035-design.md §12.10, with --procs 6 for --procs 3 (Addendum 3, owner approved)
+git switch -c coord/T035-demo-b main
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+R=benchmark/runs/20261211-1051-T035-demo
+SEED=35310000; JOBSEED=35310777
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; echo "node $(node --version)"; sw_vers; sysctl -n hw.ncpu; uptime; } > $R/env.txt 2>&1
+# 1
+.venv/bin/python operator_ui/demo/record_library.py $R/library --seed-base $SEED --official --procs 6 > $R/library.log 2>&1
+# 1b
+.venv/bin/python operator_ui/demo/record_library.py $R/library-items --seed-base $SEED --official --procs 6 --sizes cryo2,bottle100,bottle250 > $R/library-items.log 2>&1
+# steps 2, 2b, 3, 4 (--procs 6), 5, 6 run by $R/steps2to6.sh after 1 and 1b (exact commands inside; logs cell.log, cell-items.log, build.log, jobs.log, compare.log, browser.log)
+$R/steps2to6.sh

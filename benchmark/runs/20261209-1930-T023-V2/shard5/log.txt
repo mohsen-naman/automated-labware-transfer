@@ -1,0 +1,97 @@
+[1/45] clean 5: 12/12 completed (182.0 s, total 3.0 min)
+[2/45] clean 11: 12/12 completed (163.1 s, total 5.8 min)
+[3/45] clean 17: 12/12 completed (172.6 s, total 8.6 min)
+[4/45] clean 23: 12/12 completed (159.6 s, total 11.3 min)
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+[5/45] moved 0: completed (325.4 s, total 16.7 min)
+[6/45] missing 2: completed (19.6 s, total 17.0 min)
+[7/45] slip_lift 3: completed (30.2 s, total 17.5 min)
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: divide by zero encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: overflow encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: invalid value encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: divide by zero encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: overflow encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: invalid value encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: divide by zero encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: overflow encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: invalid value encountered in matmul
+  s = v @ d
+[8/45] slip_carry 4: completed (56.3 s, total 18.5 min)
+[9/45] blocked 5: returned_reported (28.8 s, total 19.0 min)
+[10/45] moved 6: completed (300.5 s, total 24.0 min)
+[11/45] missing 8: completed (20.3 s, total 24.3 min)
+[12/45] slip_lift 9: completed (32.8 s, total 24.9 min)
+[13/45] slip_carry 10: completed (62.8 s, total 25.9 min)
+[14/45] blocked 11: returned_reported (28.8 s, total 26.4 min)
+[15/45] moved 12: completed (153.1 s, total 28.9 min)
+[16/45] missing 14: completed (19.2 s, total 29.3 min)
+[17/45] slip_lift 15: completed (32.6 s, total 29.8 min)
+[18/45] slip_carry 16: completed (62.1 s, total 30.8 min)
+[19/45] blocked 17: returned_reported (36.3 s, total 31.4 min)
+[20/45] moved 18: completed (171.5 s, total 34.3 min)
+[21/45] missing 20: completed (20.3 s, total 34.6 min)
+[22/45] slip_lift 21: completed (32.4 s, total 35.2 min)
+[23/45] slip_carry 22: completed (56.6 s, total 36.1 min)
+[24/45] blocked 23: returned_reported (27.6 s, total 36.6 min)
+[25/45] moved 24: completed (324.2 s, total 42.0 min)
+[26/45] missing 26: completed (23.8 s, total 42.4 min)
+[27/45] slip_lift 27: completed (31.9 s, total 42.9 min)
+[28/45] slip_carry 28: completed (62.7 s, total 44.0 min)
+[29/45] blocked 29: returned_reported (28.8 s, total 44.4 min)
+[30/45] moved 30: completed (353.3 s, total 50.3 min)
+[31/45] missing 32: completed (24.3 s, total 50.7 min)
+[32/45] slip_lift 33: completed (39.8 s, total 51.4 min)
+[33/45] slip_carry 34: completed (72.4 s, total 52.6 min)
+[34/45] blocked 35: returned_reported (35.3 s, total 53.2 min)
+[35/45] moved 36: completed (317.0 s, total 58.5 min)
+[36/45] missing 38: completed (22.6 s, total 58.8 min)
+[37/45] slip_lift 39: completed (34.7 s, total 59.4 min)
+[38/45] slip_carry 40: completed (61.6 s, total 60.4 min)
+[39/45] blocked 41: returned_reported (28.6 s, total 60.9 min)
+[40/45] moved 42: completed (150.3 s, total 63.4 min)
+[41/45] missing 44: completed (17.1 s, total 63.7 min)
+[42/45] slip_lift 45: completed (27.3 s, total 64.2 min)
+[43/45] slip_carry 46: completed (73.0 s, total 65.4 min)
+[44/45] blocked 47: returned_reported (35.8 s, total 66.0 min)
+[45/45] moved 48: completed (193.3 s, total 69.2 min)
+
+clean: 48/48 succeeded, false stops 0; missing: 8/8 completed, 0 safe stops; slip_lift: 8/8 completed, 0 safe stops; slip_carry: 8/8 completed, 0 safe stops; Destination Not Empty: 0/8 completed, 0 safe stops, 8 returned and reported; moved: 9/9 completed, 0 safe stops; silent failures 0, unsafe 0, errors 0
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

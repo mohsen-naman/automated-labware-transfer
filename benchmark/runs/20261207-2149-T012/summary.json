@@ -1,0 +1,148 @@
+{
+  "clean": {
+    "planned": 300,
+    "transfers": 300,
+    "succeeded": 300,
+    "success_ci95": [
+      0.9874,
+      1.0
+    ],
+    "false_stops": 0,
+    "false_stop_ci95": [
+      0.0,
+      0.0126
+    ],
+    "classes": {
+      "completed": 300,
+      "flagged": 0,
+      "safe_stop": 0,
+      "silent_failure": 0,
+      "unsafe": 0,
+      "not_attempted": 0
+    },
+    "audit_seated_agrees": 297,
+    "cycle_s": {
+      "mean": 12.63,
+      "p50": 12.41,
+      "p95": 15.57,
+      "max": 15.909
+    },
+    "memory_chain_ok": true,
+    "checks_would_act": 0
+  },
+  "faults": {
+    "missing": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 50,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.0,
+        0.0714
+      ],
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "slip_lift": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 3,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 47,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.0206,
+        0.1622
+      ],
+      "safe_or_completed": 3,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "slip_carry": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 50,
+        "unsafe": 0
+      },
+      "completed_ci95": [
+        0.0,
+        0.0714
+      ],
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "blocked": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 0,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 1,
+        "unsafe": 49
+      },
+      "completed_ci95": [
+        0.0,
+        0.0714
+      ],
+      "safe_or_completed": 0,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 50
+    },
+    "shifted": {
+      "planned": 50,
+      "cases": 50,
+      "classes": {
+        "completed": 19,
+        "flagged": 0,
+        "safe_stop": 0,
+        "silent_failure": 29,
+        "unsafe": 2
+      },
+      "completed_ci95": [
+        0.2586,
+        0.5185
+      ],
+      "safe_or_completed": 19,
+      "safe_stop_tube_fallen": 0,
+      "memory_chain_ok": true,
+      "checks_would_act": 10
+    }
+  },
+  "errors": [],
+  "rack_offsets": {
+    "measurements": 1650,
+    "error_mm": {
+      "mean": 0.23,
+      "p95": 0.44,
+      "max": 0.74
+    },
+    "corrections_applied": 0
+  },
+  "totals": {
+    "cases": 550,
+    "silent_failures": 177,
+    "unsafe": 51,
+    "errors": 0
+  },
+  "registered_run": true,
+  "wall_min": 150.5
+}

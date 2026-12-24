@@ -1,0 +1,5 @@
+git switch -c coord/T013b main
+uv pip install --python .venv/bin/python -r requirements.txt
+RUN="benchmark/runs/20261208-1028-T013b"; mkdir -p "$RUN"
+uv pip install --python .venv/bin/python -r requirements.txt 2>&1 | tee "$RUN/env_sync.txt"
+.venv/bin/python tools/t008_study.py "$RUN" --study T013b 2>&1 | tee "$RUN/log.txt"

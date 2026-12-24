@@ -1,0 +1,6 @@
+git switch -c coord/T054 main   # main 69aecf4
+B=.worktrees/coord-b/benchmark/runs/20261215-2010-T045
+nice -n 10 .venv/bin/python operator_ui/demo/build.py benchmark/runs/20261211-1051-T035-demo/library,$B/library-items benchmark/runs/20261211-1051-T035-demo/cell.json,$B/cell-items.json benchmark/runs/20261222-0334-T054/demo --official --own T035,T052 2>&1 | tee benchmark/runs/20261222-0334-T054/build.log
+nice -n 10 .venv/bin/python tools/t035_demo_check.py browser benchmark/runs/20261222-0334-T054/demo benchmark/runs/20261222-0334-T054/browser 2>&1 | tee benchmark/runs/20261222-0334-T054/check.log
+# added after the check (comparison with T052j, same script as T052j's compare_t052h.py, labels changed):
+python3 $R/compare_t052j.py $R benchmark/runs/20261219-1224-T052j > $R/compare_t052j.log

@@ -1,0 +1,14 @@
+{
+ "format": "labware-layout/1",
+ "name": "Drawn cryo2 1",
+ "cell": "items",
+ "holders": {
+  "c2_src": "F-far",
+  "c2_dst": "BL-far",
+  "b100_src": "FR-far",
+  "b100_dst": "FL-far",
+  "b250_src": "BR-far",
+  "b250_dst": "R-near"
+ },
+ "saved": "2026-12-16T10:40:12"
+}

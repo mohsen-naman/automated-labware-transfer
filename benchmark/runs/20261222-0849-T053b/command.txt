@@ -1,0 +1,13 @@
+# T053b web encode. Run with: bash command.txt
+set -e -o pipefail
+cd .worktrees/coord-b
+R=.worktrees/coord-b/benchmark/runs/20261222-0849-T053b
+S=.worktrees/coord-b/benchmark/runs/20261222-0618-T053/film      # read only
+hashes() { (cd "$S" && find . -type f -print0 | sort -z | xargs -0 shasum -a 256); }   # added: full unchanged check
+echo "start $(date '+%F %T')" >> "$R/times.log"
+hashes > "$R/t053_before.sha256"
+ln -s "$S/shots" "$R/film/shots"
+nice -n 10 .venv/bin/python tools/t053_film.py cut "$R/film" cell_film_web --shots film --bitrate 1800 --stills "$R/film/stills" 2>&1 | tee "$R/cut.log"
+hashes > "$R/t053_after.sha256"
+cmp "$R/t053_before.sha256" "$R/t053_after.sha256" && echo "T053 film folder unchanged: $(wc -l < "$R/t053_after.sha256" | tr -d ' ') files" | tee "$R/unchanged.log"
+echo "end $(date '+%F %T')" >> "$R/times.log"

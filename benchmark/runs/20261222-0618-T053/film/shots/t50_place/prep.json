@@ -1,0 +1,142 @@
+{
+ "shot": "t50_place",
+ "ok": true,
+ "why": "side push-in onto the destination slot, focus on the tube as it is lowered",
+ "source": "T016-50",
+ "run": "benchmark/runs/20261208-1623-T016-50",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 42,
+ "fps": 30,
+ "video_s": 1.4,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 0,
+ "item": "t50",
+ "sim_window_s": [
+  7.1007,
+  8.4673
+ ],
+ "start": [
+  "phase",
+  0,
+  "place_approach",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.62,
+     "az_out": -70,
+     "el": 12,
+     "fovy": 28,
+     "fmix": 1.0
+    }
+   ],
+   [
+    0.75,
+    {
+     "dist": 0.49,
+     "az_out": -62,
+     "el": 13,
+     "fovy": 28,
+     "fmix": 1.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.44,
+     "az_out": -60,
+     "el": 14,
+     "fovy": 28,
+     "fmix": 0.0
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "0",
+   "end",
+   "-0.03"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   0.6811,
+   0.6012,
+   0.2104
+  ],
+  "last_pos": [
+   0.4816,
+   0.6183,
+   0.1879
+  ],
+  "first_dir": [
+   -0.9362,
+   -0.2834,
+   -0.2079
+  ],
+  "last_dir": [
+   -0.8658,
+   -0.4381,
+   -0.2419
+  ],
+  "lowest_z": 0.1879,
+  "focus_m": [
+   0.44,
+   0.6078
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.047,
+  "at": [
+   7,
+   "tube_r50_src_2_0"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-50",
+  "run": "benchmark/runs/20261208-1623-T016-50",
+  "job": 0,
+  "seed_base": 20261215,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "e7d166241d1a75af60e669b597f1cce5490d2fed8ea9ef893aea69bea80cdc16"
+}

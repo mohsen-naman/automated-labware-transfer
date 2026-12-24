@@ -1,0 +1,136 @@
+{
+ "shot": "b250_grip",
+ "ok": true,
+ "why": "high side macro: the fingers close on the cap and the full bottle lifts",
+ "source": "T039d-bottle250",
+ "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 36,
+ "fps": 30,
+ "video_s": 1.2,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": true,
+ "hold": false,
+ "transfer": 4,
+ "item": "b250",
+ "sim_window_s": [
+  50.525,
+  51.6917
+ ],
+ "start": [
+  "phase",
+  4,
+  "close",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.42,
+     "az_out": 80,
+     "el": 34,
+     "fovy": 24,
+     "tmix": 0.0
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.4,
+     "az_out": 95,
+     "el": 28,
+     "fovy": 24,
+     "tmix": 1.0
+    }
+   ]
+  ],
+  "target": [
+   "item",
+   "4",
+   "start",
+   "0.0"
+  ],
+  "target2": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   0.115,
+   0.8408,
+   0.3817
+  ],
+  "last_pos": [
+   0.0531,
+   0.8514,
+   0.3604
+  ],
+  "first_dir": [
+   -0.1607,
+   -0.8133,
+   -0.5592
+  ],
+  "last_dir": [
+   0.0588,
+   -0.881,
+   -0.4695
+  ],
+  "lowest_z": 0.3599,
+  "focus_m": [
+   0.4,
+   0.42
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.118,
+  "at": [
+   2,
+   "tube_b250_src_1_1"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039d-bottle250",
+  "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+  "job": 0,
+  "seed_base": 39700000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 5,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "17d5a56",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "48c31e8e735e24b0c85e17e776dbf4d5b5f406be1e20110827cbe9b9b03b0438"
+}

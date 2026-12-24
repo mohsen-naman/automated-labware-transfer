@@ -1,0 +1,25 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-20261217-063443,1,1,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,6.2,5.8,,,"placed, corrected"
+J-20261217-063443,2,1,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,12.1,6.7,,,"placed, corrected"
+J-20261217-063443,3,1,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,18.8,6.7,,,"placed, corrected"
+J-20261217-063443,4,1,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,25.5,6.7,,,"placed, corrected"
+J-20261217-063443,5,1,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,32.2,6.6,,,"placed, corrected"
+J-20261217-063443,6,1,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,38.8,6.5,,,"placed, corrected"
+J-20261217-063443,7,1,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,45.3,6.6,,,"placed, corrected"
+J-20261217-063443,8,1,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,51.9,6.6,,,"placed, corrected"
+J-20261217-063443,9,1,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,58.5,6.5,,,"placed, corrected"
+J-20261217-063443,10,1,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,65.0,6.4,,,"placed, corrected"
+J-20261217-063443,11,1,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,71.3,6.4,,,"placed, corrected"
+J-20261217-063443,12,1,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,77.8,6.5,,,"placed, corrected"
+J-20261217-063443,13,2,50,Source 50 mL,A1,Destination 50 mL,A1,Destination 50 mL,A1,moved,93.1,5.8,,,placed
+J-20261217-063443,14,2,50,Source 50 mL,A2,Destination 50 mL,A2,Destination 50 mL,A2,moved,98.9,6.7,,,placed
+J-20261217-063443,15,2,50,Source 50 mL,A3,Destination 50 mL,A3,Destination 50 mL,A3,moved,105.6,6.7,,,placed
+J-20261217-063443,16,2,50,Source 50 mL,A4,Destination 50 mL,A4,Destination 50 mL,A4,moved,112.3,6.7,,,placed
+J-20261217-063443,17,2,50,Source 50 mL,B1,Destination 50 mL,B1,Destination 50 mL,B1,moved,119.0,6.6,,,placed
+J-20261217-063443,18,2,50,Source 50 mL,B2,Destination 50 mL,B2,Destination 50 mL,B2,moved,125.6,6.5,,,placed
+J-20261217-063443,19,2,50,Source 50 mL,B3,Destination 50 mL,B3,Destination 50 mL,B3,moved,132.2,6.6,,,placed
+J-20261217-063443,20,2,50,Source 50 mL,B4,Destination 50 mL,B4,Destination 50 mL,B4,moved,138.7,6.6,,,placed
+J-20261217-063443,21,2,50,Source 50 mL,C1,Destination 50 mL,C1,Destination 50 mL,C1,moved,145.3,6.5,,,placed
+J-20261217-063443,22,2,50,Source 50 mL,C2,Destination 50 mL,C2,Destination 50 mL,C2,moved,151.8,6.4,,,placed
+J-20261217-063443,23,2,50,Source 50 mL,C3,Destination 50 mL,C3,Destination 50 mL,C3,moved,158.2,6.4,,,placed
+J-20261217-063443,24,2,50,Source 50 mL,C4,Destination 50 mL,C4,Destination 50 mL,C4,moved,164.6,6.5,,,placed

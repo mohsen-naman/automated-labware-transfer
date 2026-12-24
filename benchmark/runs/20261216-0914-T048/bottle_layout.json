@@ -1,0 +1,203 @@
+{
+ "still": "bottle_layout",
+ "what": "a 250 mL media bottle job on a drawn layout",
+ "run": ".worktrees/coord-b/benchmark/runs/20261214-1552-T039h/clean_bottle250",
+ "item": "bottle250",
+ "job": 0,
+ "seed_base": 40300000,
+ "replay_check": "matched",
+ "setup_check": "matched",
+ "matched": true,
+ "layout": {
+  "name": "drawn",
+  "racks": {
+   "c2_src": [
+    "rackSBS24",
+    [
+     -0.3536,
+     0.3536
+    ],
+    true
+   ],
+   "c2_dst": [
+    "rackSBS24",
+    [
+     0.0,
+     -0.58
+    ],
+    false
+   ],
+   "b100_src": [
+    "plateB100",
+    [
+     0.58,
+     0.0
+    ],
+    true
+   ],
+   "b100_dst": [
+    "plateB100",
+    [
+     0.4101,
+     -0.4101
+    ],
+    false
+   ],
+   "b250_src": [
+    "plateB250",
+    [
+     -0.5,
+     0.0
+    ],
+    true
+   ],
+   "b250_dst": [
+    "plateB250",
+    [
+     0.3536,
+     0.3536
+    ],
+    false
+   ]
+  },
+  "spots": {
+   "c2_src": [
+    "FL",
+    "near"
+   ],
+   "c2_dst": [
+    "B",
+    "far"
+   ],
+   "b100_src": [
+    "R",
+    "far"
+   ],
+   "b100_dst": [
+    "BR",
+    "far"
+   ],
+   "b250_src": [
+    "L",
+    "near"
+   ],
+   "b250_dst": [
+    "FR",
+    "near"
+   ]
+  },
+  "free": [
+   "F",
+   "BL"
+  ],
+  "draw_tries": 1,
+  "park": [
+   0.0,
+   0.36,
+   0.45
+  ],
+  "park_hidden": [],
+  "refused": []
+ },
+ "evidence": "rendered media from a replayed simulation run (D49); development render, not evidence",
+ "transfer": 2,
+ "carried": "tube_b250_src_1_0",
+ "sim_t": 28.934,
+ "moment": "the middle of transfer 2's carry (place_transit), 2 of 5 placed before it",
+ "transfer_window": [
+  23.354,
+  34.032
+ ],
+ "place_transit": [
+  25.625,
+  32.25
+ ],
+ "camera": {
+  "pos": [
+   1.9,
+   -1.55,
+   1.3
+  ],
+  "target": [
+   0.12,
+   0.0,
+   0.25
+  ],
+  "fovy": 33.0,
+  "fstop": 8.0
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "upright_check": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.059,
+  "at": [
+   0,
+   "tube_b250_src_1_0"
+  ],
+  "ok": true
+ },
+ "view_check": {
+  "robot_closest_to_image_edge_px": 261.6,
+  "at_state": 0,
+  "robot_closest_to_camera_m": 2.302,
+  "racks_in_use": [
+   "c2_src",
+   "c2_dst",
+   "b100_src",
+   "b100_dst",
+   "b250_src",
+   "b250_dst"
+  ],
+  "racks_closest_to_image_edge_px": 115.3,
+  "states_with_a_rack_cut": 0,
+  "states_checked": 1,
+  "image": [
+   1920,
+   1080
+  ]
+ },
+ "blender_script": "t040_item_scene.py",
+ "blender_timing": [
+  {
+   "stream": "bottle_layout",
+   "view": "hero",
+   "size": [
+    1920,
+    1080
+   ],
+   "engine": "EEVEE",
+   "frames": 1,
+   "build_s": 3.4,
+   "render_s": 4.9,
+   "s_per_frame": 4.893,
+   "samples": 32
+  }
+ ],
+ "samples": 32,
+ "files": [
+  {
+   "file": "bottle_layout.png",
+   "bytes": 916130,
+   "sha256": "aa057f4ada326294430708490936e5a4e03208b49382dac358bfdc21326fe9ca",
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "bottle_layout_1600.jpg",
+   "bytes": 137150,
+   "sha256": "9a7c8c2a8b076f3076554472596791307f92bce31961e08a83d43898c18ff2dd",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ ],
+ "ok": true,
+ "on_screen": [],
+ "wall_s": 48.1
+}

@@ -1,0 +1,52 @@
+{
+ "clip": "slip_lift",
+ "file": "slip_lift.mp4",
+ "sha256": "723c0760b2bd6961233cac1e946b6e029a8bba6867a2189fcc7210754e15d0a0",
+ "bytes": 1487197,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "15 mL weak grip in the lift. Off: silent failure, tube 137 mm off; on: put back, regrasp.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "slip_lift",
+   "case": 3,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 137.45,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "slip_lift",
+   "case": 3,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "completed",
+    "outcome": "placed after put_back and regrasp",
+    "actions": [
+     "grip_put_back",
+     "regrasp"
+    ],
+    "seat_xy_err_mm": 0.25,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

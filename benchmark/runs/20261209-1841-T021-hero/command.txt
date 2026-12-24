@@ -1,0 +1,7 @@
+# T021 part 1, run in .worktrees/coord on branch coord/T021 (from main fbdbe01)
+git switch -c coord/T021 main
+T=$(date +%Y%m%d-%H%M) && R="benchmark/runs/$T-T021-hero" && mkdir -p "$R" && echo "$R"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; /Applications/Blender.app/Contents/MacOS/Blender --version | head -1; sw_vers; } > "$R/env.txt" 2>&1
+.venv/bin/python tools/t014_render_compare.py "$R" --clips hero --check-only 2>&1 | tee "$R/check_log.txt"
+# Step 4 (run in the background, timed; a redirect instead of tee, same log content):
+/usr/bin/time -p .venv/bin/python tools/t014_render_compare.py "$R" --clips hero > "$R/render_log.txt" 2>&1

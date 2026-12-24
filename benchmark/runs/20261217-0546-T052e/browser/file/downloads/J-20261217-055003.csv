@@ -1,0 +1,13 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-20261217-055003,1,1,2 mL cryovial,Source vial rack,A1,Destination vial rack,A1,Destination vial rack,A1,moved,seated,5.6,5.9,,,"placed, corrected"
+J-20261217-055003,2,1,2 mL cryovial,Source vial rack,A2,Destination vial rack,A2,Destination vial rack,A2,moved,seated,11.6,6.6,,,"placed, corrected"
+J-20261217-055003,3,1,2 mL cryovial,Source vial rack,A3,Destination vial rack,A3,Destination vial rack,A3,moved,seated,18.1,6.5,,,"placed, corrected"
+J-20261217-055003,4,1,2 mL cryovial,Source vial rack,A4,Destination vial rack,A4,Destination vial rack,A4,moved,seated,24.6,6.5,,,"placed, corrected"
+J-20261217-055003,5,1,2 mL cryovial,Source vial rack,A5,Destination vial rack,A5,Destination vial rack,A5,moved,seated,31.1,6.5,,,"placed, corrected"
+J-20261217-055003,6,1,2 mL cryovial,Source vial rack,A6,Destination vial rack,A6,Destination vial rack,A6,moved,seated,37.6,6.4,,,"placed, corrected"
+J-20261217-055003,7,1,2 mL cryovial,Source vial rack,C1,Destination vial rack,C1,Destination vial rack,C1,moved,seated,44.0,6.5,,,"placed, corrected"
+J-20261217-055003,8,1,2 mL cryovial,Source vial rack,C2,Destination vial rack,C2,Destination vial rack,C2,moved,seated,50.5,6.5,,,"placed, corrected"
+J-20261217-055003,9,1,2 mL cryovial,Source vial rack,C3,Destination vial rack,C3,Destination vial rack,C3,moved,seated,57.0,6.5,,,"placed, corrected"
+J-20261217-055003,10,1,2 mL cryovial,Source vial rack,C4,Destination vial rack,C4,Destination vial rack,C4,moved,seated,63.5,6.5,,,"placed, corrected"
+J-20261217-055003,11,1,2 mL cryovial,Source vial rack,C5,Destination vial rack,C5,Destination vial rack,C5,moved,seated,69.9,6.4,,,"placed, corrected"
+J-20261217-055003,12,1,2 mL cryovial,Source vial rack,C6,Destination vial rack,C6,Destination vial rack,C6,moved,seated,76.4,6.4,,,"placed, corrected"

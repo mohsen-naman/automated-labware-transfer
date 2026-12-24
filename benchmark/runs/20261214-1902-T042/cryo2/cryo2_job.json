@@ -1,0 +1,22 @@
+{
+ "clip": "cryo2_job",
+ "file": "cryo2_job.mp4",
+ "sha256": "d987b3e25683d5e9b5c8378900c78b9658f59b13ee856bf127a4421c6683eb8f",
+ "bytes": 6753905,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "what": "the top card's cryovial clip: one whole cryovial job, full view, 2x",
+ "segments": [
+  {
+   "item": "cryo2",
+   "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+   "job": 0,
+   "seed_base": 40000000,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "summary": {
+    "text": "All 10 placed \u00b7 worst 0.58 mm",
+    "source": "benchmark/runs/20261214-1432-T039f/clean_cryo2/jobs.jsonl, cryo2 job 0: transfers[].placed_ok and max transfers[].seat_xy_err_mm (the replay equal to the shown precision)"
+   }
+  }
+ ]
+}

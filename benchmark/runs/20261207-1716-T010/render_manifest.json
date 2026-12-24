@@ -1,0 +1,82 @@
+{
+  "camera": "overview",
+  "size": [
+    1280,
+    720
+  ],
+  "fps": 30,
+  "evidence": "rendered media from a simulation run",
+  "renderer": "MuJoCo 3.8.1 offscreen; encoded H.264 by Blender",
+  "clips": {
+    "hero": {
+      "speed": 8.0,
+      "sim_s": 453.62,
+      "outcome": "36 of 36 transfers placed and seated",
+      "frames": 1702,
+      "video_s": 56.7,
+      "file": "hero.mp4",
+      "bytes": 7964915,
+      "sha256": "28016e8644d1a65615e50d9a23b197adb98e1c7f8be707e484b7002c926a2004",
+      "poster": "hero_poster.jpg",
+      "poster_sha256": "6caacb6706f017512203c668710e7835192179c44da2d06f81ebf757698db414",
+      "ok": true,
+      "wall_s": 241.6
+    },
+    "spare_slot": {
+      "speed": 2.0,
+      "sim_s": 30.03,
+      "case": "blocked_15",
+      "outcome": "placed in spare slot",
+      "as_expected": true,
+      "actions": [
+        "spare_slot"
+      ],
+      "frames": 451,
+      "video_s": 15.0,
+      "file": "spare_slot.mp4",
+      "bytes": 1698542,
+      "sha256": "932ff043beae667f20a19637640ba85ae4038f00d0befba43f8d9310e1f67bbc",
+      "poster": "spare_slot_poster.jpg",
+      "poster_sha256": "9740ecbdb1630a0980962de965de7150baa1cf1f1feebc6f9740a3d100aeb798",
+      "ok": true,
+      "wall_s": 24.8
+    },
+    "slip_regrasp": {
+      "speed": 2.0,
+      "sim_s": 28.43,
+      "case": "slip_lift_50",
+      "outcome": "placed after put_back and regrasp",
+      "as_expected": true,
+      "actions": [
+        "put_back",
+        "regrasp"
+      ],
+      "frames": 427,
+      "video_s": 14.2,
+      "file": "slip_regrasp.mp4",
+      "bytes": 1622670,
+      "sha256": "d506cc471fc414c2e21450e71da70b6b49d106eb6079f1a611494aa1dc6e1965",
+      "poster": "slip_regrasp_poster.jpg",
+      "poster_sha256": "a2be66d2a8d33f4316c7fe9488e6c8015b2db97225b1164a8266c9ba359f6881",
+      "ok": true,
+      "wall_s": 23.0
+    },
+    "shifted_rack": {
+      "speed": 2.0,
+      "sim_s": 17.74,
+      "case": "shifted_dst_15",
+      "outcome": "placed with correction",
+      "as_expected": true,
+      "actions": [],
+      "frames": 267,
+      "video_s": 8.9,
+      "file": "shifted_rack.mp4",
+      "bytes": 1026642,
+      "sha256": "47ebd4d9330e2775aaa64209664f8367801cfdc8d7a6348899121d3145e36462",
+      "poster": "shifted_rack_poster.jpg",
+      "poster_sha256": "28ce4b81ff2a64657b10d798ac422c5464ddad4a0dd9f60cfa3b3c5cf1db6544",
+      "ok": true,
+      "wall_s": 13.7
+    }
+  }
+}

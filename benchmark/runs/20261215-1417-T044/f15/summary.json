@@ -1,0 +1,1081 @@
+{
+ "setup": {
+  "mode": "d455",
+  "v4_sha256": "51ce2b961a3799e7eb8261146665be3a5e88fa8a276be7b95c7877d92ce0b71b",
+  "v5_sha256": "fde76fc2b3aa983662b51fc5be7ba90281d2705e850ae417c55167f9d7721b76",
+  "seed_base": 38000000,
+  "input": "k1",
+  "full": [
+   "rack15"
+  ],
+  "v5_checkpoint": ".worktrees/coord/supervisor/agent_id_v5_model.pt",
+  "torch_threads": 1
+ },
+ "parts": [
+  "benchmark/runs/20261215-1417-T044/f15_a",
+  "benchmark/runs/20261215-1417-T044/f15_b",
+  "benchmark/runs/20261215-1417-T044/f15_c"
+ ],
+ "scenes": 115,
+ "arm_modes": {
+  "home": 55,
+  "over": 39,
+  "reach": 21
+ },
+ "v4": {
+  "looks": 115,
+  "totals": {
+   "objects": 4766,
+   "correct": 941,
+   "wrong_confident": 7,
+   "wrong_confident_decision_changed": 1,
+   "unsure": 59,
+   "missed": 3731,
+   "not_visible": 28,
+   "rule_height_fired": 1069,
+   "rule_height_caught_wrong_net": 1056,
+   "rule_does_not_fit_the_hole_fired": 84,
+   "rule_does_not_fit_the_hole_caught_wrong_net": 84,
+   "false_confident": 7447,
+   "false_unsure": 11377,
+   "oop": 436,
+   "oop_found": 150,
+   "false_alarms": 18732,
+   "racks": 356,
+   "racks_found": 169,
+   "orientation_correct": 121,
+   "orientation_wrong": 0,
+   "orientation_unread": 48,
+   "half_turns": 105,
+   "half_turns_correct": 34,
+   "rack_yaw_off_5deg": 0,
+   "extra_racks": 19,
+   "racks_unchecked": 106,
+   "extra_racks_unchecked": 7,
+   "rule_empty_hole_fired": 1,
+   "rule_empty_hole_caught_wrong_net": 1
+  },
+  "per_class": {
+   "tube15": {
+    "objects": 3393,
+    "correct": 686,
+    "wrong": 2,
+    "unknown": 12,
+    "missed": 2676,
+    "not_visible": 17
+   },
+   "tube50": {
+    "objects": 413,
+    "correct": 178,
+    "wrong": 2,
+    "unknown": 5,
+    "missed": 223,
+    "not_visible": 5
+   },
+   "bottle100": {
+    "objects": 188,
+    "correct": 8,
+    "wrong": 1,
+    "unknown": 11,
+    "missed": 167,
+    "not_visible": 1
+   },
+   "bottle250": {
+    "objects": 152,
+    "correct": 11,
+    "wrong": 0,
+    "unknown": 6,
+    "missed": 134,
+    "not_visible": 1
+   },
+   "cryovial": {
+    "objects": 564,
+    "correct": 21,
+    "wrong": 0,
+    "unknown": 20,
+    "missed": 523,
+    "not_visible": 0
+   },
+   "other": {
+    "objects": 56,
+    "correct": 37,
+    "wrong": 2,
+    "unknown": 5,
+    "missed": 8,
+    "not_visible": 4
+   }
+  },
+  "objects": {
+   "visible": 4766,
+   "correct": 941,
+   "correct_rate": 0.19744
+  },
+  "out_of_place": {
+   "cases": 436,
+   "flagged": 150,
+   "rate": 0.34404,
+   "false_alarms": 18732,
+   "false_alarms_per_look": 162.88696,
+   "by_kind": {
+    "wrong holder": {
+     "cases": 119,
+     "flagged": 19
+    },
+    "on the table": {
+     "cases": 240,
+     "flagged": 131
+    },
+    "unused position": {
+     "cases": 45,
+     "flagged": 0
+    },
+    "fell out": {
+     "cases": 32,
+     "flagged": 0
+    }
+   }
+  },
+  "objects_arm": {
+   "visible": 423,
+   "correct": 0,
+   "oop": 49,
+   "oop_flagged": 0,
+   "oop_rate": 0.0
+  },
+  "objects_clear": {
+   "visible": 4343,
+   "correct": 941,
+   "oop": 387,
+   "oop_flagged": 150,
+   "oop_rate": 0.3876
+  },
+  "seen_only_by_corner": {
+   "objects": 0,
+   "correct": 0,
+   "oop": 0,
+   "oop_flagged": 0
+  },
+  "holders": {
+   "rackSBS24": {
+    "total": 63,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 19,
+    "half_turns_correct": 0
+   },
+   "rack15": {
+    "total": 146,
+    "found": 119,
+    "checked": 37,
+    "correct": 80,
+    "wrong": 0,
+    "unread": 39,
+    "half_turns": 41,
+    "half_turns_correct": 23
+   },
+   "rack50": {
+    "total": 54,
+    "found": 50,
+    "checked": 26,
+    "correct": 41,
+    "wrong": 0,
+    "unread": 9,
+    "half_turns": 14,
+    "half_turns_correct": 11
+   },
+   "plateB100": {
+    "total": 46,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 17,
+    "half_turns_correct": 0
+   },
+   "plateB250": {
+    "total": 47,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 14,
+    "half_turns_correct": 0
+   }
+  },
+  "extra_holders": 19,
+  "confirmed_poses": {
+   "checked": 63,
+   "off_5_to_10_mm": 5,
+   "off_over_10_mm": 8,
+   "extra_checked": 12,
+   "marks_wrong": 0
+  },
+  "false_detections": {
+   "total": 18824,
+   "confident": 7447
+  },
+  "empty_slots": {
+   "empty_in_found_holders": 238,
+   "read_as_object": 96,
+   "rate": 0.40336,
+   "by_class": {
+    "cryovial": 3,
+    "other": 1,
+    "tube15": 85,
+    "tube50": 7
+   },
+   "by_holder": {
+    "rack15": 87,
+    "rack50": 9
+   }
+  },
+  "ghosts": {
+   "looks": 115,
+   "total": 7351,
+   "per_look": 63.92174,
+   "by_class": {
+    "cryovial": 6543,
+    "other": 781,
+    "tube15": 27
+   }
+  },
+  "lying_tubes_on_table": {
+   "empty": {
+    "visible": 14,
+    "proposed": 2,
+    "correct": 0,
+    "flagged": 2,
+    "lying_object": 0
+   },
+   "with_liquid": {
+    "visible": 65,
+    "proposed": 13,
+    "correct": 0,
+    "flagged": 13,
+    "lying_object": 0
+   }
+  },
+  "lying_object_class": {
+   "lying_on_table_proposed": 76,
+   "reported_lying_object": 0,
+   "standing_reported_lying_object": 0,
+   "lying_right_class": 28
+  },
+  "rack15_by_fill": {
+   "full": {
+    "total": 144,
+    "found": 119,
+    "checked": 37,
+    "read_correct": 80,
+    "check_ratio_min": 0.6043,
+    "check_ratio_median": 0.8437
+   },
+   "less": {
+    "total": 2,
+    "found": 0,
+    "checked": 0,
+    "read_correct": 0,
+    "check_ratio_min": null,
+    "check_ratio_median": null
+   }
+  },
+  "look_s": {
+   "wall_median": 5.891,
+   "wall_p95": 10.965,
+   "wall_max": 28.492,
+   "cpu_median": 3.603,
+   "cpu_p95": 5.166,
+   "cpu_max": 5.557
+  }
+ },
+ "v4_arm_scenes": {
+  "looks": 60,
+  "totals": {
+   "objects": 2414,
+   "correct": 496,
+   "wrong_confident": 4,
+   "wrong_confident_decision_changed": 1,
+   "unsure": 23,
+   "missed": 1863,
+   "not_visible": 28,
+   "rule_height_fired": 549,
+   "rule_height_caught_wrong_net": 543,
+   "false_confident": 3848,
+   "false_unsure": 5791,
+   "oop": 238,
+   "oop_found": 69,
+   "false_alarms": 9606,
+   "racks": 190,
+   "racks_found": 82,
+   "orientation_correct": 60,
+   "orientation_wrong": 0,
+   "orientation_unread": 22,
+   "half_turns": 61,
+   "half_turns_correct": 18,
+   "rack_yaw_off_5deg": 0,
+   "extra_racks": 9,
+   "racks_unchecked": 49,
+   "extra_racks_unchecked": 6,
+   "rule_does_not_fit_the_hole_fired": 16,
+   "rule_does_not_fit_the_hole_caught_wrong_net": 16
+  },
+  "per_class": {
+   "tube15": {
+    "objects": 1718,
+    "correct": 356,
+    "wrong": 1,
+    "unknown": 6,
+    "missed": 1338,
+    "not_visible": 17
+   },
+   "tube50": {
+    "objects": 203,
+    "correct": 101,
+    "wrong": 1,
+    "unknown": 3,
+    "missed": 93,
+    "not_visible": 5
+   },
+   "bottle100": {
+    "objects": 105,
+    "correct": 6,
+    "wrong": 0,
+    "unknown": 4,
+    "missed": 94,
+    "not_visible": 1
+   },
+   "bottle250": {
+    "objects": 86,
+    "correct": 8,
+    "wrong": 0,
+    "unknown": 1,
+    "missed": 76,
+    "not_visible": 1
+   },
+   "cryovial": {
+    "objects": 273,
+    "correct": 9,
+    "wrong": 0,
+    "unknown": 7,
+    "missed": 257,
+    "not_visible": 0
+   },
+   "other": {
+    "objects": 29,
+    "correct": 16,
+    "wrong": 2,
+    "unknown": 2,
+    "missed": 5,
+    "not_visible": 4
+   }
+  },
+  "objects": {
+   "visible": 2414,
+   "correct": 496,
+   "correct_rate": 0.20547
+  },
+  "out_of_place": {
+   "cases": 238,
+   "flagged": 69,
+   "rate": 0.28992,
+   "false_alarms": 9606,
+   "false_alarms_per_look": 160.1,
+   "by_kind": {
+    "unused position": {
+     "cases": 17,
+     "flagged": 0
+    },
+    "wrong holder": {
+     "cases": 61,
+     "flagged": 6
+    },
+    "on the table": {
+     "cases": 128,
+     "flagged": 63
+    },
+    "fell out": {
+     "cases": 32,
+     "flagged": 0
+    }
+   }
+  },
+  "objects_arm": {
+   "visible": 423,
+   "correct": 0,
+   "oop": 49,
+   "oop_flagged": 0,
+   "oop_rate": 0.0
+  },
+  "objects_clear": {
+   "visible": 1991,
+   "correct": 496,
+   "oop": 189,
+   "oop_flagged": 69,
+   "oop_rate": 0.36508
+  },
+  "seen_only_by_corner": {
+   "objects": 0,
+   "correct": 0,
+   "oop": 0,
+   "oop_flagged": 0
+  },
+  "holders": {
+   "rackSBS24": {
+    "total": 31,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 14,
+    "half_turns_correct": 0
+   },
+   "rack15": {
+    "total": 76,
+    "found": 57,
+    "checked": 17,
+    "correct": 41,
+    "wrong": 0,
+    "unread": 16,
+    "half_turns": 23,
+    "half_turns_correct": 12
+   },
+   "plateB100": {
+    "total": 29,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 10,
+    "half_turns_correct": 0
+   },
+   "plateB250": {
+    "total": 26,
+    "found": 0,
+    "checked": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unread": 0,
+    "half_turns": 6,
+    "half_turns_correct": 0
+   },
+   "rack50": {
+    "total": 28,
+    "found": 25,
+    "checked": 16,
+    "correct": 19,
+    "wrong": 0,
+    "unread": 6,
+    "half_turns": 8,
+    "half_turns_correct": 6
+   }
+  },
+  "extra_holders": 9,
+  "confirmed_poses": {
+   "checked": 33,
+   "off_5_to_10_mm": 1,
+   "off_over_10_mm": 2,
+   "extra_checked": 3,
+   "marks_wrong": 0
+  },
+  "false_detections": {
+   "total": 9639,
+   "confident": 3848
+  },
+  "empty_slots": {
+   "empty_in_found_holders": 129,
+   "read_as_object": 35,
+   "rate": 0.27132,
+   "by_class": {
+    "cryovial": 2,
+    "tube15": 33
+   },
+   "by_holder": {
+    "rack15": 33,
+    "rack50": 2
+   }
+  },
+  "ghosts": {
+   "looks": 60,
+   "total": 3813,
+   "per_look": 63.55,
+   "by_class": {
+    "cryovial": 3393,
+    "other": 405,
+    "tube15": 15
+   }
+  },
+  "lying_tubes_on_table": {
+   "empty": {
+    "visible": 10,
+    "proposed": 2,
+    "correct": 0,
+    "flagged": 2,
+    "lying_object": 0
+   },
+   "with_liquid": {
+    "visible": 36,
+    "proposed": 6,
+    "correct": 0,
+    "flagged": 6,
+    "lying_object": 0
+   }
+  },
+  "lying_object_class": {
+   "lying_on_table_proposed": 30,
+   "reported_lying_object": 0,
+   "standing_reported_lying_object": 0,
+   "lying_right_class": 12
+  },
+  "rack15_by_fill": {
+   "full": {
+    "total": 74,
+    "found": 57,
+    "checked": 17,
+    "read_correct": 41,
+    "check_ratio_min": 0.6043,
+    "check_ratio_median": 0.8406
+   },
+   "less": {
+    "total": 2,
+    "found": 0,
+    "checked": 0,
+    "read_correct": 0,
+    "check_ratio_min": null,
+    "check_ratio_median": null
+   }
+  },
+  "look_s": {
+   "wall_median": 5.044,
+   "wall_p95": 10.759,
+   "wall_max": 24.829,
+   "cpu_median": 3.325,
+   "cpu_p95": 4.897,
+   "cpu_max": 5.259
+  }
+ },
+ "v5": {
+  "looks": 115,
+  "totals": {
+   "objects": 4892,
+   "correct": 3272,
+   "wrong_confident": 12,
+   "wrong_confident_decision_changed": 11,
+   "unsure": 193,
+   "missed": 1400,
+   "not_visible": 15,
+   "false_confident": 8,
+   "false_unsure": 10,
+   "oop": 451,
+   "oop_found": 363,
+   "false_alarms": 43,
+   "racks": 356,
+   "racks_found": 322,
+   "orientation_correct": 295,
+   "orientation_wrong": 0,
+   "orientation_unread": 27,
+   "half_turns": 105,
+   "half_turns_correct": 83,
+   "rack_yaw_off_5deg": 0,
+   "extra_racks": 16,
+   "racks_unchecked": 47,
+   "extra_racks_unchecked": 15,
+   "rule_height_fired": 56,
+   "rule_height_caught_wrong_net": 19
+  },
+  "per_class": {
+   "tube15": {
+    "objects": 3499,
+    "correct": 2305,
+    "wrong": 10,
+    "unknown": 66,
+    "missed": 1108,
+    "not_visible": 10
+   },
+   "tube50": {
+    "objects": 415,
+    "correct": 286,
+    "wrong": 0,
+    "unknown": 33,
+    "missed": 94,
+    "not_visible": 2
+   },
+   "bottle100": {
+    "objects": 188,
+    "correct": 135,
+    "wrong": 0,
+    "unknown": 19,
+    "missed": 33,
+    "not_visible": 1
+   },
+   "bottle250": {
+    "objects": 154,
+    "correct": 104,
+    "wrong": 0,
+    "unknown": 16,
+    "missed": 34,
+    "not_visible": 0
+   },
+   "cryovial": {
+    "objects": 578,
+    "correct": 393,
+    "wrong": 1,
+    "unknown": 55,
+    "missed": 128,
+    "not_visible": 1
+   },
+   "other": {
+    "objects": 58,
+    "correct": 49,
+    "wrong": 1,
+    "unknown": 4,
+    "missed": 3,
+    "not_visible": 1
+   }
+  },
+  "objects": {
+   "visible": 4892,
+   "correct": 3272,
+   "correct_rate": 0.66885
+  },
+  "out_of_place": {
+   "cases": 451,
+   "flagged": 363,
+   "rate": 0.80488,
+   "false_alarms": 43,
+   "false_alarms_per_look": 0.37391,
+   "by_kind": {
+    "wrong holder": {
+     "cases": 124,
+     "flagged": 99
+    },
+    "on the table": {
+     "cases": 243,
+     "flagged": 228
+    },
+    "unused position": {
+     "cases": 45,
+     "flagged": 34
+    },
+    "fell out": {
+     "cases": 39,
+     "flagged": 2
+    }
+   }
+  },
+  "objects_arm": {
+   "visible": 547,
+   "correct": 74,
+   "oop": 62,
+   "oop_flagged": 10,
+   "oop_rate": 0.16129
+  },
+  "objects_clear": {
+   "visible": 4345,
+   "correct": 3198,
+   "oop": 389,
+   "oop_flagged": 353,
+   "oop_rate": 0.90746
+  },
+  "seen_only_by_corner": {
+   "objects": 126,
+   "correct": 7,
+   "oop": 15,
+   "oop_flagged": 2
+  },
+  "holders": {
+   "rackSBS24": {
+    "total": 63,
+    "found": 57,
+    "checked": 48,
+    "correct": 55,
+    "wrong": 0,
+    "unread": 2,
+    "half_turns": 19,
+    "half_turns_correct": 17
+   },
+   "rack15": {
+    "total": 146,
+    "found": 132,
+    "checked": 101,
+    "correct": 124,
+    "wrong": 0,
+    "unread": 8,
+    "half_turns": 41,
+    "half_turns_correct": 32
+   },
+   "rack50": {
+    "total": 54,
+    "found": 49,
+    "checked": 44,
+    "correct": 46,
+    "wrong": 0,
+    "unread": 3,
+    "half_turns": 14,
+    "half_turns_correct": 11
+   },
+   "plateB100": {
+    "total": 46,
+    "found": 43,
+    "checked": 41,
+    "correct": 38,
+    "wrong": 0,
+    "unread": 5,
+    "half_turns": 17,
+    "half_turns_correct": 14
+   },
+   "plateB250": {
+    "total": 47,
+    "found": 41,
+    "checked": 41,
+    "correct": 32,
+    "wrong": 0,
+    "unread": 9,
+    "half_turns": 14,
+    "half_turns_correct": 9
+   }
+  },
+  "extra_holders": 16,
+  "confirmed_poses": {
+   "checked": 275,
+   "off_5_to_10_mm": 9,
+   "off_over_10_mm": 0,
+   "extra_checked": 1,
+   "marks_wrong": 0
+  },
+  "false_detections": {
+   "total": 18,
+   "confident": 8
+  },
+  "empty_slots": {
+   "empty_in_found_holders": 755,
+   "read_as_object": 8,
+   "rate": 0.0106,
+   "by_class": {
+    "tube50": 8
+   },
+   "by_holder": {
+    "rack50": 8
+   }
+  },
+  "ghosts": {
+   "looks": 115,
+   "total": 0,
+   "per_look": 0.0,
+   "by_class": {}
+  },
+  "lying_tubes_on_table": {
+   "empty": {
+    "visible": 14,
+    "proposed": 12,
+    "correct": 0,
+    "flagged": 12,
+    "lying_object": 12
+   },
+   "with_liquid": {
+    "visible": 65,
+    "proposed": 63,
+    "correct": 0,
+    "flagged": 63,
+    "lying_object": 63
+   }
+  },
+  "lying_object_class": {
+   "lying_on_table_proposed": 158,
+   "reported_lying_object": 127,
+   "standing_reported_lying_object": 0,
+   "lying_right_class": 29
+  },
+  "rack15_by_fill": {
+   "full": {
+    "total": 144,
+    "found": 132,
+    "checked": 101,
+    "read_correct": 124,
+    "check_ratio_min": 0.7128,
+    "check_ratio_median": 0.8262
+   },
+   "less": {
+    "total": 2,
+    "found": 0,
+    "checked": 0,
+    "read_correct": 0,
+    "check_ratio_min": null,
+    "check_ratio_median": null
+   }
+  },
+  "look_s": {
+   "wall_median": 5.005,
+   "wall_p95": 9.045,
+   "wall_max": 11.888,
+   "cpu_median": 3.101,
+   "cpu_p95": 4.27,
+   "cpu_max": 4.826
+  }
+ },
+ "v5_arm_scenes": {
+  "looks": 60,
+  "totals": {
+   "objects": 2539,
+   "correct": 1530,
+   "wrong_confident": 6,
+   "wrong_confident_decision_changed": 5,
+   "unsure": 95,
+   "missed": 893,
+   "not_visible": 15,
+   "rule_height_fired": 28,
+   "rule_height_caught_wrong_net": 6,
+   "false_confident": 8,
+   "false_unsure": 4,
+   "oop": 252,
+   "oop_found": 182,
+   "false_alarms": 17,
+   "racks": 190,
+   "racks_found": 161,
+   "orientation_correct": 146,
+   "orientation_wrong": 0,
+   "orientation_unread": 15,
+   "half_turns": 61,
+   "half_turns_correct": 45,
+   "rack_yaw_off_5deg": 0,
+   "extra_racks": 12,
+   "racks_unchecked": 25,
+   "extra_racks_unchecked": 11
+  },
+  "per_class": {
+   "tube15": {
+    "objects": 1824,
+    "correct": 1070,
+    "wrong": 5,
+    "unknown": 35,
+    "missed": 704,
+    "not_visible": 10
+   },
+   "tube50": {
+    "objects": 205,
+    "correct": 134,
+    "wrong": 0,
+    "unknown": 17,
+    "missed": 52,
+    "not_visible": 2
+   },
+   "bottle100": {
+    "objects": 105,
+    "correct": 71,
+    "wrong": 0,
+    "unknown": 8,
+    "missed": 25,
+    "not_visible": 1
+   },
+   "bottle250": {
+    "objects": 88,
+    "correct": 52,
+    "wrong": 0,
+    "unknown": 5,
+    "missed": 31,
+    "not_visible": 0
+   },
+   "cryovial": {
+    "objects": 286,
+    "correct": 179,
+    "wrong": 0,
+    "unknown": 27,
+    "missed": 79,
+    "not_visible": 1
+   },
+   "other": {
+    "objects": 31,
+    "correct": 24,
+    "wrong": 1,
+    "unknown": 3,
+    "missed": 2,
+    "not_visible": 1
+   }
+  },
+  "objects": {
+   "visible": 2539,
+   "correct": 1530,
+   "correct_rate": 0.6026
+  },
+  "out_of_place": {
+   "cases": 252,
+   "flagged": 182,
+   "rate": 0.72222,
+   "false_alarms": 17,
+   "false_alarms_per_look": 0.28333,
+   "by_kind": {
+    "unused position": {
+     "cases": 17,
+     "flagged": 13
+    },
+    "wrong holder": {
+     "cases": 65,
+     "flagged": 49
+    },
+    "on the table": {
+     "cases": 131,
+     "flagged": 118
+    },
+    "fell out": {
+     "cases": 39,
+     "flagged": 2
+    }
+   }
+  },
+  "objects_arm": {
+   "visible": 547,
+   "correct": 74,
+   "oop": 62,
+   "oop_flagged": 10,
+   "oop_rate": 0.16129
+  },
+  "objects_clear": {
+   "visible": 1992,
+   "correct": 1456,
+   "oop": 190,
+   "oop_flagged": 172,
+   "oop_rate": 0.90526
+  },
+  "seen_only_by_corner": {
+   "objects": 125,
+   "correct": 7,
+   "oop": 14,
+   "oop_flagged": 2
+  },
+  "holders": {
+   "rackSBS24": {
+    "total": 31,
+    "found": 27,
+    "checked": 22,
+    "correct": 26,
+    "wrong": 0,
+    "unread": 1,
+    "half_turns": 14,
+    "half_turns_correct": 12
+   },
+   "rack15": {
+    "total": 76,
+    "found": 62,
+    "checked": 47,
+    "correct": 57,
+    "wrong": 0,
+    "unread": 5,
+    "half_turns": 23,
+    "half_turns_correct": 15
+   },
+   "plateB100": {
+    "total": 29,
+    "found": 27,
+    "checked": 25,
+    "correct": 23,
+    "wrong": 0,
+    "unread": 4,
+    "half_turns": 10,
+    "half_turns_correct": 8
+   },
+   "plateB250": {
+    "total": 26,
+    "found": 20,
+    "checked": 20,
+    "correct": 17,
+    "wrong": 0,
+    "unread": 3,
+    "half_turns": 6,
+    "half_turns_correct": 4
+   },
+   "rack50": {
+    "total": 28,
+    "found": 25,
+    "checked": 22,
+    "correct": 23,
+    "wrong": 0,
+    "unread": 2,
+    "half_turns": 8,
+    "half_turns_correct": 6
+   }
+  },
+  "extra_holders": 12,
+  "confirmed_poses": {
+   "checked": 136,
+   "off_5_to_10_mm": 6,
+   "off_over_10_mm": 0,
+   "extra_checked": 1,
+   "marks_wrong": 0
+  },
+  "false_detections": {
+   "total": 12,
+   "confident": 8
+  },
+  "empty_slots": {
+   "empty_in_found_holders": 403,
+   "read_as_object": 8,
+   "rate": 0.01985,
+   "by_class": {
+    "tube50": 8
+   },
+   "by_holder": {
+    "rack50": 8
+   }
+  },
+  "ghosts": {
+   "looks": 60,
+   "total": 0,
+   "per_look": 0.0,
+   "by_class": {}
+  },
+  "lying_tubes_on_table": {
+   "empty": {
+    "visible": 10,
+    "proposed": 8,
+    "correct": 0,
+    "flagged": 8,
+    "lying_object": 8
+   },
+   "with_liquid": {
+    "visible": 36,
+    "proposed": 34,
+    "correct": 0,
+    "flagged": 34,
+    "lying_object": 34
+   }
+  },
+  "lying_object_class": {
+   "lying_on_table_proposed": 74,
+   "reported_lying_object": 61,
+   "standing_reported_lying_object": 0,
+   "lying_right_class": 12
+  },
+  "rack15_by_fill": {
+   "full": {
+    "total": 74,
+    "found": 62,
+    "checked": 47,
+    "read_correct": 57,
+    "check_ratio_min": 0.7128,
+    "check_ratio_median": 0.8252
+   },
+   "less": {
+    "total": 2,
+    "found": 0,
+    "checked": 0,
+    "read_correct": 0,
+    "check_ratio_min": null,
+    "check_ratio_median": null
+   }
+  },
+  "look_s": {
+   "wall_median": 4.851,
+   "wall_p95": 8.987,
+   "wall_max": 11.888,
+   "cpu_median": 3.056,
+   "cpu_p95": 4.488,
+   "cpu_max": 4.826
+  }
+ }
+}

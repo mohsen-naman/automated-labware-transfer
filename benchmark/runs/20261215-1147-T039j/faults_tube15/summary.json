@@ -1,0 +1,91 @@
+{
+ "tube15 missing": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "skipped: source empty"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "tube15 blocked": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "returned_reported": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "operator notified: destination r15_dst [0, 1] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [0, 3] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [0, 4] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [2, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [2, 5] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [3, 2] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [3, 3] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [3, 4] occupied, tube returned to its source slot, not transferred",
+   "operator notified: destination r15_dst [3, 5] occupied, tube returned to its source slot, not transferred"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 0
+ },
+ "tube15 moved": {
+  "cases": 10,
+  "errors": 0,
+  "detected": 10,
+  "class": {
+   "completed": 10
+  },
+  "word": {
+   "recovered": 10
+  },
+  "outcomes": [
+   "completed"
+  ],
+  "floor": 0,
+  "down": 0,
+  "operator_calls": {},
+  "recovery_actions": {
+   "set_down_table": 0,
+   "repick_table": 0,
+   "reseat_after_look": 0,
+   "reseat_return": 0,
+   "item_left_slot": 0
+  },
+  "grip_loss_ok": null,
+  "detect_ms_max": null,
+  "worst_seat_xy_mm": 1.46
+ }
+}

@@ -1,0 +1,9 @@
+#!/bin/zsh
+# T049b: Layout screen official test, second start (protocol T049 Addendum 1: same seeds); a3038e7 extract reused
+set -o pipefail
+cd ".worktrees/coord-b"; M=".worktrees/coord-b"; R=".worktrees/coord-b/benchmark/runs/20261216-1018-T049b"
+OLD=/tmp/T049_main_a3038e7
+nice -n 10 .venv/bin/python tools/t035_layout_check.py "$R" --official --seed-base 49100000 --draw-seed 49200000 --main "$OLD" --types tube15,tube50,bottle100,bottle250,cryo2 --per-type 3 --offset-types bottle100,bottle250,cryo2 2>&1 | tee /tmp/T049b_log.txt
+echo "tool exit $?"
+cp /tmp/T049b_log.txt "$R/log.txt"
+# afterwards env.txt, command.txt, memory_log.txt and memwatch.sh copied into $R

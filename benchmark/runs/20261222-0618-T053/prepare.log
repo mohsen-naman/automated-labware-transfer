@@ -1,0 +1,43 @@
+replay T016-15 job 0: record matched, setup matched, 30.7 s
+  f_open: 102 frames, sim 0.001-3.368 s at 1.0x, worst tilt 0.02 deg
+  t15_reach: 21 frames, sim 13.809-14.476 s at 1.0x, worst tilt 0.01 deg
+  t15_grip: 62 frames, sim 14.509-15.322 s at 0.4x, worst tilt 0.12 deg
+  t15_carry: 42 frames, sim 15.336-16.702 s at 1.0x, worst tilt 0.16 deg
+  t15_place: 44 frames, sim 16.736-18.169 s at 1.0x, worst tilt 0.07 deg
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+replay T016-50 job 0: record matched, setup matched, 38.4 s
+  t50_reach: 54 frames, sim 3.134-4.901 s at 1.0x, worst tilt 0.11 deg
+  t50_carry: 65 frames, sim 4.934-7.067 s at 1.0x, worst tilt 0.11 deg
+  t50_place: 42 frames, sim 7.101-8.467 s at 1.0x, worst tilt 0.05 deg
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+replay T016-15 job 0: record matched, setup matched
+  ai_tubes: state at 0.001 s saved (worst tilt 0.00 deg)
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+  ai_tubes: 36 labels (15 mL tube 24, 50 mL tube 12), 0 reported objects not labelled, 36 items in the cell, 0 of them without a label; 60 frames
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+replay T039d-bottle250 job 0: record matched, setup matched, 33.5 s
+  b250_reach: 24 frames, sim 49.725-50.492 s at 1.0x, worst tilt 0.01 deg
+  b250_grip: 36 frames, sim 50.525-51.692 s at 1.0x, worst tilt 0.12 deg
+  b250_carry1: 90 frames, sim 51.725-54.692 s at 1.0x, worst tilt 0.05 deg
+  b250_carry2: 100 frames, sim 54.725-58.025 s at 1.0x, worst tilt 0.09 deg
+  b250_place: 45 frames, sim 58.058-59.525 s at 1.0x, worst tilt 0.05 deg
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+replay T039d-bottle100 job 0: record matched, setup matched, 27.3 s
+  b100_reach: 61 frames, sim 3.234-5.234 s at 1.0x, worst tilt 0.11 deg
+  b100_liquid: 78 frames, sim 5.267-7.834 s at 1.0x, worst tilt 0.12 deg
+  b100_carry: 94 frames, sim 7.867-10.967 s at 1.0x, worst tilt 0.09 deg
+  b100_place: 27 frames, sim 11.001-11.867 s at 1.0x, worst tilt 0.08 deg
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+replay T039f-cryo2 job 0: record matched, setup matched, 35.2 s
+  c1_reach: 55 frames, sim 4.450-6.250 s at 1.0x, worst tilt 0.57 deg
+  c1_carry: 68 frames, sim 6.283-8.517 s at 1.0x, worst tilt 0.50 deg
+  c1_place: 70 frames, sim 8.550-9.700 s at 0.5x, worst tilt 0.47 deg
+  e_final: 102 frames, sim 74.325-77.692 s at 1.0x, worst tilt 0.51 deg
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

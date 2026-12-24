@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labware Transfer · Stop (mockup)</title>
+<link rel="stylesheet" href="style.css">
+<script src="sample-data.js"></script>
+<script src="ui.js"></script>
+<style>
+  main { padding-bottom: 18px; }
+  .where-racks { display: grid; gap: 14px; justify-items: start; align-content: start; }
+  .dialog-foot .btn { min-width: 0; }
+  .btn.two-line { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; }
+  .btn.two-line .row { display: inline-flex; align-items: center; gap: 10px; }
+  .safe { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 10px 14px; border-radius: 8px; background: #f1f4f6; font-size: 16px; color: var(--ink); }
+  .safe .icon { width: 22px; height: 22px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="bar-top" data-step="3" data-state="stopped" data-clock="14:04"></header>
+
+<main id="live"></main>
+
+<footer class="bar-bottom">
+  <button class="btn" disabled><i data-i="pause"></i>Pause</button>
+  <span class="spacer"></span>
+  <button class="btn stop"><i data-i="stop"></i>Stop</button>
+</footer>
+
+<div class="scrim"></div>
+<section class="dialog stop" role="alertdialog" aria-labelledby="msg-title">
+  <div class="dialog-head"><i data-i="stop"></i>Stopped · needs you<span class="where num">14:04 · Tube 16 of 24</span></div>
+  <div class="dialog-body">
+    <div>
+      <h2 id="msg-title"></h2>
+      <dl class="facts" id="facts"></dl>
+      <div class="safe"><i data-i="info"></i>The robot is holding still and will not move until you press a button.</div>
+    </div>
+    <div class="where-racks" id="where"></div>
+  </div>
+  <div class="dialog-foot">
+    <button class="btn stop two-line"><span class="row"><i data-i="stop"></i>Stop job</span><span class="btn-sub">End and get the report</span></button>
+    <span class="spacer"></span>
+    <button class="btn two-line"><span class="row"><i data-i="skip"></i>Skip C4</span><span class="btn-sub">Leave it, go on to C5</span></button>
+    <button class="btn primary two-line"><span class="row"><i data-i="play"></i>Continue</span><span class="btn-sub">Try C4 again</span></button>
+  </div>
+</section>
+
+<script>
+  /* Behind the stop: the sample job after 15 tubes, at the grasp of C4. */
+  document.getElementById("live").innerHTML = TT.liveHTML({ done: 15, step: "grasp", into: 3.0, notices: 1,
+    feed: [["14:03", "notice", "B3 not moved: Destination B3 was not empty."], ["14:04", "info", "C2: weak grip, put back and grasped again."]] });
+  var m = TT.messages[2];
+  document.getElementById("msg-title").textContent = m.title;
+  document.getElementById("facts").innerHTML =
+    "<dt>What happened</dt><dd>" + m.happened + "</dd>" +
+    "<dt>What the robot did</dt><dd>" + m.robot_did + "</dd>" +
+    "<dt>What you do</dt><dd><ol>" + m.you_do.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol></dd>";
+  document.getElementById("where").innerHTML =
+    TT.rackHTML("r15_src", { slot: 30, gap: 5, fill: "dim", states: { C4: "full" }, marks: { C4: "stopmark" }, glyphs: { C4: "!" }, title: "Source 15 mL · C4" });
+</script>
+</body>
+</html>

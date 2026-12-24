@@ -1,0 +1,9 @@
+﻿Job,Line,Load,Tube size (mL),From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Start (s),Time (s),Messages,Notes,Robot record
+J-UI-S5,1,1,15,Source 15 mL,A1,Destination 15 mL,A1,Destination 15 mL,A1,moved,3.9,5.4,,,"placed, corrected"
+J-UI-S5,2,1,15,Source 15 mL,A2,Destination 15 mL,A2,Destination 15 mL,A2,moved,9.3,5.0,,,"placed, corrected"
+J-UI-S5,3,1,15,Source 15 mL,A3,Destination 15 mL,A3,Destination 15 mL,A3,moved,14.3,5.0,,,"placed, corrected"
+J-UI-S5,4,1,15,Source 15 mL,A4,Destination 15 mL,A4,,,not moved,19.3,2.7,M1,Source 15 mL moved and could not be found. The camera does not see it in its own slot at the end: check it.,"operator called: rack moved, not re-localised"
+J-UI-S5,5,1,15,Source 15 mL,A5,Destination 15 mL,A5,,,not moved,23.6,0.0,,Job stopped before this tube. The camera does not see it in its own slot at the end: check it.,
+J-UI-S5,6,1,15,Source 15 mL,A6,Destination 15 mL,A6,,,not moved,23.6,0.0,,Job stopped before this tube. The camera does not see it in its own slot at the end: check it.,
+J-UI-S5,7,1,15,Source 15 mL,B1,Destination 15 mL,B1,,,not moved,23.6,0.0,,Job stopped before this tube. The camera does not see it in its own slot at the end: check it.,
+J-UI-S5,8,1,15,Source 15 mL,B2,Destination 15 mL,B2,,,not moved,23.6,0.0,,Job stopped before this tube. The camera does not see it in its own slot at the end: check it.,

@@ -1,0 +1,42 @@
+== cryo2: jobs 100 transfers 1000 limit_xy 1.5
+ outcomes {'placed': 20, 'placed with correction': 980} errors []
+ keys ['actions', 'after_place', 'aligned', 'audit', 'camera', 'creep_at_phase_start_mm', 'creep_mm', 'creep_tilt_deg', 'creep_xyz_mm', 'cycle_s', 'drop_safe', 'fill', 'flipped', 'gate_failures', 'grasp_gap_mm', 'look_move', 'max_neighbour_move_mm', 'min_grip_force_frac', 'min_grip_force_phase', 'neighbour_moved', 'nonpad_contact_steps', 'nonpad_first', 'outcome', 'peak_lower_at', 'peak_lower_effort_nm', 'peak_lower_phase', 'placed_at', 'placed_ok', 'recovery', 'release_gap_mm', 'robot_contact_steps', 'robot_contact_steps_by_phase', 'robot_cycle_s', 'seat_xy_err_mm', 'seat_z_err_mm', 'tilt_deg', 'tripped', 'tube']
+ outcome counts Counter({'placed with correction': 980, 'placed': 20})
+ actions nonempty 0 Counter()
+ recovery nonnull 0
+ tripped 0 gate_failures 0
+ after_place states Counter({'seated': 1000}) parked 0 looks>1 0
+ audit Counter({'seated': 1000}) placed_ok 1000 flipped 0 aligned 1000
+ robot contact 0 nonpad 0 neigh>2 0 neigh max 0.04
+ xy>lim 0 |z|>2 0 tilt>3 0
+ creep>1.5 0 creep>1.45 0 top [(0.661, 91, 3, 'tube_c2_src_5_0', 0.0, [0.61, 0.26, 0.02]), (0.647, 62, 5, 'tube_c2_src_5_0', 0.0, [0.6, 0.23, 0.02]), (0.647, 52, 4, 'tube_c2_src_5_0', 0.0, [0.6, 0.25, 0.02]), (0.646, 78, 1, 'tube_c2_src_5_0', 0.0, [0.59, 0.26, 0.03]), (0.645, 96, 1, 'tube_c2_src_5_0', 0.5, [0.59, 0.25, 0.02]), (0.645, 48, 8, 'tube_c2_src_5_0', 0.0, [0.61, 0.22, 0.03])]
+ summary cycle {'n': 1000, 'mean': 5.044, 'p95': 5.517, 'min': 4.83, 'max': 5.64} xy {'n': 1000, 'mean': 0.21, 'p95': 0.41, 'min': 0.01, 'max': 0.73} z {'n': 1000, 'mean': -0.59, 'p95': -0.56, 'min': -0.63, 'max': -0.56} tilt {'n': 1000, 'mean': 0.007, 'p95': 0.01, 'min': 0.0, 'max': 0.06} creep {'n': 1000, 'mean': 0.515, 'p95': 0.613, 'min': 0.38, 'max': 0.661} relooks 0 non_relook_actions 0 gate 0 audit {'seated': 1000}
+ cycle_s (incl look) mean 5.244 p95 5.717
+== bottle100: jobs 200 transfers 1000 limit_xy 2.0
+ outcomes {'placed': 5, 'placed with correction': 995} errors []
+ keys ['actions', 'after_place', 'aligned', 'audit', 'camera', 'creep_at_phase_start_mm', 'creep_mm', 'creep_tilt_deg', 'creep_xyz_mm', 'cycle_s', 'drop_safe', 'fill', 'flipped', 'gate_failures', 'grasp_gap_mm', 'look_move', 'max_neighbour_move_mm', 'min_grip_force_frac', 'min_grip_force_phase', 'neighbour_moved', 'nonpad_contact_steps', 'nonpad_first', 'outcome', 'peak_lower_at', 'peak_lower_effort_nm', 'peak_lower_phase', 'placed_at', 'placed_ok', 'recovery', 'release_gap_mm', 'robot_contact_steps', 'robot_contact_steps_by_phase', 'robot_cycle_s', 'seat_xy_err_mm', 'seat_z_err_mm', 'tilt_deg', 'tripped', 'tube']
+ outcome counts Counter({'placed with correction': 995, 'placed': 5})
+ actions nonempty 0 Counter()
+ recovery nonnull 0
+ tripped 0 gate_failures 0
+ after_place states Counter({'seated': 1000}) parked 0 looks>1 0
+ audit Counter({'seated': 1000}) placed_ok 1000 flipped 0 aligned 1000
+ robot contact 0 nonpad 0 neigh>2 0 neigh max 0.0
+ xy>lim 0 |z|>2 0 tilt>3 0
+ creep>1.5 0 creep>1.45 0 top [(0.774, 51, 4, 'tube_b100_src_1_1', 0.0, [-0.1, 0.3, -0.71]), (0.766, 199, 3, 'tube_b100_src_1_1', 1.0, [-0.1, 0.3, -0.7]), (0.764, 67, 3, 'tube_b100_src_1_1', 0.5, [-0.1, 0.27, -0.71]), (0.763, 9, 3, 'tube_b100_src_1_1', 0.0, [-0.11, 0.27, -0.7]), (0.761, 50, 1, 'tube_b100_src_1_1', 0.0, [-0.1, 0.25, -0.71]), (0.758, 191, 2, 'tube_b100_src_1_1', 0.5, [-0.09, 0.25, -0.71])]
+ summary cycle {'n': 1000, 'mean': 4.86, 'p95': 5.586, 'min': 4.398, 'max': 5.597} xy {'n': 1000, 'mean': 0.358, 'p95': 0.67, 'min': 0.01, 'max': 0.9} z {'n': 1000, 'mean': -0.592, 'p95': -0.55, 'min': -0.64, 'max': -0.55} tilt {'n': 1000, 'mean': 0.0, 'p95': 0.0, 'min': 0.0, 'max': 0.0} creep {'n': 1000, 'mean': 0.457, 'p95': 0.741, 'min': 0.211, 'max': 0.774} relooks 0 non_relook_actions 0 gate 0 audit {'seated': 1000}
+ cycle_s (incl look) mean 5.06 p95 5.786
+== bottle250: jobs 200 transfers 1000 limit_xy 2.0
+ outcomes {'placed with correction': 1000} errors []
+ keys ['actions', 'after_place', 'aligned', 'audit', 'camera', 'creep_at_phase_start_mm', 'creep_mm', 'creep_tilt_deg', 'creep_xyz_mm', 'cycle_s', 'drop_safe', 'fill', 'flipped', 'gate_failures', 'grasp_gap_mm', 'look_move', 'max_neighbour_move_mm', 'min_grip_force_frac', 'min_grip_force_phase', 'neighbour_moved', 'nonpad_contact_steps', 'nonpad_first', 'outcome', 'peak_lower_at', 'peak_lower_effort_nm', 'peak_lower_phase', 'placed_at', 'placed_ok', 'recovery', 'release_gap_mm', 'robot_contact_steps', 'robot_contact_steps_by_phase', 'robot_cycle_s', 'seat_xy_err_mm', 'seat_z_err_mm', 'tilt_deg', 'tripped', 'tube']
+ outcome counts Counter({'placed with correction': 1000})
+ actions nonempty 0 Counter()
+ recovery nonnull 0
+ tripped 0 gate_failures 0
+ after_place states Counter({'seated': 1000}) parked 0 looks>1 0
+ audit Counter({'seated': 1000}) placed_ok 1000 flipped 0 aligned 1000
+ robot contact 0 nonpad 0 neigh>2 0 neigh max 0.0
+ xy>lim 0 |z|>2 0 tilt>3 0
+ creep>1.5 0 creep>1.45 0 top [(0.924, 174, 1, 'tube_b250_src_0_2', 0.5, [0.78, 0.13, -0.48]), (0.924, 65, 3, 'tube_b250_src_0_2', 1.0, [0.8, 0.13, -0.45]), (0.923, 82, 2, 'tube_b250_src_0_2', 1.0, [0.79, 0.12, -0.45]), (0.922, 93, 0, 'tube_b250_src_0_2', 0.0, [0.78, 0.05, -0.49]), (0.921, 112, 3, 'tube_b250_src_0_2', 0.0, [0.78, 0.09, -0.48]), (0.921, 92, 2, 'tube_b250_src_0_2', 0.5, [0.78, 0.13, -0.47])]
+ summary cycle {'n': 1000, 'mean': 5.917, 'p95': 7.095, 'min': 5.19, 'max': 7.279} xy {'n': 1000, 'mean': 0.526, 'p95': 0.84, 'min': 0.04, 'max': 1.01} z {'n': 1000, 'mean': -0.594, 'p95': -0.55, 'min': -0.66, 'max': -0.55} tilt {'n': 1000, 'mean': 0.0, 'p95': 0.0, 'min': 0.0, 'max': 0.0} creep {'n': 1000, 'mean': 0.526, 'p95': 0.914, 'min': 0.293, 'max': 0.924} relooks 0 non_relook_actions 0 gate 0 audit {'seated': 1000}
+ cycle_s (incl look) mean 6.117 p95 7.295

@@ -1,0 +1,130 @@
+{
+ "shot": "c1_carry",
+ "ok": true,
+ "why": "a following orbit from the other side as the gripper carries the vial (top-down, the arm hid it)",
+ "source": "T039f-cryo2",
+ "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+ "job": 0,
+ "base": "t040",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 68,
+ "fps": 30,
+ "video_s": 2.267,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 0,
+ "item": "cryo",
+ "sim_window_s": [
+  6.2833,
+  8.5167
+ ],
+ "start": [
+  "phase_end",
+  0,
+  "lift",
+  0.0
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.68,
+     "az_rel": -105,
+     "el": 36,
+     "fovy": 30
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.6,
+     "az_rel": -70,
+     "el": 30,
+     "fovy": 30
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.0",
+   "0.03"
+  ],
+  "target2": [],
+  "ease": "inout",
+  "first_pos": [
+   0.611,
+   -0.1619,
+   0.491
+  ],
+  "last_pos": [
+   0.1655,
+   -0.5819,
+   0.4105
+  ],
+  "first_dir": [
+   -0.3719,
+   0.7185,
+   -0.5878
+  ],
+  "last_dir": [
+   -0.7672,
+   0.4017,
+   -0.5
+  ],
+  "lowest_z": 0.4105,
+  "focus_m": [
+   0.6,
+   0.68
+  ]
+ },
+ "chained": true,
+ "frame_step_s": 0.03333,
+ "fstop": 5.6,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.505,
+  "at": [
+   65,
+   "tube_c2_src_4_2"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T039f-cryo2",
+  "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+  "job": 0,
+  "seed_base": 40000000,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "item",
+   "index",
+   "conditions",
+   "picks",
+   "rack_offsets",
+   "offsets_again",
+   "relook",
+   "transfers",
+   "layout"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "14401e4",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "a444b603aa63a5c5de5631bce4469cde21f21f920603f4c02bbc0b28fbc831ad"
+}

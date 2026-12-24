@@ -1,0 +1,41 @@
+.venv
+# Agent worktrees (see AGENTS.md, Git).
+.worktrees/
+__pycache__/
+*.pyc
+.DS_Store
+# Large media: record path, size and SHA-256 in the run report instead.
+*.mp4
+# Exception (D24): compressed web videos the article embeds, at most 12 MB each.
+!article/assets/*.mp4
+# The upload copy of the page (A102): the same videos, byte-identical, so git stores them once.
+!article/falcon-tube-pick-place-v*/assets/*.mp4
+*.mov
+*.blend
+*.blend1
+benchmark/runs/*/frames/
+benchmark/runs/*/renders/
+MUJOCO_LOG.TXT
+!article/assets/replay/rec*/live.mp4
+
+# D83: downloaded and large model weights stay out of git (recorded by SHA-256)
+/models/
+dev_scratch/
+
+# T053: the cinematic film (owner, 19 Dec): a separate file, not committed
+/film/
+# local only
+agents/
+AGENTS.md
+CLAUDE.md
+archive/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+film/
+# large media are recorded by SHA-256 in each run report.md, not committed
+*.blend
+article/
+MUJOCO_LOG.TXT
+site/

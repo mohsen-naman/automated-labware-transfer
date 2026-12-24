@@ -1,0 +1,51 @@
+{
+ "clip": "safe_tilt",
+ "file": "safe_tilt.mp4",
+ "sha256": "94fa81702a47af19452622e7cec8d07bdd9c60bfb93d004a353f3c3f369a5169",
+ "bytes": 1472997,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "15 mL tube tilted in the fingers. Off: silent failure, 58 mm off; on: the lowering check refuses to push the tilted tube into its hole, stop, operator called.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "slip_carry",
+   "case": 37,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 58.07,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "slip_carry",
+   "case": 37,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "safe_stop",
+    "outcome": "operator called: lower",
+    "actions": [
+     "operator"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

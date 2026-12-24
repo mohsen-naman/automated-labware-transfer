@@ -1,0 +1,6 @@
+for K in 0 1 2 3 4 5; do .venv/bin/python tools/t008_study.py "$RUN/shard$K" --study V2 --shard "$K/6"; done (in parallel); tools/t008_merge.py
+# As run: the six shards were started by a wrapper script that would then have run V2-off. After the owner's amendment (V2-off dropped,
+# about 20:10, before any V2-off case ran), the wrapper was stopped (kill -9 on the wrapper PID only; the shards kept running).
+# A second script waited for the shards, then ran:
+.venv/bin/python tools/t008_merge.py "$V2RUN" "$V2RUN"/shard0 "$V2RUN"/shard1 "$V2RUN"/shard2 "$V2RUN"/shard3 "$V2RUN"/shard4 "$V2RUN"/shard5 2>&1 | tee "$V2RUN/merge.txt"
+.venv/bin/python tools/t023_criteria.py fault "$V2RUN" | tee "$V2RUN/criteria.txt"

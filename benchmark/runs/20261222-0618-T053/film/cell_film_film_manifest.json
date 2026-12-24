@@ -1,0 +1,4278 @@
+{
+ "task": "T053",
+ "evidence": "development render (D36): a check, never evidence",
+ "film": "cell_film.mp4",
+ "bytes": 12728403,
+ "sha256": "10d51813661e1b7375fdc8c1d54ad26c76851e1ff3a99f152456340c5d7e419a",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "frames": 1342,
+ "video_s": 44.733,
+ "bitrate_kbps": 2400,
+ "grade": {
+  "vignette": 0.16
+ },
+ "motion_blur_shutter_frames": 0.15,
+ "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd",
+ "shots": [
+  {
+   "shot": "f_open",
+   "film_frames": [
+    0,
+    101
+   ],
+   "film_s": [
+    0.0,
+    3.4
+   ],
+   "why": "opening: tight on the gripper's fingers, then a pull-back revealing the robot and the bench",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": null,
+   "item": null,
+   "hold": false,
+   "sim_window_s": [
+    0.001,
+    3.3677
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": true,
+   "fstop": 2.8,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.16,
+       "az_rel": 10,
+       "el": 6,
+       "fovy": 30,
+       "tmix": 0.0
+      }
+     ],
+     [
+      0.2,
+      {
+       "dist": 0.24,
+       "az_rel": 6,
+       "el": 8,
+       "fovy": 30,
+       "tmix": 0.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 2.4,
+       "az_rel": -45,
+       "el": 24,
+       "fovy": 34,
+       "tmix": 1.0
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "target2": [
+     "point",
+     "(0.3, 0.0, 0.12)"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     -0.2077,
+     0.6329,
+     0.3495
+    ],
+    "last_pos": [
+     1.3699,
+     1.9137,
+     1.0962
+    ],
+    "first_dir": [
+     0.4327,
+     -0.8955,
+     -0.1045
+    ],
+    "last_dir": [
+     -0.4458,
+     -0.7974,
+     -0.4067
+    ],
+    "lowest_z": 0.3495,
+    "focus_m": [
+     0.16,
+     2.4
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.015,
+    "at": [
+     4,
+     "tube_r15_src_1_0"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "ai_tubes",
+   "film_frames": [
+    102,
+    161
+   ],
+   "film_s": [
+    3.4,
+    5.4
+   ],
+   "why": "the corner D455's view of the tube table with the AI agent v5's item labels (its report on that frame)",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": null,
+   "item": null,
+   "hold": null,
+   "sim_window_s": null,
+   "sim_t": 0.001,
+   "speed": null,
+   "slow_motion": null,
+   "close_up": null,
+   "fstop": null,
+   "samples": null,
+   "camera": "d455_corner",
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.0,
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": "d455",
+   "noise_seed": 53000000,
+   "on_screen": [
+    "15 mL tube",
+    "50 mL tube"
+   ],
+   "labels": [
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      0,
+      0
+     ],
+     "centre": [
+      0.0012,
+      -0.5762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      497.6,
+      432.6
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      0,
+      1
+     ],
+     "centre": [
+      0.0012,
+      -0.5262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      511.7,
+      422.9
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      0,
+      2
+     ],
+     "centre": [
+      0.0012,
+      -0.4762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      525.3,
+      413.5
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      0,
+      3
+     ],
+     "centre": [
+      0.0012,
+      -0.4262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      538.6,
+      404.3
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      1,
+      0
+     ],
+     "centre": [
+      0.0512,
+      -0.5762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      508.2,
+      442.5
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      1,
+      1
+     ],
+     "centre": [
+      0.0512,
+      -0.5262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      522.3,
+      432.6
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      1,
+      2
+     ],
+     "centre": [
+      0.0512,
+      -0.4762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      536.0,
+      422.9
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      1,
+      3
+     ],
+     "centre": [
+      0.0512,
+      -0.4262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      549.4,
+      413.5
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      2,
+      0
+     ],
+     "centre": [
+      0.1013,
+      -0.5762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      519.1,
+      452.8
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      2,
+      1
+     ],
+     "centre": [
+      0.1013,
+      -0.5262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      533.2,
+      442.5
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      2,
+      2
+     ],
+     "centre": [
+      0.1013,
+      -0.4762
+     ],
+     "top_m": 0.1195,
+     "px": [
+      547.0,
+      432.6
+     ]
+    },
+    {
+     "class": "tube50",
+     "text": "50 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 3,
+     "rack_type": "rack50",
+     "slot": [
+      2,
+      3
+     ],
+     "centre": [
+      0.1013,
+      -0.4262
+     ],
+     "top_m": 0.1195,
+     "px": [
+      560.4,
+      422.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      0
+     ],
+     "centre": [
+      0.367,
+      -0.4505
+     ],
+     "top_m": 0.1245,
+     "px": [
+      617.5,
+      481.8
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      1
+     ],
+     "centre": [
+      0.367,
+      -0.4145
+     ],
+     "top_m": 0.1245,
+     "px": [
+      627.1,
+      473.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      2
+     ],
+     "centre": [
+      0.367,
+      -0.3785
+     ],
+     "top_m": 0.1245,
+     "px": [
+      636.5,
+      466.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      3
+     ],
+     "centre": [
+      0.367,
+      -0.3425
+     ],
+     "top_m": 0.1245,
+     "px": [
+      645.8,
+      458.4
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      4
+     ],
+     "centre": [
+      0.367,
+      -0.3065
+     ],
+     "top_m": 0.1245,
+     "px": [
+      654.8,
+      450.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      0,
+      5
+     ],
+     "centre": [
+      0.367,
+      -0.2705
+     ],
+     "top_m": 0.1245,
+     "px": [
+      663.7,
+      443.5
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      0
+     ],
+     "centre": [
+      0.403,
+      -0.4505
+     ],
+     "top_m": 0.1245,
+     "px": [
+      626.8,
+      490.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      1
+     ],
+     "centre": [
+      0.403,
+      -0.4145
+     ],
+     "top_m": 0.1245,
+     "px": [
+      636.5,
+      481.8
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      2
+     ],
+     "centre": [
+      0.403,
+      -0.3785
+     ],
+     "top_m": 0.1245,
+     "px": [
+      645.9,
+      473.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      3
+     ],
+     "centre": [
+      0.403,
+      -0.3425
+     ],
+     "top_m": 0.1245,
+     "px": [
+      655.2,
+      466.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      4
+     ],
+     "centre": [
+      0.403,
+      -0.3065
+     ],
+     "top_m": 0.1245,
+     "px": [
+      664.2,
+      458.4
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      1,
+      5
+     ],
+     "centre": [
+      0.403,
+      -0.2705
+     ],
+     "top_m": 0.1245,
+     "px": [
+      673.1,
+      450.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      0
+     ],
+     "centre": [
+      0.439,
+      -0.4505
+     ],
+     "top_m": 0.1245,
+     "px": [
+      636.4,
+      498.3
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      1
+     ],
+     "centre": [
+      0.439,
+      -0.4145
+     ],
+     "top_m": 0.1245,
+     "px": [
+      646.0,
+      490.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      2
+     ],
+     "centre": [
+      0.439,
+      -0.3785
+     ],
+     "top_m": 0.1245,
+     "px": [
+      655.5,
+      481.8
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      3
+     ],
+     "centre": [
+      0.439,
+      -0.3425
+     ],
+     "top_m": 0.1245,
+     "px": [
+      664.7,
+      473.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      4
+     ],
+     "centre": [
+      0.439,
+      -0.3065
+     ],
+     "top_m": 0.1245,
+     "px": [
+      673.8,
+      466.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      2,
+      5
+     ],
+     "centre": [
+      0.439,
+      -0.2705
+     ],
+     "top_m": 0.1245,
+     "px": [
+      682.7,
+      458.4
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      0
+     ],
+     "centre": [
+      0.475,
+      -0.4505
+     ],
+     "top_m": 0.1245,
+     "px": [
+      646.2,
+      506.8
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      1
+     ],
+     "centre": [
+      0.475,
+      -0.4145
+     ],
+     "top_m": 0.1245,
+     "px": [
+      655.8,
+      498.3
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      2
+     ],
+     "centre": [
+      0.475,
+      -0.3785
+     ],
+     "top_m": 0.1245,
+     "px": [
+      665.2,
+      490.0
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      3
+     ],
+     "centre": [
+      0.475,
+      -0.3425
+     ],
+     "top_m": 0.1245,
+     "px": [
+      674.5,
+      481.8
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      4
+     ],
+     "centre": [
+      0.475,
+      -0.3065
+     ],
+     "top_m": 0.1245,
+     "px": [
+      683.5,
+      473.9
+     ]
+    },
+    {
+     "class": "tube15",
+     "text": "15 mL tube",
+     "conf": 1.0,
+     "kind": "slot",
+     "rack": 4,
+     "rack_type": "rack15",
+     "slot": [
+      3,
+      5
+     ],
+     "centre": [
+      0.475,
+      -0.2705
+     ],
+     "top_m": 0.1245,
+     "px": [
+      692.4,
+      466.0
+     ]
+    }
+   ],
+   "not_labelled": [],
+   "label_truth": [
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_0_0",
+     "item_type": "50ml",
+     "dist_mm": 0.8
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_0_1",
+     "item_type": "50ml",
+     "dist_mm": 1.2
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_0_2",
+     "item_type": "50ml",
+     "dist_mm": 1.3
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_0_3",
+     "item_type": "50ml",
+     "dist_mm": 1.0
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_1_0",
+     "item_type": "50ml",
+     "dist_mm": 1.2
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_1_1",
+     "item_type": "50ml",
+     "dist_mm": 0.9
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_1_2",
+     "item_type": "50ml",
+     "dist_mm": 1.6
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_1_3",
+     "item_type": "50ml",
+     "dist_mm": 1.4
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_2_0",
+     "item_type": "50ml",
+     "dist_mm": 0.4
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_2_1",
+     "item_type": "50ml",
+     "dist_mm": 0.9
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_2_2",
+     "item_type": "50ml",
+     "dist_mm": 1.6
+    },
+    {
+     "text": "50 mL tube",
+     "nearest_item": "tube_r50_src_2_3",
+     "item_type": "50ml",
+     "dist_mm": 0.1
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_0",
+     "item_type": "15ml",
+     "dist_mm": 2.6
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_1",
+     "item_type": "15ml",
+     "dist_mm": 1.7
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_2",
+     "item_type": "15ml",
+     "dist_mm": 2.0
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_3",
+     "item_type": "15ml",
+     "dist_mm": 2.3
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_4",
+     "item_type": "15ml",
+     "dist_mm": 2.1
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_0_5",
+     "item_type": "15ml",
+     "dist_mm": 2.0
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_0",
+     "item_type": "15ml",
+     "dist_mm": 2.4
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_1",
+     "item_type": "15ml",
+     "dist_mm": 0.4
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_2",
+     "item_type": "15ml",
+     "dist_mm": 2.0
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_3",
+     "item_type": "15ml",
+     "dist_mm": 1.5
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_4",
+     "item_type": "15ml",
+     "dist_mm": 1.7
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_1_5",
+     "item_type": "15ml",
+     "dist_mm": 2.3
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_0",
+     "item_type": "15ml",
+     "dist_mm": 1.4
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_1",
+     "item_type": "15ml",
+     "dist_mm": 1.3
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_2",
+     "item_type": "15ml",
+     "dist_mm": 1.7
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_3",
+     "item_type": "15ml",
+     "dist_mm": 1.7
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_4",
+     "item_type": "15ml",
+     "dist_mm": 0.6
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_2_5",
+     "item_type": "15ml",
+     "dist_mm": 2.6
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_0",
+     "item_type": "15ml",
+     "dist_mm": 1.6
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_1",
+     "item_type": "15ml",
+     "dist_mm": 2.2
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_2",
+     "item_type": "15ml",
+     "dist_mm": 1.5
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_3",
+     "item_type": "15ml",
+     "dist_mm": 2.1
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_4",
+     "item_type": "15ml",
+     "dist_mm": 1.4
+    },
+    {
+     "text": "15 mL tube",
+     "nearest_item": "tube_r15_src_3_5",
+     "item_type": "15ml",
+     "dist_mm": 2.3
+    }
+   ],
+   "agent": {
+    "module": "supervisor/agent_id_v5.py",
+    "checkpoint": "agent_id_v5_model.pt",
+    "sha256": "fde76fc2b3aa983662b51fc5be7ba90281d2705e850ae417c55167f9d7721b76",
+    "timing_s": {
+     "ortho": 0.228,
+     "racks_marks": 0.857,
+     "proposals": 0.046,
+     "classify": 0.1,
+     "total": 1.231
+    },
+    "holders": [
+     {
+      "type": "rack15",
+      "centre": [
+       0.52,
+       -0.001
+      ],
+      "yaw": 0.00219,
+      "checked": true,
+      "orientation": "unread"
+     },
+     {
+      "type": "rack15",
+      "centre": [
+       0.4205,
+       0.35975
+      ],
+      "yaw": 0.0,
+      "checked": true,
+      "orientation": "unread"
+     },
+     {
+      "type": "rack50",
+      "centre": [
+       -0.50121,
+       -0.00118
+      ],
+      "yaw": 7e-05,
+      "checked": true,
+      "orientation": "unread"
+     },
+     {
+      "type": "rack50",
+      "centre": [
+       0.05125,
+       -0.50125
+      ],
+      "yaw": 0.0,
+      "checked": true,
+      "orientation": "unread"
+     },
+     {
+      "type": "rack15",
+      "centre": [
+       0.421,
+       -0.3605
+      ],
+      "yaw": 0.0,
+      "checked": true,
+      "orientation": "unread"
+     }
+    ],
+    "proposal_counts": {
+     "slot": 96,
+     "free": 2,
+     "hidden": 0
+    },
+    "notifications": [
+     "rack15 at (0.52, -0.00) m: orientation mark not read (mark not confirmed)",
+     "rack15 at (0.42, 0.36) m: orientation mark not read (mark not confirmed)",
+     "rack50 at (-0.50, -0.00) m: orientation mark not read (mark not confirmed)",
+     "rack50 at (0.05, -0.50) m: orientation mark not read (mark not confirmed)",
+     "rack15 at (0.42, -0.36) m: orientation mark not read (mark-height points at a side corner)"
+    ],
+    "unchecked_holders": []
+   },
+   "model_check": {
+    "body_parentid": true,
+    "body_mass": true,
+    "jnt_type": true,
+    "geom_type": true,
+    "geom_size": true,
+    "geom_pos": true,
+    "geom_quat": true,
+    "geom_bodyid": true,
+    "geom_rgba": true,
+    "geom_group": true,
+    "nq": true,
+    "nbody": true,
+    "d455_overhead": true,
+    "d455_corner": true
+   }
+  },
+  {
+   "shot": "t15_reach",
+   "film_frames": [
+    162,
+    182
+   ],
+   "film_s": [
+    5.4,
+    6.1
+   ],
+   "why": "top-down push-in with a slow turn: the gripper comes down onto the rack",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": 2,
+   "item": "t15",
+   "hold": false,
+   "sim_window_s": [
+    13.809,
+    14.4757
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.6,
+       "az_out": -10,
+       "el": 80,
+       "fovy": 32,
+       "tmix": 0.5
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.44,
+       "az_out": 25,
+       "el": 74,
+       "fovy": 32,
+       "tmix": 0.1
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "2",
+     "start",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.5553,
+     -0.1292,
+     0.7367
+    ],
+    "last_pos": [
+     0.4853,
+     -0.1464,
+     0.5428
+    ],
+    "first_dir": [
+     -0.1127,
+     -0.1321,
+     -0.9848
+    ],
+    "last_dir": [
+     -0.0263,
+     -0.2744,
+     -0.9613
+    ],
+    "lowest_z": 0.5428,
+    "focus_m": [
+     0.44,
+     0.6
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.013,
+    "at": [
+     17,
+     "tube_r15_src_3_3"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t15_grip",
+   "film_frames": [
+    183,
+    244
+   ],
+   "film_s": [
+    6.1,
+    8.167
+   ],
+   "why": "hero, slow motion (0.4x): bench-level macro, the cap meets the fingers and the tube lifts",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": 2,
+   "item": "t15",
+   "hold": false,
+   "sim_window_s": [
+    14.509,
+    15.3223
+   ],
+   "sim_t": null,
+   "speed": 0.4,
+   "slow_motion": true,
+   "close_up": true,
+   "fstop": 2.8,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.24,
+       "az_out": 75,
+       "el": 5,
+       "fovy": 22,
+       "tmix": 0.0
+      }
+     ],
+     [
+      0.5,
+      {
+       "dist": 0.21,
+       "az_out": 80,
+       "el": 6,
+       "fovy": 22,
+       "tmix": 0.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.2,
+       "az_out": 86,
+       "el": 9,
+       "fovy": 22,
+       "tmix": 1.0
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "2",
+     "start",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.3056,
+     -0.0985,
+     0.1384
+    ],
+    "last_pos": [
+     0.3101,
+     -0.1569,
+     0.2164
+    ],
+    "first_dir": [
+     0.6986,
+     -0.7101,
+     -0.0872
+    ],
+    "last_dir": [
+     0.8143,
+     -0.559,
+     -0.1564
+    ],
+    "lowest_z": 0.1384,
+    "focus_m": [
+     0.2,
+     0.24
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.122,
+    "at": [
+     61,
+     "tube_r15_src_3_5"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t15_carry",
+   "film_frames": [
+    245,
+    286
+   ],
+   "film_s": [
+    8.167,
+    9.567
+   ],
+   "why": "behind the gripper: the camera trails the tube as it is carried (a following dolly)",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": 2,
+   "item": "t15",
+   "hold": false,
+   "sim_window_s": [
+    15.3357,
+    16.7023
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.62,
+       "az_rel": -110,
+       "el": 24,
+       "fovy": 30
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.52,
+       "az_rel": -80,
+       "el": 20,
+       "fovy": 30
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.04"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     0.0225,
+     -0.6204,
+     0.4568
+    ],
+    "last_pos": [
+     0.3157,
+     -0.4099,
+     0.4148
+    ],
+    "first_dir": [
+     0.6884,
+     0.6005,
+     -0.4067
+    ],
+    "last_dir": [
+     0.3044,
+     0.889,
+     -0.342
+    ],
+    "lowest_z": 0.4148,
+    "focus_m": [
+     0.52,
+     0.62
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.157,
+    "at": [
+     37,
+     "tube_r15_src_3_5"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t15_place",
+   "film_frames": [
+    287,
+    330
+   ],
+   "film_s": [
+    9.567,
+    11.033
+   ],
+   "why": "bench level, rack focus from the tube in the gripper to the slot as it is seated",
+   "source": "T016-15",
+   "run": "benchmark/runs/20261208-1623-T016-15",
+   "job": 0,
+   "transfer": 2,
+   "item": "t15",
+   "hold": false,
+   "sim_window_s": [
+    16.7357,
+    18.169
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.58,
+       "az_out": 20,
+       "el": 6,
+       "fovy": 28,
+       "fmix": 1.0,
+       "tmix": 0.55
+      }
+     ],
+     [
+      0.7,
+      {
+       "dist": 0.5,
+       "az_out": 26,
+       "el": 6,
+       "fovy": 28,
+       "fmix": 1.0,
+       "tmix": 0.25
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.46,
+       "az_out": 30,
+       "el": 7,
+       "fovy": 28,
+       "fmix": 0.0,
+       "tmix": 0.1
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "2",
+     "end",
+     "-0.02"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.5631,
+     0.6661,
+     0.2487
+    ],
+    "last_pos": [
+     0.4864,
+     0.5374,
+     0.1568
+    ],
+    "first_dir": [
+     0.0184,
+     -0.9944,
+     -0.1045
+    ],
+    "last_dir": [
+     0.1904,
+     -0.9741,
+     -0.1219
+    ],
+    "lowest_z": 0.1568,
+    "focus_m": [
+     0.46,
+     0.5779
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.073,
+    "at": [
+     0,
+     "tube_r15_src_3_5"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-15",
+    "run": "benchmark/runs/20261208-1623-T016-15",
+    "job": 0,
+    "seed_base": 20261214,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t50_reach",
+   "film_frames": [
+    331,
+    384
+   ],
+   "film_s": [
+    11.033,
+    12.833
+   ],
+   "why": "low, bench level looking up at the arm as it comes down, pushing in as the fingers close and lift",
+   "source": "T016-50",
+   "run": "benchmark/runs/20261208-1623-T016-50",
+   "job": 0,
+   "transfer": 0,
+   "item": "t50",
+   "hold": false,
+   "sim_window_s": [
+    3.134,
+    4.9007
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.95,
+       "az_rel": 65,
+       "el": 2,
+       "fovy": 34,
+       "tmix": 0.2
+      }
+     ],
+     [
+      0.55,
+      {
+       "dist": 0.55,
+       "az_rel": 45,
+       "el": 3,
+       "fovy": 30,
+       "tmix": 0.6
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.36,
+       "az_rel": 35,
+       "el": 8,
+       "fovy": 26,
+       "tmix": 1.0
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "target2": [
+     "item",
+     "0",
+     "start",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.3239,
+     -1.2505,
+     0.3627
+    ],
+    "last_pos": [
+     0.1185,
+     -0.9302,
+     0.1616
+    ],
+    "first_dir": [
+     -0.5433,
+     0.8388,
+     -0.0349
+    ],
+    "last_dir": [
+     -0.0506,
+     0.989,
+     -0.1392
+    ],
+    "lowest_z": 0.1503,
+    "focus_m": [
+     0.36,
+     0.95
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.109,
+    "at": [
+     34,
+     "tube_r50_src_2_0"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-50",
+    "run": "benchmark/runs/20261208-1623-T016-50",
+    "job": 0,
+    "seed_base": 20261215,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t50_carry",
+   "film_frames": [
+    385,
+    449
+   ],
+   "film_s": [
+    12.833,
+    15.0
+   ],
+   "why": "high, wide orbit around the arm as it carries the tube across the table",
+   "source": "T016-50",
+   "run": "benchmark/runs/20261208-1623-T016-50",
+   "job": 0,
+   "transfer": 0,
+   "item": "t50",
+   "hold": false,
+   "sim_window_s": [
+    4.934,
+    7.0673
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.15,
+       "az_rel": -40,
+       "el": 58,
+       "fovy": 34
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 1.05,
+       "az_rel": -120,
+       "el": 40,
+       "fovy": 34
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.15",
+     "0.05"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     -0.1962,
+     -1.0222,
+     1.1655
+    ],
+    "last_pos": [
+     -0.6557,
+     0.644,
+     0.8657
+    ],
+    "first_dir": [
+     0.2549,
+     0.4646,
+     -0.848
+    ],
+    "last_dir": [
+     0.7254,
+     -0.2463,
+     -0.6428
+    ],
+    "lowest_z": 0.8657,
+    "focus_m": [
+     1.05,
+     1.15
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.108,
+    "at": [
+     24,
+     "tube_r50_src_2_0"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-50",
+    "run": "benchmark/runs/20261208-1623-T016-50",
+    "job": 0,
+    "seed_base": 20261215,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "t50_place",
+   "film_frames": [
+    450,
+    491
+   ],
+   "film_s": [
+    15.0,
+    16.4
+   ],
+   "why": "side push-in onto the destination slot, focus on the tube as it is lowered",
+   "source": "T016-50",
+   "run": "benchmark/runs/20261208-1623-T016-50",
+   "job": 0,
+   "transfer": 0,
+   "item": "t50",
+   "hold": false,
+   "sim_window_s": [
+    7.1007,
+    8.4673
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.62,
+       "az_out": -70,
+       "el": 12,
+       "fovy": 28,
+       "fmix": 1.0
+      }
+     ],
+     [
+      0.75,
+      {
+       "dist": 0.49,
+       "az_out": -62,
+       "el": 13,
+       "fovy": 28,
+       "fmix": 1.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.44,
+       "az_out": -60,
+       "el": 14,
+       "fovy": 28,
+       "fmix": 0.0
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "0",
+     "end",
+     "-0.03"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     0.6811,
+     0.6012,
+     0.2104
+    ],
+    "last_pos": [
+     0.4816,
+     0.6183,
+     0.1879
+    ],
+    "first_dir": [
+     -0.9362,
+     -0.2834,
+     -0.2079
+    ],
+    "last_dir": [
+     -0.8658,
+     -0.4381,
+     -0.2419
+    ],
+    "lowest_z": 0.1879,
+    "focus_m": [
+     0.44,
+     0.6078
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.047,
+    "at": [
+     7,
+     "tube_r50_src_2_0"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T016-50",
+    "run": "benchmark/runs/20261208-1623-T016-50",
+    "job": 0,
+    "seed_base": 20261215,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "kind",
+     "index",
+     "conditions",
+     "picks",
+     "corrections_applied",
+     "rack_offsets",
+     "memory_chain_ok",
+     "transfers"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "main",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b100_reach",
+   "film_frames": [
+    492,
+    552
+   ],
+   "film_s": [
+    16.4,
+    18.433
+   ],
+   "why": "high three-quarter push-in from the arm's reach to the fingers on the bottle's cap",
+   "source": "T039d-bottle100",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+   "job": 0,
+   "transfer": 0,
+   "item": "b100",
+   "hold": false,
+   "sim_window_s": [
+    3.234,
+    5.234
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.1,
+       "az_out": 45,
+       "el": 34,
+       "fovy": 32,
+       "tmix": 0.3
+      }
+     ],
+     [
+      0.45,
+      {
+       "dist": 0.6,
+       "az_out": 55,
+       "el": 26,
+       "fovy": 28,
+       "tmix": 0.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.4,
+       "az_out": 62,
+       "el": 18,
+       "fovy": 26,
+       "tmix": 0.6
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "0",
+     "start",
+     "-0.02"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     -1.2764,
+     0.6823,
+     0.753
+    ],
+    "last_pos": [
+     -0.7979,
+     0.4455,
+     0.2358
+    ],
+    "first_dir": [
+     0.7854,
+     -0.2654,
+     -0.5592
+    ],
+    "last_dir": [
+     0.9507,
+     -0.0278,
+     -0.309
+    ],
+    "lowest_z": 0.2357,
+    "focus_m": [
+     0.4,
+     1.1
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.115,
+    "at": [
+     39,
+     "tube_b100_src_0_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle100",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b100_liquid",
+   "film_frames": [
+    553,
+    630
+   ],
+   "film_s": [
+    18.433,
+    21.033
+   ],
+   "why": "hero: a tracking dolly above the bottle (lower, the source plate's caps filled the foreground), the coloured medium moving as it is carried",
+   "source": "T039d-bottle100",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+   "job": 0,
+   "transfer": 0,
+   "item": "b100",
+   "hold": false,
+   "sim_window_s": [
+    5.2673,
+    7.834
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": true,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.55,
+       "az_rel": -75,
+       "el": 40,
+       "fovy": 28
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.5,
+       "az_rel": -105,
+       "el": 44,
+       "fovy": 28
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.07"
+    ],
+    "target2": [],
+    "ease": "linear",
+    "first_pos": [
+     -0.2986,
+     0.8025,
+     0.4155
+    ],
+    "last_pos": [
+     -0.0114,
+     0.0583,
+     0.4094
+    ],
+    "first_dir": [
+     -0.3383,
+     -0.6873,
+     -0.6428
+    ],
+    "last_dir": [
+     -0.5978,
+     -0.4001,
+     -0.6947
+    ],
+    "lowest_z": 0.4094,
+    "focus_m": [
+     0.5,
+     0.55
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.115,
+    "at": [
+     0,
+     "tube_b100_src_0_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle100",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b100_carry",
+   "film_frames": [
+    631,
+    724
+   ],
+   "film_s": [
+    21.033,
+    24.167
+   ],
+   "why": "top-down: a slow orbit over the arm carrying the bottle to the plate",
+   "source": "T039d-bottle100",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+   "job": 0,
+   "transfer": 0,
+   "item": "b100",
+   "hold": false,
+   "sim_window_s": [
+    7.8673,
+    10.9673
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.4,
+       "az_rel": -40,
+       "el": 72,
+       "fovy": 34
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 1.25,
+       "az_rel": 25,
+       "el": 64,
+       "fovy": 34
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.1",
+     "0.05"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     -0.6368,
+     -0.3502,
+     1.4127
+    ],
+    "last_pos": [
+     0.2285,
+     -0.8621,
+     1.2052
+    ],
+    "first_dir": [
+     0.303,
+     0.0606,
+     -0.9511
+    ],
+    "last_dir": [
+     0.1037,
+     0.4259,
+     -0.8988
+    ],
+    "lowest_z": 1.2052,
+    "focus_m": [
+     1.25,
+     1.4
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.094,
+    "at": [
+     73,
+     "tube_b100_src_0_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle100",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b100_place",
+   "film_frames": [
+    725,
+    751
+   ],
+   "film_s": [
+    24.167,
+    25.067
+   ],
+   "why": "low push-in as the bottle is set into its pocket",
+   "source": "T039d-bottle100",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+   "job": 0,
+   "transfer": 0,
+   "item": "b100",
+   "hold": false,
+   "sim_window_s": [
+    11.0007,
+    11.8673
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 3.5,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.6,
+       "az_out": -70,
+       "el": 14,
+       "fovy": 26
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.48,
+       "az_out": -60,
+       "el": 14,
+       "fovy": 26
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "0",
+     "end",
+     "-0.04"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     0.1406,
+     -0.865,
+     0.2091
+    ],
+    "last_pos": [
+     0.2638,
+     -0.7837,
+     0.1801
+    ],
+    "first_dir": [
+     0.3849,
+     0.8907,
+     -0.2419
+    ],
+    "last_dir": [
+     0.2244,
+     0.944,
+     -0.2419
+    ],
+    "lowest_z": 0.1801,
+    "focus_m": [
+     0.48,
+     0.6
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.081,
+    "at": [
+     10,
+     "tube_b100_src_0_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle100",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle100",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b250_reach",
+   "film_frames": [
+    752,
+    775
+   ],
+   "film_s": [
+    25.067,
+    25.867
+   ],
+   "why": "bench level from the table's edge: the arm comes towards the camera (push-in)",
+   "source": "T039d-bottle250",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "transfer": 4,
+   "item": "b250",
+   "hold": false,
+   "sim_window_s": [
+    49.725,
+    50.4917
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.85,
+       "az_out": 0,
+       "el": 4,
+       "fovy": 30,
+       "tmix": 0.4
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.62,
+       "az_out": 12,
+       "el": 5,
+       "fovy": 30,
+       "tmix": 0.2
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "4",
+     "start",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.9727,
+     0.4622,
+     0.2347
+    ],
+    "last_pos": [
+     0.6585,
+     0.6142,
+     0.2066
+    ],
+    "first_dir": [
+     -0.9974,
+     0.0205,
+     -0.0698
+    ],
+    "last_dir": [
+     -0.9785,
+     -0.187,
+     -0.0872
+    ],
+    "lowest_z": 0.2066,
+    "focus_m": [
+     0.62,
+     0.85
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.007,
+    "at": [
+     12,
+     "tube_c2_src_5_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle250",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b250_grip",
+   "film_frames": [
+    776,
+    811
+   ],
+   "film_s": [
+    25.867,
+    27.067
+   ],
+   "why": "high side macro: the fingers close on the cap and the full bottle lifts",
+   "source": "T039d-bottle250",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "transfer": 4,
+   "item": "b250",
+   "hold": false,
+   "sim_window_s": [
+    50.525,
+    51.6917
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": true,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.42,
+       "az_out": 80,
+       "el": 34,
+       "fovy": 24,
+       "tmix": 0.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.4,
+       "az_out": 95,
+       "el": 28,
+       "fovy": 24,
+       "tmix": 1.0
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "4",
+     "start",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     0.115,
+     0.8408,
+     0.3817
+    ],
+    "last_pos": [
+     0.0531,
+     0.8514,
+     0.3604
+    ],
+    "first_dir": [
+     -0.1607,
+     -0.8133,
+     -0.5592
+    ],
+    "last_dir": [
+     0.0588,
+     -0.881,
+     -0.4695
+    ],
+    "lowest_z": 0.3599,
+    "focus_m": [
+     0.4,
+     0.42
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.118,
+    "at": [
+     2,
+     "tube_b250_src_1_1"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle250",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b250_carry1",
+   "film_frames": [
+    812,
+    901
+   ],
+   "film_s": [
+    27.067,
+    30.067
+   ],
+   "why": "low, looking up at the arm swinging the bottle overhead (a slow dolly in)",
+   "source": "T039d-bottle250",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "transfer": 4,
+   "item": "b250",
+   "hold": false,
+   "sim_window_s": [
+    51.725,
+    54.6917
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.0,
+       "az_rel": 95,
+       "el": -8,
+       "fovy": 36
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.85,
+       "az_rel": 70,
+       "el": -4,
+       "fovy": 36
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.1"
+    ],
+    "target2": [],
+    "ease": "linear",
+    "first_pos": [
+     -0.8362,
+     0.6777,
+     0.035
+    ],
+    "last_pos": [
+     -0.2593,
+     0.6451,
+     0.035
+    ],
+    "first_dir": [
+     0.9826,
+     -0.1812,
+     0.0401
+    ],
+    "last_dir": [
+     0.8137,
+     -0.5793,
+     0.047
+    ],
+    "lowest_z": 0.035,
+    "focus_m": [
+     0.8489,
+     0.9911
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.052,
+    "at": [
+     35,
+     "tube_b250_src_1_1"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle250",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b250_carry2",
+   "film_frames": [
+    902,
+    1001
+   ],
+   "film_s": [
+    30.067,
+    33.4
+   ],
+   "why": "orbit around the arm as it brings the bottle to the plate",
+   "source": "T039d-bottle250",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "transfer": 4,
+   "item": "b250",
+   "hold": false,
+   "sim_window_s": [
+    54.725,
+    58.025
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.2,
+       "az_rel": -130,
+       "el": 34,
+       "fovy": 34
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 1.1,
+       "az_rel": -50,
+       "el": 30,
+       "fovy": 34
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.1",
+     "0.06"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     -0.2112,
+     -0.7784,
+     0.7858
+    ],
+    "last_pos": [
+     0.7194,
+     -1.2656,
+     0.6642
+    ],
+    "first_dir": [
+     0.4881,
+     0.6701,
+     -0.5592
+    ],
+    "last_dir": [
+     -0.6009,
+     0.6237,
+     -0.5
+    ],
+    "lowest_z": 0.6642,
+    "focus_m": [
+     1.1,
+     1.2
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.087,
+    "at": [
+     51,
+     "tube_b250_src_1_1"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle250",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "b250_place",
+   "film_frames": [
+    1002,
+    1046
+   ],
+   "film_s": [
+    33.4,
+    34.9
+   ],
+   "why": "side push-in, rack focus from the bottle in the gripper to the plate pocket as it is set down",
+   "source": "T039d-bottle250",
+   "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+   "job": 0,
+   "transfer": 4,
+   "item": "b250",
+   "hold": false,
+   "sim_window_s": [
+    58.0583,
+    59.525
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.6,
+       "az_out": -60,
+       "el": 12,
+       "fovy": 26,
+       "fmix": 1.0
+      }
+     ],
+     [
+      0.7,
+      {
+       "dist": 0.52,
+       "az_out": -54,
+       "el": 13,
+       "fovy": 26,
+       "fmix": 1.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.48,
+       "az_out": -50,
+       "el": 14,
+       "fovy": 26,
+       "fmix": 0.0
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "4",
+     "end",
+     "-0.04"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     -0.4476,
+     -0.896,
+     0.2316
+    ],
+    "last_pos": [
+     -0.296,
+     -0.8954,
+     0.223
+    ],
+    "first_dir": [
+     0.825,
+     0.5255,
+     -0.2079
+    ],
+    "last_dir": [
+     0.7154,
+     0.6555,
+     -0.2419
+    ],
+    "lowest_z": 0.223,
+    "focus_m": [
+     0.48,
+     0.6046
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.05,
+    "at": [
+     10,
+     "tube_b250_src_1_1"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039d-bottle250",
+    "run": "benchmark/runs/20261211-1345-T039d/clean_bottle250",
+    "job": 0,
+    "seed_base": 39700000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 5,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "17d5a56",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "c1_reach",
+   "film_frames": [
+    1047,
+    1101
+   ],
+   "film_s": [
+    34.9,
+    36.733
+   ],
+   "why": "high side push-in from the arm's reach to the fingers on the cryovial",
+   "source": "T039f-cryo2",
+   "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+   "job": 0,
+   "transfer": 0,
+   "item": "cryo",
+   "hold": false,
+   "sim_window_s": [
+    4.45,
+    6.25
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 4.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.85,
+       "az_out": 120,
+       "el": 40,
+       "fovy": 30,
+       "tmix": 0.3
+      }
+     ],
+     [
+      0.6,
+      {
+       "dist": 0.4,
+       "az_out": 105,
+       "el": 30,
+       "fovy": 26,
+       "tmix": 0.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.3,
+       "az_out": 100,
+       "el": 26,
+       "fovy": 24,
+       "tmix": 0.7
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "0",
+     "start",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     -0.2413,
+     0.8147,
+     0.6802
+    ],
+    "last_pos": [
+     0.2567,
+     0.6024,
+     0.194
+    ],
+    "first_dir": [
+     0.5676,
+     -0.5144,
+     -0.6428
+    ],
+    "last_dir": [
+     0.4194,
+     -0.795,
+     -0.4384
+    ],
+    "lowest_z": 0.1918,
+    "focus_m": [
+     0.3,
+     0.85
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.57,
+    "at": [
+     41,
+     "tube_c2_src_4_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039f-cryo2",
+    "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+    "job": 0,
+    "seed_base": 40000000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "relook",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "14401e4",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "c1_carry",
+   "film_frames": [
+    1102,
+    1169
+   ],
+   "film_s": [
+    36.733,
+    39.0
+   ],
+   "why": "a following orbit from the other side as the gripper carries the vial (top-down, the arm hid it)",
+   "source": "T039f-cryo2",
+   "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+   "job": 0,
+   "transfer": 0,
+   "item": "cryo",
+   "hold": false,
+   "sim_window_s": [
+    6.2833,
+    8.5167
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.68,
+       "az_rel": -105,
+       "el": 36,
+       "fovy": 30
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.6,
+       "az_rel": -70,
+       "el": 30,
+       "fovy": 30
+      }
+     ]
+    ],
+    "target": [
+     "pinch",
+     "0.0",
+     "0.03"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     0.611,
+     -0.1619,
+     0.491
+    ],
+    "last_pos": [
+     0.1655,
+     -0.5819,
+     0.4105
+    ],
+    "first_dir": [
+     -0.3719,
+     0.7185,
+     -0.5878
+    ],
+    "last_dir": [
+     -0.7672,
+     0.4017,
+     -0.5
+    ],
+    "lowest_z": 0.4105,
+    "focus_m": [
+     0.6,
+     0.68
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.505,
+    "at": [
+     65,
+     "tube_c2_src_4_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039f-cryo2",
+    "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+    "job": 0,
+    "seed_base": 40000000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "relook",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "14401e4",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "c1_place",
+   "film_frames": [
+    1170,
+    1239
+   ],
+   "film_s": [
+    39.0,
+    41.333
+   ],
+   "why": "hero, slow motion (0.5x): bench-level macro, the cryovial dropping into its slot",
+   "source": "T039f-cryo2",
+   "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+   "job": 0,
+   "transfer": 0,
+   "item": "cryo",
+   "hold": false,
+   "sim_window_s": [
+    8.55,
+    9.7
+   ],
+   "sim_t": null,
+   "speed": 0.5,
+   "slow_motion": true,
+   "close_up": true,
+   "fstop": 8.0,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 0.26,
+       "az_out": 30,
+       "el": 8,
+       "fovy": 24,
+       "tmix": 0.7,
+       "fmix": 1.0
+      }
+     ],
+     [
+      0.5,
+      {
+       "dist": 0.22,
+       "az_out": 34,
+       "el": 9,
+       "fovy": 22,
+       "tmix": 0.3,
+       "fmix": 1.0
+      }
+     ],
+     [
+      0.8,
+      {
+       "dist": 0.2,
+       "az_out": 36,
+       "el": 10,
+       "fovy": 22,
+       "tmix": 0.1,
+       "fmix": 1.0
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 0.19,
+       "az_out": 38,
+       "el": 10,
+       "fovy": 22,
+       "tmix": 0.0,
+       "fmix": 0.0
+      }
+     ]
+    ],
+    "target": [
+     "item",
+     "0",
+     "end",
+     "0.0"
+    ],
+    "target2": [
+     "pinch",
+     "0.0",
+     "0.0"
+    ],
+    "ease": "inout",
+    "first_pos": [
+     -0.4424,
+     -0.6495,
+     0.1454
+    ],
+    "last_pos": [
+     -0.3995,
+     -0.5859,
+     0.0796
+    ],
+    "first_dir": [
+     0.2427,
+     0.9601,
+     -0.1392
+    ],
+    "last_dir": [
+     0.1061,
+     0.9791,
+     -0.1736
+    ],
+    "lowest_z": 0.0796,
+    "focus_m": [
+     0.19,
+     0.2598
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.474,
+    "at": [
+     0,
+     "tube_c2_src_4_2"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039f-cryo2",
+    "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+    "job": 0,
+    "seed_base": 40000000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "relook",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "14401e4",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  },
+  {
+   "shot": "e_final",
+   "film_frames": [
+    1240,
+    1341
+   ],
+   "film_s": [
+    41.333,
+    44.733
+   ],
+   "why": "ending: a slow pull-back from the finished bench as the robot returns to rest, fade to black",
+   "source": "T039f-cryo2",
+   "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+   "job": 0,
+   "transfer": null,
+   "item": null,
+   "hold": false,
+   "sim_window_s": [
+    74.325,
+    77.6917
+   ],
+   "sim_t": null,
+   "speed": 1.0,
+   "slow_motion": false,
+   "close_up": false,
+   "fstop": 5.6,
+   "samples": 32,
+   "camera": {
+    "keys": [
+     [
+      0.0,
+      {
+       "dist": 1.1,
+       "az": 30,
+       "el": 28,
+       "fovy": 32
+      }
+     ],
+     [
+      1.0,
+      {
+       "dist": 3.0,
+       "az": 42,
+       "el": 34,
+       "fovy": 32
+      }
+     ]
+    ],
+    "target": [
+     "point",
+     "(0.0, 0.0, 0.15)"
+    ],
+    "target2": [],
+    "ease": "inout",
+    "first_pos": [
+     0.8411,
+     0.4856,
+     0.6664
+    ],
+    "last_pos": [
+     1.8483,
+     1.6642,
+     1.8276
+    ],
+    "first_dir": [
+     -0.7647,
+     -0.4415,
+     -0.4695
+    ],
+    "last_dir": [
+     -0.6161,
+     -0.5547,
+     -0.5592
+    ],
+    "lowest_z": 0.6664,
+    "focus_m": [
+     1.1,
+     3.0
+    ]
+   },
+   "upright": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.511,
+    "at": [
+     5,
+     "tube_c2_src_1_0"
+    ],
+    "ok": true
+   },
+   "replay": {
+    "source": "T039f-cryo2",
+    "run": "benchmark/runs/20261214-1432-T039f/clean_cryo2",
+    "job": 0,
+    "seed_base": 40000000,
+    "record": "matched",
+    "setup": "matched",
+    "matched": true,
+    "fields_compared": [
+     "item",
+     "index",
+     "conditions",
+     "picks",
+     "rack_offsets",
+     "offsets_again",
+     "relook",
+     "transfers",
+     "layout"
+    ],
+    "diffs": {},
+    "setup_diffs": {},
+    "transfers": 10,
+    "outcomes": [
+     "placed with correction"
+    ],
+    "code_expected": "14401e4",
+    "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+   },
+   "noise": null,
+   "noise_seed": null,
+   "on_screen": null,
+   "labels": null,
+   "not_labelled": null,
+   "label_truth": null,
+   "agent": null,
+   "model_check": null
+  }
+ ],
+ "checks": {
+  "replays_matched": true,
+  "upright_ok": true,
+  "worst_tilt_deg": 0.57,
+  "under_limit_mb": true,
+  "slow_motion_only_in_close_ups": true,
+  "no_speed_up": true,
+  "transfers_continuous": [
+   {
+    "from": "t15_reach",
+    "to": "t15_grip",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "t15_grip",
+    "to": "t15_carry",
+    "gap_s": 0.0134,
+    "frame_step_s": 0.0133,
+    "ok": true
+   },
+   {
+    "from": "t15_carry",
+    "to": "t15_place",
+    "gap_s": 0.0334,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "t50_reach",
+    "to": "t50_carry",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "t50_carry",
+    "to": "t50_place",
+    "gap_s": 0.0334,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b100_reach",
+    "to": "b100_liquid",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b100_liquid",
+    "to": "b100_carry",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b100_carry",
+    "to": "b100_place",
+    "gap_s": 0.0334,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b250_reach",
+    "to": "b250_grip",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b250_grip",
+    "to": "b250_carry1",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b250_carry1",
+    "to": "b250_carry2",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "b250_carry2",
+    "to": "b250_place",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "c1_reach",
+    "to": "c1_carry",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   },
+   {
+    "from": "c1_carry",
+    "to": "c1_place",
+    "gap_s": 0.0333,
+    "frame_step_s": 0.0333,
+    "ok": true
+   }
+  ],
+  "transfers_continuous_ok": true,
+  "angle_changes": [
+   {
+    "from": "f_open",
+    "to": "ai_tubes",
+    "angle_deg": null,
+    "ok": true,
+    "note": "AI shot (camera image)"
+   },
+   {
+    "from": "ai_tubes",
+    "to": "t15_reach",
+    "angle_deg": null,
+    "ok": true,
+    "note": "AI shot (camera image)"
+   },
+   {
+    "from": "t15_reach",
+    "to": "t15_grip",
+    "angle_deg": 74.9,
+    "ok": true
+   },
+   {
+    "from": "t15_grip",
+    "to": "t15_carry",
+    "angle_deg": 73.2,
+    "ok": true
+   },
+   {
+    "from": "t15_carry",
+    "to": "t15_place",
+    "angle_deg": 147.4,
+    "ok": true
+   },
+   {
+    "from": "t15_place",
+    "to": "t50_reach",
+    "angle_deg": 156.4,
+    "ok": true
+   },
+   {
+    "from": "t50_reach",
+    "to": "t50_carry",
+    "angle_deg": 55.6,
+    "ok": true
+   },
+   {
+    "from": "t50_carry",
+    "to": "t50_place",
+    "angle_deg": 118.4,
+    "ok": true
+   },
+   {
+    "from": "t50_place",
+    "to": "b100_reach",
+    "angle_deg": 115.4,
+    "ok": true
+   },
+   {
+    "from": "b100_reach",
+    "to": "b100_liquid",
+    "angle_deg": 96.0,
+    "ok": true
+   },
+   {
+    "from": "b100_liquid",
+    "to": "b100_carry",
+    "angle_deg": 62.9,
+    "ok": true
+   },
+   {
+    "from": "b100_carry",
+    "to": "b100_place",
+    "angle_deg": 50.5,
+    "ok": true
+   },
+   {
+    "from": "b100_place",
+    "to": "b250_reach",
+    "angle_deg": 100.8,
+    "ok": true
+   },
+   {
+    "from": "b250_reach",
+    "to": "b250_grip",
+    "angle_deg": 69.0,
+    "ok": true
+   },
+   {
+    "from": "b250_grip",
+    "to": "b250_carry1",
+    "angle_deg": 78.5,
+    "ok": true
+   },
+   {
+    "from": "b250_carry1",
+    "to": "b250_carry2",
+    "angle_deg": 91.0,
+    "ok": true
+   },
+   {
+    "from": "b250_carry2",
+    "to": "b250_place",
+    "angle_deg": 93.7,
+    "ok": true
+   },
+   {
+    "from": "b250_place",
+    "to": "c1_reach",
+    "angle_deg": 77.0,
+    "ok": true
+   },
+   {
+    "from": "c1_reach",
+    "to": "c1_carry",
+    "angle_deg": 118.0,
+    "ok": true
+   },
+   {
+    "from": "c1_carry",
+    "to": "c1_place",
+    "angle_deg": 74.4,
+    "ok": true
+   },
+   {
+    "from": "c1_place",
+    "to": "e_final",
+    "angle_deg": 115.6,
+    "ok": true
+   }
+  ],
+  "angle_changes_ok": true,
+  "on_screen_text": [
+   "15 mL tube",
+   "50 mL tube"
+  ],
+  "only_agent_labels": true,
+  "banned_on_screen": [],
+  "file_metadata": {
+   "banned_bytes_found": {
+    "the checks": 2
+   },
+   "has_title": false,
+   "metadata_strings": [
+    "2026/12/22 08:43:21",
+    "Lavf62.12.100",
+    "VideoHandler",
+    "colrnclx",
+    "mdirappl"
+   ]
+  }
+ },
+ "stills": [
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_b100_liquid.png",
+   "bytes": 588741,
+   "sha256": "f885e319a24e0300515ce5a81f7f416e2db671ba0ae3a643cabc7ee28b864429"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_b250_carry1.png",
+   "bytes": 615652,
+   "sha256": "9d527597b724a39d9e6088315864bb518076ff236ff5d81e7534dd6dadddb3c0"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_c1_place.png",
+   "bytes": 776202,
+   "sha256": "a890d2352b0dd5372af09c35fe833bb854ea29b74de038ab8ce0ed7e75f65d21"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_e_final.png",
+   "bytes": 894961,
+   "sha256": "85d054b885eba97e98af15fcaa0220dc0806abb0ed6faa15e803a9822e3c0f30"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_f_open.png",
+   "bytes": 547169,
+   "sha256": "385e4cfeade1d89a3c69ea0d964fb121264306bf64564564e5d6a9f1d0f79dcd"
+  },
+  {
+   "file": ".worktrees/coord-b/benchmark/runs/20261222-0618-T053/film/stills/cell_film_t15_grip.png",
+   "bytes": 707885,
+   "sha256": "231d9a80ecc97822230b9390cad263fb96465a64593cf26dfd332140966d0c52"
+  }
+ ]
+}

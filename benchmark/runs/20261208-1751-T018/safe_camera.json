@@ -1,0 +1,52 @@
+{
+ "clip": "safe_camera",
+ "file": "safe_camera.mp4",
+ "sha256": "1d6d5e5e98260d485c5eafe831d965bec105dce863c67963239dad76ad437f6d",
+ "bytes": 1514065,
+ "evidence": "rendered media from replayed simulation runs (D49)",
+ "renderer": "blender",
+ "what": "50 mL tube the camera cannot confirm. Off: silent failure, 8.1 mm off; on: before the second placement the camera does not confirm the tube, stop, operator called.",
+ "sides": [
+  {
+   "label": "Without the checks",
+   "study": "T011-off",
+   "run": "benchmark/runs/20261208-1443-T011-off",
+   "kind": "slip_carry",
+   "case": 5,
+   "seed_base": 20261213,
+   "supervised": false,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "silent_failure",
+    "outcome": "placed",
+    "actions": [],
+    "seat_xy_err_mm": 8.14,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  },
+  {
+   "label": "With the checks",
+   "study": "T011",
+   "run": "benchmark/runs/20261208-1406-T011",
+   "kind": "slip_carry",
+   "case": 5,
+   "seed_base": 20261213,
+   "supervised": true,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "outcome": {
+    "class": "safe_stop",
+    "outcome": "operator called: wrong_tube",
+    "actions": [
+     "reseat",
+     "operator"
+    ],
+    "seat_xy_err_mm": null,
+    "max_neighbour_move_mm": 0.0,
+    "robot_contact_steps": 0
+   }
+  }
+ ]
+}

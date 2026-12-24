@@ -1,0 +1,55 @@
+[ok] setup (0.27 s)
+[ok] gripper_calibration (1.71 s)
+[ok] open_grip (0.94 s)
+  clean tube_r15_src_0_0: ok gates tripped none, cycle 13.032 s
+  clean tube_r15_src_0_1: ok gates tripped none, cycle 10.866 s
+  clean tube_r15_src_0_2: ok gates tripped none, cycle 10.952 s
+  clean tube_r15_src_0_3: ok gates tripped none, cycle 11.013 s
+  clean tube_r15_src_0_4: ok gates tripped none, cycle 11.098 s
+  clean tube_r15_src_0_5: ok gates tripped none, cycle 11.174 s
+  clean tube_r15_src_1_0: ok gates tripped none, cycle 11.127 s
+  clean tube_r15_src_1_1: ok gates tripped none, cycle 10.804 s
+  clean tube_r15_src_1_2: ok gates tripped none, cycle 10.881 s
+  clean tube_r15_src_1_3: ok gates tripped none, cycle 10.942 s
+  clean tube_r15_src_1_4: ok gates tripped none, cycle 11.01 s
+  clean tube_r15_src_1_5: ok gates tripped none, cycle 11.061 s
+  clean tube_r15_src_2_0: ok gates tripped none, cycle 11.044 s
+  clean tube_r15_src_2_1: ok gates tripped none, cycle 10.73 s
+  clean tube_r15_src_2_2: ok gates tripped none, cycle 10.805 s
+  clean tube_r15_src_2_3: ok gates tripped none, cycle 10.857 s
+  clean tube_r15_src_2_4: ok gates tripped none, cycle 10.906 s
+  clean tube_r15_src_2_5: ok gates tripped none, cycle 10.964 s
+  clean tube_r15_src_3_0: ok gates tripped none, cycle 10.958 s
+  clean tube_r15_src_3_1: ok gates tripped none, cycle 10.655 s
+  clean tube_r15_src_3_2: ok gates tripped none, cycle 10.719 s
+  clean tube_r15_src_3_3: ok gates tripped none, cycle 10.759 s
+  clean tube_r15_src_3_4: ok gates tripped none, cycle 10.822 s
+  clean tube_r15_src_3_5: ok gates tripped none, cycle 10.863 s
+  clean tube_r50_src_0_0: ok gates tripped none, cycle 14.412 s
+  clean tube_r50_src_0_1: ok gates tripped none, cycle 15.866 s
+  clean tube_r50_src_0_2: ok gates tripped none, cycle 16.001 s
+  clean tube_r50_src_0_3: ok gates tripped none, cycle 15.77 s
+  clean tube_r50_src_1_0: ok gates tripped none, cycle 15.591 s
+  clean tube_r50_src_1_1: ok gates tripped none, cycle 15.495 s
+  clean tube_r50_src_1_2: ok gates tripped none, cycle 15.532 s
+  clean tube_r50_src_1_3: ok gates tripped none, cycle 15.638 s
+  clean tube_r50_src_2_0: ok gates tripped none, cycle 15.204 s
+  clean tube_r50_src_2_1: ok gates tripped none, cycle 15.037 s
+  clean tube_r50_src_2_2: ok gates tripped none, cycle 15.162 s
+  clean tube_r50_src_2_3: ok gates tripped none, cycle 15.258 s
+[ok] clean (193.05 s)
+  missing  r15_src supervised  : first trip ['grasp', 'close'], halted grasp: skipped slot, tube at [-0.7, 0.7, -0.0001], seated False, neighbour move 0.0 mm
+  missing  r15_src unsupervised: first trip ['grasp', 'close'], halted None, tube at [-0.7, 0.7, -0.0001], seated False, neighbour move 0.0 mm
+  missing  r50_src supervised  : first trip ['grasp', 'close'], halted grasp: skipped slot, tube at [-0.7, 0.7, -0.0001], seated False, neighbour move 0.0 mm
+  missing  r50_src unsupervised: first trip ['grasp', 'close'], halted None, tube at [-0.7, 0.7, -0.0001], seated False, neighbour move 0.0 mm
+  slip     r15_src supervised  : first trip ['hold', 'lift'], halted hold: halted, tube at [0.4029, -0.379, 0.21], seated False, neighbour move 0.0 mm
+  slip     r15_src unsupervised: first trip ['hold', 'lift'], halted None, tube at [0.5125, -0.5137, 0.0077], seated False, neighbour move 0.0 mm
+  slip     r50_src supervised  : first trip ['hold', 'lift'], halted hold: halted, tube at [0.0499, -0.5251, 0.0039], seated False, neighbour move 0.0 mm
+  slip     r50_src unsupervised: first trip ['hold', 'lift'], halted None, tube at [0.0499, -0.5251, 0.0039], seated False, neighbour move 0.0 mm
+  blocked  r15_src supervised  : first trip ['lower', 'place_approach'], halted lower: halted, tube at [0.5042, -0.0192, 0.1832], seated False, neighbour move 0.04 mm
+  blocked  r15_src unsupervised: first trip ['lower', 'place_approach'], halted None, tube at [0.5222, -0.0307, 0.0656], seated False, neighbour move 1.36 mm
+  blocked  r50_src supervised  : first trip ['lower', 'place_approach'], halted lower: halted, tube at [0.0526, 0.4757, 0.1888], seated False, neighbour move 0.01 mm
+  blocked  r50_src unsupervised: first trip ['lower', 'place_approach'], halted None, tube at [0.0941, 0.4323, 0.1459], seated False, neighbour move 6.46 mm
+[ok] faults (62.53 s)
+
+5/5 checks ran; clean transfers succeeded: 36/36, false alarms: 0; faults detected in the expected phase (supervised): 6/6

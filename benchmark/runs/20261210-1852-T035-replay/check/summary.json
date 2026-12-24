@@ -1,0 +1,343 @@
+{
+ "run": {
+  "command": "python tools/t035_replay_check.py benchmark/runs/20261210-1852-T035-replay/player benchmark/runs/20261210-1852-T035-replay/recordings benchmark/runs/20261210-1852-T035-replay/check",
+  "cwd": ".worktrees/coord",
+  "commit": "a289c930876f8af2aadeceda4d97aad063f19dc6",
+  "dirty": false,
+  "dirty_files": [],
+  "seed_base": null,
+  "official": false
+ },
+ "player": ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/player",
+ "recordings": ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/recordings",
+ "size": {
+  "total_bytes": 7621781,
+  "total_mb": 7.62,
+  "under_limit": true,
+  "manifest_ok": true,
+  "mismatch": [],
+  "unlisted": [],
+  "by_file": {
+   "app.css": 6635,
+   "app.js": 39694,
+   "data-15.js": 392607,
+   "data-50.js": 196253,
+   "index.html": 640,
+   "player-manifest.json": 2438,
+   "rec15/J-DEMO-15.csv": 2881,
+   "rec15/live.mp4": 4191511,
+   "rec15/report.html": 8039,
+   "rec15/report.json": 19719,
+   "rec50/J-DEMO-50.csv": 1508,
+   "rec50/live.mp4": 2721438,
+   "rec50/report.html": 6439,
+   "rec50/report.json": 11861,
+   "replay.js": 6980,
+   "style.css": 13138
+  }
+ },
+ "sessions": {
+  "file": {
+   "window": [
+    1440,
+    900
+   ],
+   "base": "file",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "speed": "pass",
+    "pause": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass"
+   },
+   "problems": [],
+   "taps": 17,
+   "screenshots": [
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/01-job-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/02-check-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/03-live-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/04-paused-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/05-resumed-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/06-report-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/07-printable-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/08-job-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/09-check-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/10-live-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/11-paused-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/12-resumed-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/13-report-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/file/14-printable-50.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 900,
+     "s": 1.125,
+     "sw": 1440,
+     "sh": 900,
+     "ok": true
+    },
+    "speed": 4,
+    "job_15": {
+     "pause": {
+      "tap_s": 23.141200000286098,
+      "boundary_s": 26.172,
+      "expected_s": 26.172,
+      "before_tube": 5,
+      "video_s": 26.172,
+      "done": 4,
+      "recorded_done": 4
+     },
+     "samples": [
+      {
+       "video_s": 7.11,
+       "clock_s": 7.08,
+       "done": 0,
+       "clock": "10:00:07",
+       "ok": true
+      },
+      {
+       "video_s": 11.19,
+       "clock_s": 11.22,
+       "done": 1,
+       "clock": "10:00:11",
+       "ok": true
+      },
+      {
+       "video_s": 15.26,
+       "clock_s": 14.92,
+       "done": 2,
+       "clock": "10:00:14",
+       "ok": true
+      },
+      {
+       "video_s": 19.31,
+       "clock_s": 19.04,
+       "done": 2,
+       "clock": "10:00:18",
+       "ok": true
+      },
+      {
+       "video_s": 31.1,
+       "clock_s": 30.94,
+       "done": 4,
+       "clock": "10:00:30",
+       "ok": true
+      }
+     ]
+    },
+    "job_50": {
+     "pause": {
+      "tap_s": 23.867199999809262,
+      "boundary_s": 29.776,
+      "expected_s": 29.776,
+      "before_tube": 5,
+      "video_s": 29.776,
+      "done": 4,
+      "recorded_done": 4
+     },
+     "samples": [
+      {
+       "video_s": 7.63,
+       "clock_s": 7.32,
+       "done": 0,
+       "clock": "10:00:07",
+       "ok": true
+      },
+      {
+       "video_s": 11.71,
+       "clock_s": 11.46,
+       "done": 1,
+       "clock": "10:00:11",
+       "ok": true
+      },
+      {
+       "video_s": 15.73,
+       "clock_s": 15.6,
+       "done": 1,
+       "clock": "10:00:15",
+       "ok": true
+      },
+      {
+       "video_s": 19.8,
+       "clock_s": 19.74,
+       "done": 2,
+       "clock": "10:00:19",
+       "ok": true
+      },
+      {
+       "video_s": 34.71,
+       "clock_s": 34.68,
+       "done": 4,
+       "clock": "10:00:33",
+       "ok": true
+      }
+     ]
+    },
+    "resources": 7
+   }
+  },
+  "web": {
+   "window": [
+    390,
+    844
+   ],
+   "base": "static web folder",
+   "checks": {
+    "ran": "pass",
+    "fit": "pass",
+    "taps": "pass",
+    "targets": "pass",
+    "job_screen": "pass",
+    "check": "pass",
+    "live": "pass",
+    "speed": "pass",
+    "pause": "pass",
+    "report": "pass",
+    "downloads": "pass",
+    "local": "pass",
+    "words": "pass"
+   },
+   "problems": [],
+   "taps": 17,
+   "screenshots": [
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/01-job-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/02-check-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/03-live-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/04-paused-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/05-resumed-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/06-report-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/07-printable-50.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/08-job-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/09-check-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/10-live-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/11-paused-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/12-resumed-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/13-report-15.png",
+    ".worktrees/coord/benchmark/runs/20261210-1852-T035-replay/check/web/14-printable-15.png"
+   ],
+   "notes": {
+    "fit": {
+     "x": 0,
+     "y": 300,
+     "w": 390,
+     "h": 243.75,
+     "s": 0.3046875,
+     "sw": 390,
+     "sh": 844,
+     "ok": true
+    },
+    "speed": 4,
+    "job_50": {
+     "pause": {
+      "tap_s": 22.857,
+      "boundary_s": 22.877,
+      "expected_s": 22.877,
+      "before_tube": 4,
+      "video_s": 22.877,
+      "done": 3,
+      "recorded_done": 3
+     },
+     "samples": [
+      {
+       "video_s": 6.91,
+       "clock_s": 6.76,
+       "done": 0,
+       "clock": "10:00:06",
+       "ok": true
+      },
+      {
+       "video_s": 10.97,
+       "clock_s": 10.88,
+       "done": 1,
+       "clock": "10:00:10",
+       "ok": true
+      },
+      {
+       "video_s": 15.03,
+       "clock_s": 15.01,
+       "done": 1,
+       "clock": "10:00:14",
+       "ok": true
+      },
+      {
+       "video_s": 19.08,
+       "clock_s": 18.73,
+       "done": 2,
+       "clock": "10:00:18",
+       "ok": true
+      },
+      {
+       "video_s": 27.75,
+       "clock_s": 27.5,
+       "done": 3,
+       "clock": "10:00:26",
+       "ok": true
+      }
+     ]
+    },
+    "job_15": {
+     "pause": {
+      "tap_s": 23.13719999980927,
+      "boundary_s": 26.172,
+      "expected_s": 26.172,
+      "before_tube": 5,
+      "video_s": 26.172,
+      "done": 4,
+      "recorded_done": 4
+     },
+     "samples": [
+      {
+       "video_s": 6.89,
+       "clock_s": 6.6,
+       "done": 0,
+       "clock": "10:00:06",
+       "ok": true
+      },
+      {
+       "video_s": 10.97,
+       "clock_s": 10.73,
+       "done": 1,
+       "clock": "10:00:10",
+       "ok": true
+      },
+      {
+       "video_s": 15.03,
+       "clock_s": 14.87,
+       "done": 2,
+       "clock": "10:00:14",
+       "ok": true
+      },
+      {
+       "video_s": 19.08,
+       "clock_s": 19.0,
+       "done": 2,
+       "clock": "10:00:18",
+       "ok": true
+      },
+      {
+       "video_s": 31.04,
+       "clock_s": 30.99,
+       "done": 4,
+       "clock": "10:00:30",
+       "ok": true
+      }
+     ]
+    },
+    "resources": 16
+   }
+  }
+ },
+ "wall_s_indicative": 149.8,
+ "all_pass": true
+}

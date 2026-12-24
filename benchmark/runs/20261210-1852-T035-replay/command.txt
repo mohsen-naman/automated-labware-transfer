@@ -1,0 +1,11 @@
+# T035 replay recording, run from .worktrees/coord on coord/T035-replay (from main 9609cb2)
+git switch -c coord/T035-replay main
+RUN=benchmark/runs/20261210-1852-T035-replay
+BASE=35200000
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; sw_vers; sysctl -n hw.ncpu; uptime; } > "$RUN/env.txt" 2>&1
+.venv/bin/python operator_ui/record.py "$RUN/recordings" --seed-base $BASE --official --sizes 15 > "$RUN/record-15.log" 2>&1 &
+.venv/bin/python operator_ui/record.py "$RUN/recordings" --seed-base $BASE --official --sizes 50 > "$RUN/record-50.log" 2>&1 &
+wait; tail -2 "$RUN"/record-*.log; grep -h same_as_direct "$RUN"/recordings/*/verify.json
+.venv/bin/python operator_ui/replay/build.py "$RUN/recordings" "$RUN/player" > "$RUN/build.log" 2>&1; cat "$RUN/build.log"
+.venv/bin/python tools/t035_replay_check.py "$RUN/player" "$RUN/recordings" "$RUN/check" > "$RUN/check.log" 2>&1; echo "exit $?" >> "$RUN/check.log"; cat "$RUN/check.log"
+# note: main was at a289c93 (9609cb2 + docs/tasks/A105 one-line change only; code identical to 9609cb2)

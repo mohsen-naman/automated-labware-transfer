@@ -1,0 +1,44 @@
+{
+  "study": "T013",
+  "supervised": true,
+  "carry_low": true,
+  "settle_to_rest": true,
+  "registered_run": true,
+  "seed_base": 20261211,
+  "clean_jobs": 25,
+  "clean_per_job": 12,
+  "per_fault": 50,
+  "faults": [
+    "missing",
+    "slip_lift",
+    "slip_carry",
+    "blocked",
+    "shifted"
+  ],
+  "ranges": {
+    "tube_play_m": 0.001,
+    "rack_jitter_m": 0.001,
+    "friction_scale": [
+      0.6,
+      1.0
+    ],
+    "slip_window_s": [
+      0.1,
+      0.6
+    ],
+    "slip_onset_s": {
+      "slip_lift": [
+        0.0,
+        0.3
+      ],
+      "slip_carry": [
+        0.0,
+        0.5
+      ]
+    },
+    "shift_mm": [
+      2.0,
+      6.0
+    ]
+  }
+}

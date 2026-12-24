@@ -1,0 +1,184 @@
+{
+ "clips": [
+  {
+   "clip": "bottle250_moved",
+   "item": "bottle250",
+   "kind": "moved",
+   "view": "hero",
+   "why": "a 250 mL media bottle holder is moved and turned during the job: the camera finds it again and the job finishes",
+   "run": ".worktrees/coord-b/benchmark/runs/20261211-1339-T039c/faults_bottle250",
+   "case": 0,
+   "case_chosen": "the run's first moved case of class completed, every item placed and seated",
+   "seed_base": 39600000,
+   "replay_check": "matched",
+   "setup_check": "matched",
+   "size": [
+    1920,
+    1080
+   ],
+   "fps": 30,
+   "record": {
+    "class": "completed",
+    "outcome": null,
+    "word": "recovered",
+    "follow_up": null,
+    "placed": 6,
+    "placed_seated": 6,
+    "params": {
+     "rack": "b250_dst",
+     "source": "b250_src",
+     "transfers": 6,
+     "move_after": 4,
+     "yaw_nominal_deg": 0.0,
+     "yaw_deg": 4.666,
+     "centre_m": [
+      0.586,
+      0.1004
+     ],
+     "draw_tries": 1,
+     "rejected": {
+      "ok": 1
+     }
+    }
+   },
+   "upright_check": {
+    "limit_deg": 10.0,
+    "worst_tilt_deg": 0.125,
+    "at": [
+     204,
+     "tube_b250_src_0_2"
+    ],
+    "ok": true
+   },
+   "view_check": {
+    "robot_closest_to_image_edge_px": 137.8,
+    "at_state": 12,
+    "robot_closest_to_camera_m": 1.904,
+    "racks_in_use": [
+     "c2_src",
+     "c2_dst",
+     "b100_src",
+     "b100_dst",
+     "b250_src",
+     "b250_dst"
+    ],
+    "racks_closest_to_image_edge_px": 115.2,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 267,
+    "image": [
+     1920,
+     1080
+    ]
+   },
+   "on_screen": [
+    "1\u00d7 speed",
+    "250 mL media bottle",
+    "4\u00d7 speed",
+    "Failure \u00b7 destination plate moved and turned",
+    "Plate Moved During the Job",
+    "Recovered \u00b7 job continues",
+    "Recovered \u00b7 job finished, all 6 placed",
+    "Response \u00b7 camera search: plate found again",
+    "Running",
+    "Simulation"
+   ],
+   "banned_on_screen": [],
+   "poster": "bottle250_moved_poster.png",
+   "poster_sha256": "70d92c196ae8ae9375e23bd12f7b15969cca784e262d578b99fac4dbe49ad63d",
+   "poster_frame": 0,
+   "hidden": [],
+   "sim_window": [
+    0.001,
+    75.034
+   ],
+   "speed_segments": [
+    [
+     0.001,
+     51.297,
+     4.0
+    ],
+    [
+     51.297,
+     61.675,
+     1.0
+    ],
+    [
+     61.675,
+     75.034,
+     4.0
+    ]
+   ],
+   "stages": {
+    "fail": 54.297,
+    "resp": 54.968,
+    "done": 60.175,
+    "end_t": 75.034
+   },
+   "state_schedule": [
+    [
+     0.001,
+     "Running",
+     "clip start"
+    ],
+    [
+     54.297,
+     "Failure \u00b7 destination plate moved and turned",
+     "record moved_at_s 54.297 s"
+    ],
+    [
+     54.968,
+     "Response \u00b7 camera search: plate found again",
+     "memory rack_relocate at 54.968 s"
+    ],
+    [
+     60.175,
+     "Recovered \u00b7 job continues",
+     "release of tube_b250_src_0_0, then the retract"
+    ]
+   ],
+   "end_text": {
+    "replace": "Recovered \u00b7 job finished, all 6 placed"
+   },
+   "frames": 946,
+   "video_s": 31.5,
+   "distinct_states_rendered": 800,
+   "blender_timing": [
+    {
+     "stream": "bottle250_moved",
+     "view": "hero",
+     "size": [
+      1920,
+      1080
+     ],
+     "engine": "EEVEE",
+     "frames": 800,
+     "build_s": 2.5,
+     "render_s": 2804.9,
+     "s_per_frame": 3.506,
+     "samples": 24
+    }
+   ],
+   "ok": true,
+   "usable": true,
+   "not_usable_because": [],
+   "file": "bottle250_moved.mp4",
+   "bytes": 5075948,
+   "sha256": "c48dddf24b08b874ca559ef72a3e8ead54f4c71897f477c0183dd5cbd78c3f27",
+   "bitrate_kbps": 1500,
+   "over_d24_clip_limit": false,
+   "wall_s": 2884.3
+  }
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "quick": false,
+ "posters_only": false,
+ "runs": {},
+ "fault_runs": {
+  "bottle250": ".worktrees/coord-b/benchmark/runs/20261211-1339-T039c/faults_bottle250"
+ },
+ "wall_s": 2923.5
+}

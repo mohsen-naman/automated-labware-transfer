@@ -1,0 +1,25 @@
+Labware Transfer on http://127.0.0.1:8135/  (reports in .worktrees/coord-b/benchmark/runs/20261216-1018-T049b/c/dev/reports)
+Traceback (most recent call last):
+  File ".worktrees/coord-b/operator_ui/server.py", line 538, in check
+    self.ensure(t034)
+  File ".worktrees/coord-b/operator_ui/server.py", line 512, in ensure
+    cell, rec = L.build_cell(t034, self.out, rn.build_cell)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".worktrees/coord-b/tools/t034_layout.py", line 189, in build_cell
+    hid = hidden_slots(cell) if layout["name"] != "default" else []
+          ^^^^^^^^^^^^^^^^^^
+  File ".worktrees/coord-b/tools/t034_layout.py", line 169, in hidden_slots
+    m = job.cam.measure_slot(slot_xy(rt, c, i, j), rt.grid_z, rt.pitch / 2 - 0.001,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".worktrees/coord-b/supervisor/vision.py", line 85, in measure_slot
+    vv, uu = np.mgrid[v0:v1, u0:u1]
+             ~~~~~~~~^^^^^^^^^^^^^^
+  File ".worktrees/coord-b/.venv/lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.py", line 175, in __getitem__
+    nn = _nx.indices(size, typ)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File ".worktrees/coord-b/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py", line 1835, in indices
+    res = empty((N,)+dimensions, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: negative dimensions are not allowed
+/Users/neumann/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

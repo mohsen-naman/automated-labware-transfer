@@ -1,0 +1,146 @@
+{
+ "shot": "t50_reach",
+ "ok": true,
+ "why": "low, bench level looking up at the arm as it comes down, pushing in as the fingers close and lift",
+ "source": "T016-50",
+ "run": "benchmark/runs/20261208-1623-T016-50",
+ "job": 0,
+ "base": "t014",
+ "size": [
+  1920,
+  1080
+ ],
+ "frames": 54,
+ "fps": 30,
+ "video_s": 1.8,
+ "speed": 1.0,
+ "slow_motion": false,
+ "close_up": false,
+ "hold": false,
+ "transfer": 0,
+ "item": "t50",
+ "sim_window_s": [
+  3.134,
+  4.9007
+ ],
+ "start": [
+  "phase",
+  0,
+  "transit",
+  0.1
+ ],
+ "camera": {
+  "keys": [
+   [
+    0.0,
+    {
+     "dist": 0.95,
+     "az_rel": 65,
+     "el": 2,
+     "fovy": 34,
+     "tmix": 0.2
+    }
+   ],
+   [
+    0.55,
+    {
+     "dist": 0.55,
+     "az_rel": 45,
+     "el": 3,
+     "fovy": 30,
+     "tmix": 0.6
+    }
+   ],
+   [
+    1.0,
+    {
+     "dist": 0.36,
+     "az_rel": 35,
+     "el": 8,
+     "fovy": 26,
+     "tmix": 1.0
+    }
+   ]
+  ],
+  "target": [
+   "pinch",
+   "0.0",
+   "0.0"
+  ],
+  "target2": [
+   "item",
+   "0",
+   "start",
+   "0.0"
+  ],
+  "ease": "inout",
+  "first_pos": [
+   0.3239,
+   -1.2505,
+   0.3627
+  ],
+  "last_pos": [
+   0.1185,
+   -0.9302,
+   0.1616
+  ],
+  "first_dir": [
+   -0.5433,
+   0.8388,
+   -0.0349
+  ],
+  "last_dir": [
+   -0.0506,
+   0.989,
+   -0.1392
+  ],
+  "lowest_z": 0.1503,
+  "focus_m": [
+   0.36,
+   0.95
+  ]
+ },
+ "chained": false,
+ "frame_step_s": 0.03333,
+ "fstop": 4.0,
+ "samples": 32,
+ "motion_blur_shutter_frames": 0.15,
+ "look": "film",
+ "upright": {
+  "limit_deg": 10.0,
+  "worst_tilt_deg": 0.109,
+  "at": [
+   34,
+   "tube_r50_src_2_0"
+  ],
+  "ok": true
+ },
+ "replay": {
+  "source": "T016-50",
+  "run": "benchmark/runs/20261208-1623-T016-50",
+  "job": 0,
+  "seed_base": 20261215,
+  "record": "matched",
+  "setup": "matched",
+  "matched": true,
+  "fields_compared": [
+   "kind",
+   "index",
+   "conditions",
+   "picks",
+   "corrections_applied",
+   "rack_offsets",
+   "memory_chain_ok",
+   "transfers"
+  ],
+  "diffs": {},
+  "setup_diffs": {},
+  "transfers": 10,
+  "outcomes": [
+   "placed with correction"
+  ],
+  "code_expected": "main",
+  "code_head": "940de93d9d71d4295976686d5c038cfc3d10e2cd"
+ },
+ "poses_sha256": "3593f16c507fd341e52297d649eb8e1cd95d7c65114a09433816be94f5a1f362"
+}

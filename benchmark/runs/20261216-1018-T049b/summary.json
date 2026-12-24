@@ -1,0 +1,3384 @@
+{
+ "runs": [
+  {
+   "command": "python tools/t035_layout_check.py .worktrees/coord-b/benchmark/runs/20261216-1018-T049b --official --seed-base 49100000 --draw-seed 49200000 --main /tmp/T049_main_a3038e7 --types tube15,tube50,bottle100,bottle250,cryo2 --per-type 3 --offset-types bottle100,bottle250,cryo2",
+   "cwd": ".worktrees/coord-b",
+   "commit": "95922078d1e89a5247389b003a57aef0f59c6167",
+   "dirty": false,
+   "dirty_files": [],
+   "seed_base": 49100000,
+   "official": true,
+   "draw_seed": 49200000,
+   "types": [
+    "tube15",
+    "tube50",
+    "bottle100",
+    "bottle250",
+    "cryo2"
+   ],
+   "per_type": 3,
+   "offset_types": [
+    "bottle100",
+    "bottle250",
+    "cryo2"
+   ],
+   "only": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "main": "/tmp/T049_main_a3038e7",
+   "main_commit": null
+  }
+ ],
+ "a": {
+  "tube15": {
+   "main": {
+    "end": "done",
+    "moved": 24,
+    "total": 24,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 128.588,
+    "worst_seat_mm": null,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 15 mL and Destination 15 mL found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": null,
+    "reported_in": [],
+    "worst_seat_any_mm": null,
+    "clean": true
+   },
+   "branch": {
+    "end": "done",
+    "moved": 24,
+    "total": 24,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 128.588,
+    "worst_seat_mm": 0.437,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 15 mL and Destination 15 mL found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": [
+     -0.35,
+     -0.35,
+     0.45
+    ],
+    "reported_in": [],
+    "worst_seat_any_mm": 0.437,
+    "clean": true
+   },
+   "other_check": "pass",
+   "layout_record": {
+    "name": "Standard layout",
+    "built_in": true,
+    "places": {
+     "r15_src": "built-in",
+     "r15_dst": "built-in",
+     "r15_aux": "built-in",
+     "r50_src": "built-in",
+     "r50_dst": "built-in",
+     "r50_aux": "built-in"
+    },
+    "racks": {
+     "r15_src": [
+      "rack15",
+      [
+       0.42,
+       -0.36
+      ],
+      true
+     ],
+     "r15_dst": [
+      "rack15",
+      [
+       0.52,
+       0.0
+      ],
+      false
+     ],
+     "r15_aux": [
+      "rack15",
+      [
+       0.42,
+       0.36
+      ],
+      false
+     ],
+     "r50_src": [
+      "rack50",
+      [
+       0.05,
+       -0.5
+      ],
+      true
+     ],
+     "r50_dst": [
+      "rack50",
+      [
+       0.05,
+       0.5
+      ],
+      false
+     ],
+     "r50_aux": [
+      "rack50",
+      [
+       -0.5,
+       0.0
+      ],
+      false
+     ]
+    },
+    "park": [
+     -0.35,
+     -0.35,
+     0.45
+    ]
+   },
+   "n_differences": 0,
+   "differences": [],
+   "pass": true
+  },
+  "tube50": {
+   "main": {
+    "end": "done",
+    "moved": 12,
+    "total": 12,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 83.922,
+    "worst_seat_mm": null,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 50 mL and Destination 50 mL found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": null,
+    "reported_in": [],
+    "worst_seat_any_mm": null,
+    "clean": true
+   },
+   "branch": {
+    "end": "done",
+    "moved": 12,
+    "total": 12,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 83.922,
+    "worst_seat_mm": 0.26,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 50 mL and Destination 50 mL found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": [
+     -0.35,
+     -0.35,
+     0.45
+    ],
+    "reported_in": [],
+    "worst_seat_any_mm": 0.26,
+    "clean": true
+   },
+   "other_check": "pass",
+   "layout_record": {
+    "name": "Standard layout",
+    "built_in": true,
+    "places": {
+     "r15_src": "built-in",
+     "r15_dst": "built-in",
+     "r15_aux": "built-in",
+     "r50_src": "built-in",
+     "r50_dst": "built-in",
+     "r50_aux": "built-in"
+    },
+    "racks": {
+     "r15_src": [
+      "rack15",
+      [
+       0.42,
+       -0.36
+      ],
+      true
+     ],
+     "r15_dst": [
+      "rack15",
+      [
+       0.52,
+       0.0
+      ],
+      false
+     ],
+     "r15_aux": [
+      "rack15",
+      [
+       0.42,
+       0.36
+      ],
+      false
+     ],
+     "r50_src": [
+      "rack50",
+      [
+       0.05,
+       -0.5
+      ],
+      true
+     ],
+     "r50_dst": [
+      "rack50",
+      [
+       0.05,
+       0.5
+      ],
+      false
+     ],
+     "r50_aux": [
+      "rack50",
+      [
+       -0.5,
+       0.0
+      ],
+      false
+     ]
+    },
+    "park": [
+     -0.35,
+     -0.35,
+     0.45
+    ]
+   },
+   "n_differences": 0,
+   "differences": [],
+   "pass": true
+  },
+  "bottle100": {
+   "main": {
+    "end": "done",
+    "moved": 6,
+    "total": 6,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 66.26,
+    "worst_seat_mm": null,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": null,
+    "reported_in": [],
+    "worst_seat_any_mm": null,
+    "clean": true
+   },
+   "branch": {
+    "end": "done",
+    "moved": 6,
+    "total": 6,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 66.26,
+    "worst_seat_mm": 1.209,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ],
+    "reported_in": [],
+    "worst_seat_any_mm": 1.209,
+    "clean": true
+   },
+   "other_check": "pass",
+   "layout_record": {
+    "name": "Standard layout",
+    "built_in": true,
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": "built-in",
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "racks": {
+     "c2_src": [
+      "rackSBS24",
+      [
+       0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "c2_dst": [
+      "rackSBS24",
+      [
+       -0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b100_src": [
+      "plateB100",
+      [
+       -0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "b100_dst": [
+      "plateB100",
+      [
+       0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b250_src": [
+      "plateB250",
+      [
+       0.0,
+       0.5
+      ],
+      true
+     ],
+     "b250_dst": [
+      "plateB250",
+      [
+       0.0,
+       -0.58
+      ],
+      false
+     ]
+    },
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ]
+   },
+   "n_differences": 0,
+   "differences": [],
+   "pass": true
+  },
+  "bottle250": {
+   "main": {
+    "end": "done",
+    "moved": 6,
+    "total": 6,
+    "stops": 0,
+    "notices": 0,
+    "info": 1,
+    "unconfirmed": 0,
+    "working_s": 80.284,
+    "worst_seat_mm": null,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [
+     [
+      "info",
+      "Bottle A3 was not seated: picked up and placed again"
+     ]
+    ],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": null,
+    "reported_in": [],
+    "worst_seat_any_mm": null,
+    "clean": true
+   },
+   "branch": {
+    "end": "done",
+    "moved": 6,
+    "total": 6,
+    "stops": 0,
+    "notices": 0,
+    "info": 1,
+    "unconfirmed": 0,
+    "working_s": 80.284,
+    "worst_seat_mm": 0.543,
+    "seat_limit_mm": 2.0,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [
+     [
+      "info",
+      "Bottle A3 was not seated: picked up and placed again"
+     ]
+    ],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ],
+    "reported_in": [],
+    "worst_seat_any_mm": 0.543,
+    "clean": true
+   },
+   "other_check": "pass",
+   "layout_record": {
+    "name": "Standard layout",
+    "built_in": true,
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": "built-in",
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "racks": {
+     "c2_src": [
+      "rackSBS24",
+      [
+       0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "c2_dst": [
+      "rackSBS24",
+      [
+       -0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b100_src": [
+      "plateB100",
+      [
+       -0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "b100_dst": [
+      "plateB100",
+      [
+       0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b250_src": [
+      "plateB250",
+      [
+       0.0,
+       0.5
+      ],
+      true
+     ],
+     "b250_dst": [
+      "plateB250",
+      [
+       0.0,
+       -0.58
+      ],
+      false
+     ]
+    },
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ]
+   },
+   "n_differences": 0,
+   "differences": [],
+   "pass": true
+  },
+  "cryo2": {
+   "main": {
+    "end": "done",
+    "moved": 12,
+    "total": 12,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 90.265,
+    "worst_seat_mm": null,
+    "seat_limit_mm": 1.5,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source vial rack and Destination vial rack found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": null,
+    "reported_in": [],
+    "worst_seat_any_mm": null,
+    "clean": true
+   },
+   "branch": {
+    "end": "done",
+    "moved": 12,
+    "total": 12,
+    "stops": 0,
+    "notices": 0,
+    "info": 0,
+    "unconfirmed": 0,
+    "working_s": 90.265,
+    "worst_seat_mm": 0.313,
+    "seat_limit_mm": 1.5,
+    "attempted": true,
+    "asked": [
+     [
+      "ready",
+      "start"
+     ]
+    ],
+    "messages": [],
+    "racks_at_start": [
+     {
+      "name": "racks",
+      "result": "pass",
+      "detail": "Source vial rack and Destination vial rack found in their places",
+      "phase": "look"
+     }
+    ],
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ],
+    "reported_in": [],
+    "worst_seat_any_mm": 0.313,
+    "clean": true
+   },
+   "other_check": "pass",
+   "layout_record": {
+    "name": "Standard layout",
+    "built_in": true,
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": "built-in",
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "racks": {
+     "c2_src": [
+      "rackSBS24",
+      [
+       0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "c2_dst": [
+      "rackSBS24",
+      [
+       -0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b100_src": [
+      "plateB100",
+      [
+       -0.3536,
+       0.3536
+      ],
+      true
+     ],
+     "b100_dst": [
+      "plateB100",
+      [
+       0.4101,
+       -0.4101
+      ],
+      false
+     ],
+     "b250_src": [
+      "plateB250",
+      [
+       0.0,
+       0.5
+      ],
+      true
+     ],
+     "b250_dst": [
+      "plateB250",
+      [
+       0.0,
+       -0.58
+      ],
+      false
+     ]
+    },
+    "park": [
+     -0.3,
+     -0.2,
+     0.45
+    ]
+   },
+   "n_differences": 0,
+   "differences": [],
+   "pass": true
+  },
+  "pass_": true,
+  "wall_s": 587.4
+ },
+ "b": {
+  "tube15": {
+   "accepted": [
+    {
+     "name": "Drawn tube15 1",
+     "places": {
+      "r15_src": "R-far",
+      "r15_dst": "F-near",
+      "r15_aux": "BR-near",
+      "r50_src": "FR-near",
+      "r50_dst": "BL-far",
+      "r50_aux": "FL-near"
+     },
+     "check_s": 11.8,
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 24,
+     "total": 24,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 147.301,
+     "worst_seat_mm": 1.08,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 15 mL and Destination 15 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.08,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn tube15 2",
+     "places": {
+      "r15_src": "R-near",
+      "r15_dst": "L-near",
+      "r15_aux": "BR-near",
+      "r50_src": "FL-near",
+      "r50_dst": "FR-far",
+      "r50_aux": "F-far"
+     },
+     "check_s": 10.0,
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 24,
+     "total": 24,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 161.152,
+     "worst_seat_mm": 0.62,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 15 mL and Destination 15 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.62,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn tube15 3",
+     "places": {
+      "r15_src": "F-near",
+      "r15_dst": "L-near",
+      "r15_aux": "B-near",
+      "r50_src": "R-far",
+      "r50_dst": "BL-near",
+      "r50_aux": "FL-far"
+     },
+     "check_s": 11.3,
+     "park": [
+      0.2546,
+      0.2546,
+      0.45
+     ],
+     "end": "done",
+     "moved": 24,
+     "total": 24,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 144.798,
+     "worst_seat_mm": 0.564,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 15 mL and Destination 15 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.564,
+     "clean": true,
+     "pass": true
+    }
+   ],
+   "refused": [],
+   "n_accepted": 3,
+   "n_refused": 0,
+   "jobs_clean": 3,
+   "worst_seat_mm": 1.08,
+   "check_s": {
+    "min": 10.0,
+    "max": 11.8,
+    "mean": 11.0
+   },
+   "pass": true
+  },
+  "tube50": {
+   "accepted": [
+    {
+     "name": "Drawn tube50 1",
+     "places": {
+      "r15_src": "R-near",
+      "r15_dst": "F-near",
+      "r15_aux": "B-far",
+      "r50_src": "L-far",
+      "r50_dst": "BL-near",
+      "r50_aux": "FR-far"
+     },
+     "check_s": 7.6,
+     "park": [
+      0.2546,
+      -0.2546,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 63.642,
+     "worst_seat_mm": 1.597,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 50 mL and Destination 50 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.597,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn tube50 2",
+     "places": {
+      "r15_src": "F-near",
+      "r15_dst": "BL-near",
+      "r15_aux": "B-near",
+      "r50_src": "R-far",
+      "r50_dst": "FL-near",
+      "r50_aux": "FR-near"
+     },
+     "check_s": 8.2,
+     "park": [
+      0.2546,
+      -0.2546,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 85.233,
+     "worst_seat_mm": 0.975,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 50 mL and Destination 50 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.975,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn tube50 3",
+     "places": {
+      "r15_src": "BR-far",
+      "r15_dst": "FR-far",
+      "r15_aux": "L-far",
+      "r50_src": "BL-far",
+      "r50_dst": "R-far",
+      "r50_aux": "B-near"
+     },
+     "check_s": 6.5,
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 76.255,
+     "worst_seat_mm": 1.054,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 50 mL and Destination 50 mL found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.054,
+     "clean": true,
+     "pass": true
+    }
+   ],
+   "refused": [],
+   "n_accepted": 3,
+   "n_refused": 0,
+   "jobs_clean": 3,
+   "worst_seat_mm": 1.597,
+   "check_s": {
+    "min": 6.5,
+    "max": 8.2,
+    "mean": 7.4
+   },
+   "pass": true
+  },
+  "bottle100": {
+   "accepted": [
+    {
+     "name": "Drawn bottle100 1",
+     "places": {
+      "c2_src": "L-far",
+      "c2_dst": "F-far",
+      "b100_src": "BR-far",
+      "b100_dst": "R-far",
+      "b250_src": "FR-far",
+      "b250_dst": "BL-far"
+     },
+     "check_s": 10.6,
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 49.489,
+     "worst_seat_mm": 0.768,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.768,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn bottle100 2",
+     "places": {
+      "c2_src": "FR-near",
+      "c2_dst": "R-far",
+      "b100_src": "B-near",
+      "b100_dst": "BR-far",
+      "b250_src": "FL-far",
+      "b250_dst": "BL-far"
+     },
+     "check_s": 6.2,
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 49.004,
+     "worst_seat_mm": 0.49,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.49,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn bottle100 3",
+     "places": {
+      "c2_src": "L-near",
+      "c2_dst": "FL-near",
+      "b100_src": "BR-near",
+      "b100_dst": "B-near",
+      "b250_src": "F-far",
+      "b250_dst": "R-far"
+     },
+     "check_s": 4.5,
+     "park": [
+      0.2546,
+      0.2546,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 48.295,
+     "worst_seat_mm": 0.506,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.506,
+     "clean": true,
+     "pass": true
+    }
+   ],
+   "refused": [],
+   "n_accepted": 3,
+   "n_refused": 0,
+   "jobs_clean": 3,
+   "worst_seat_mm": 0.768,
+   "check_s": {
+    "min": 4.5,
+    "max": 10.6,
+    "mean": 7.1
+   },
+   "pass": true
+  },
+  "bottle250": {
+   "accepted": [
+    {
+     "name": "Drawn bottle250 1",
+     "places": {
+      "c2_src": "L-near",
+      "c2_dst": "B-far",
+      "b100_src": "FR-near",
+      "b100_dst": "R-far",
+      "b250_src": "FL-far",
+      "b250_dst": "BR-far"
+     },
+     "check_s": 7.8,
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 73.737,
+     "worst_seat_mm": 1.09,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.09,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn bottle250 2",
+     "places": {
+      "c2_src": "BL-near",
+      "c2_dst": "F-far",
+      "b100_src": "B-near",
+      "b100_dst": "FL-far",
+      "b250_src": "R-near",
+      "b250_dst": "BR-far"
+     },
+     "check_s": 7.0,
+     "park": [
+      -0.36,
+      0.0,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 53.259,
+     "worst_seat_mm": 0.638,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.638,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn bottle250 3",
+     "places": {
+      "c2_src": "FL-near",
+      "c2_dst": "FR-near",
+      "b100_src": "BL-far",
+      "b100_dst": "L-far",
+      "b250_src": "BR-near",
+      "b250_dst": "F-far"
+     },
+     "check_s": 12.7,
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 70.285,
+     "worst_seat_mm": 1.064,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.064,
+     "clean": true,
+     "pass": true
+    }
+   ],
+   "refused": [],
+   "n_accepted": 3,
+   "n_refused": 0,
+   "jobs_clean": 3,
+   "worst_seat_mm": 1.09,
+   "check_s": {
+    "min": 7.0,
+    "max": 12.7,
+    "mean": 9.2
+   },
+   "pass": true
+  },
+  "cryo2": {
+   "accepted": [
+    {
+     "name": "Drawn cryo2 1",
+     "places": {
+      "c2_src": "F-far",
+      "c2_dst": "BL-far",
+      "b100_src": "FR-far",
+      "b100_dst": "FL-far",
+      "b250_src": "BR-far",
+      "b250_dst": "R-near"
+     },
+     "check_s": 5.4,
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 84.231,
+     "worst_seat_mm": 0.333,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.333,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn cryo2 2",
+     "places": {
+      "c2_src": "F-far",
+      "c2_dst": "R-near",
+      "b100_src": "FL-far",
+      "b100_dst": "L-near",
+      "b250_src": "BR-near",
+      "b250_dst": "BL-near"
+     },
+     "check_s": 5.5,
+     "park": [
+      0.2546,
+      0.2546,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 78.982,
+     "worst_seat_mm": 0.528,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.528,
+     "clean": true,
+     "pass": true
+    },
+    {
+     "name": "Drawn cryo2 3",
+     "places": {
+      "c2_src": "FR-far",
+      "c2_dst": "FL-near",
+      "b100_src": "BL-near",
+      "b100_dst": "B-near",
+      "b250_src": "L-near",
+      "b250_dst": "F-far"
+     },
+     "check_s": 5.3,
+     "park": [
+      0.36,
+      0.0,
+      0.45
+     ],
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 76.97,
+     "worst_seat_mm": 0.537,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.537,
+     "clean": true,
+     "pass": true
+    }
+   ],
+   "refused": [],
+   "n_accepted": 3,
+   "n_refused": 0,
+   "jobs_clean": 3,
+   "worst_seat_mm": 0.537,
+   "check_s": {
+    "min": 5.3,
+    "max": 5.5,
+    "mean": 5.4
+   },
+   "pass": true
+  },
+  "pass_": true,
+  "wall_s": 848.4
+ },
+ "c": {
+  "static": [
+   {
+    "case": "too close",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": "FL-far",
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "texts": [
+     "Too close: Source 100 mL plate and Destination 100 mL plate overlap (at least 30 mm). Move one to another spot."
+    ],
+    "pass": true
+   },
+   {
+    "case": "out of reach",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": [
+      0.566,
+      -0.566
+     ],
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "texts": [
+     "Out of reach: Destination 100 mL plate is too far from the robot. Put it on a marked spot."
+    ],
+    "pass": true
+   },
+   {
+    "case": "off the spots",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": [
+      0.4,
+      -0.36
+     ],
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "texts": [
+     "Destination 100 mL plate is not on a marked spot. Put it on one of the 16 spots."
+    ],
+    "pass": true
+   }
+  ],
+  "dev": [
+   {
+    "case": "far left (camera)",
+    "kind": "bottle100",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": [
+      -0.7,
+      0.0
+     ],
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "result": "fail",
+    "texts": [
+     "The camera cannot see every holder from above: one is outside its view. Put every holder on a marked spot."
+    ],
+    "check_s": 4.9
+   },
+   {
+    "case": "left edge of the view (camera)",
+    "kind": "bottle100",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": [
+      -0.64,
+      0.0
+     ],
+     "b250_src": "built-in",
+     "b250_dst": "built-in"
+    },
+    "result": "pass",
+    "texts": [],
+    "check_s": 6.4
+   },
+   {
+    "case": "near the base (paths)",
+    "kind": "bottle250",
+    "places": {
+     "c2_src": "built-in",
+     "c2_dst": "built-in",
+     "b100_src": "built-in",
+     "b100_dst": "built-in",
+     "b250_src": "built-in",
+     "b250_dst": [
+      0.0,
+      -0.33
+     ]
+    },
+    "result": "fail",
+    "texts": [
+     "No safe path: the robot cannot move B1 of the Source 250 mL plate to the Destination 250 mL plate without risk of a collision. Give the holders more room or other spots."
+    ],
+    "check_s": 5.0
+   }
+  ],
+  "job_refused": {
+   "saved": true,
+   "texts": [
+    "Destination 100 mL plate is not on a marked spot. Put it on one of the 16 spots."
+   ],
+   "pass": true
+  },
+  "code_words": [],
+  "pass_": true,
+  "wall_s": 25.6
+ },
+ "d": {
+  "bottle100": {
+   "rows": [
+    {
+     "dx_mm": 0,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 66.26,
+     "worst_seat_mm": 1.209,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 1.209,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 0,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 49.52,
+     "worst_seat_mm": 0.687,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.687,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 1,
+     "unconfirmed": 0,
+     "working_s": 70.883,
+     "worst_seat_mm": 0.987,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [
+      [
+       "info",
+       "Bottle A3 was not seated: picked up and placed again"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.987,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 49.515,
+     "worst_seat_mm": 0.611,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.611,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 66.288,
+     "worst_seat_mm": 0.969,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 100 mL plate and Destination 100 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.969,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 100 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b100_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    }
+   ],
+   "drawn_places": {
+    "c2_src": "L-far",
+    "c2_dst": "F-far",
+    "b100_src": "BR-far",
+    "b100_dst": "R-far",
+    "b250_src": "FR-far",
+    "b250_dst": "BL-far"
+   },
+   "pass": true
+  },
+  "bottle250": {
+   "rows": [
+    {
+     "dx_mm": 0,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 74.573,
+     "worst_seat_mm": 0.85,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.85,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 0,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 74.937,
+     "worst_seat_mm": 1.089,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 1.089,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 1,
+     "unconfirmed": 0,
+     "working_s": 79.83,
+     "worst_seat_mm": 0.773,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [
+      [
+       "info",
+       "Bottle A3 was not seated: picked up and placed again"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.773,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 1,
+     "unconfirmed": 0,
+     "working_s": 78.896,
+     "worst_seat_mm": 0.986,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [
+      [
+       "info",
+       "Bottle A3 was not seated: picked up and placed again"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.986,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "standard",
+     "end": "done",
+     "moved": 6,
+     "total": 6,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 74.419,
+     "worst_seat_mm": 0.748,
+     "seat_limit_mm": 2.0,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source 250 mL plate and Destination 250 mL plate found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.748,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.126,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.126,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.126,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "standard",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 2.126,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 2.0,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first bottle"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination 250 mL plate more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "b250_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    }
+   ],
+   "drawn_places": {
+    "c2_src": "L-near",
+    "c2_dst": "B-far",
+    "b100_src": "FR-near",
+    "b100_dst": "R-far",
+    "b250_src": "FL-far",
+    "b250_dst": "BR-far"
+   },
+   "pass": true
+  },
+  "cryo2": {
+   "rows": [
+    {
+     "dx_mm": 0,
+     "layout": "standard",
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 90.238,
+     "worst_seat_mm": 0.375,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.375,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 0,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 84.254,
+     "worst_seat_mm": 0.323,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.323,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "standard",
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 90.154,
+     "worst_seat_mm": 0.363,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.363,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 5,
+     "layout": "drawn",
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 84.169,
+     "worst_seat_mm": 0.503,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [],
+     "worst_seat_any_mm": 0.503,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "standard",
+     "end": "done",
+     "moved": 12,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 90.082,
+     "worst_seat_mm": 0.29,
+     "seat_limit_mm": 1.5,
+     "attempted": true,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ]
+     ],
+     "messages": [],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "pass",
+       "detail": "Source vial rack and Destination vial rack found in their places",
+       "phase": "look"
+      }
+     ],
+     "park": null,
+     "reported_in": [],
+     "worst_seat_any_mm": 0.29,
+     "clean": true,
+     "reported_at_start": false,
+     "pass": true
+    },
+    {
+     "dx_mm": 10,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "standard",
+     "end": "stopped",
+     "moved": 0,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 5.26,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the next vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "transfer"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "transfer"
+     ],
+     "worst_seat_any_mm": 0.802,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 15,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "standard",
+     "end": "stopped",
+     "moved": 0,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 5.26,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the next vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "transfer"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "transfer"
+     ],
+     "worst_seat_any_mm": 0.777,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": 20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "standard",
+     "end": "stopped",
+     "moved": 0,
+     "total": 12,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 5.26,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the next vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "transfer"
+      }
+     ],
+     "park": null,
+     "reported_in": [
+      "transfer"
+     ],
+     "worst_seat_any_mm": 0.813,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    },
+    {
+     "dx_mm": -20,
+     "layout": "drawn",
+     "end": "cancelled",
+     "moved": 0,
+     "total": 0,
+     "stops": 0,
+     "notices": 0,
+     "info": 0,
+     "unconfirmed": 0,
+     "working_s": 3.75,
+     "worst_seat_mm": null,
+     "seat_limit_mm": 1.5,
+     "attempted": false,
+     "asked": [
+      [
+       "ready",
+       "start"
+      ],
+      [
+       "precheck",
+       "back"
+      ]
+     ],
+     "messages": [
+      [
+       "attention",
+       "Something to fix before the first vial"
+      ]
+     ],
+     "racks_at_start": [
+      {
+       "name": "racks",
+       "result": "fix",
+       "detail": "Destination vial rack more than 10 mm from its place: put it back on its spot",
+       "off_place": [
+        "c2_dst"
+       ],
+       "phase": "look"
+      }
+     ],
+     "park": [
+      0.0,
+      -0.36,
+      0.45
+     ],
+     "reported_in": [
+      "look"
+     ],
+     "worst_seat_any_mm": null,
+     "clean": false,
+     "reported_at_start": true,
+     "pass": true
+    }
+   ],
+   "drawn_places": {
+    "c2_src": "F-far",
+    "c2_dst": "BL-far",
+    "b100_src": "FR-far",
+    "b100_dst": "FL-far",
+    "b250_src": "BR-far",
+    "b250_dst": "R-near"
+   },
+   "pass": true
+  },
+  "pass_": true,
+  "wall_s": 1088.2
+ },
+ "pass_": true
+}

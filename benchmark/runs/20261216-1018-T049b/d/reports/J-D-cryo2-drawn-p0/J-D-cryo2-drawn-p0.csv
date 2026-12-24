@@ -1,0 +1,13 @@
+﻿Job,Line,Load,Item,From rack,From slot,To rack,To slot,Ended in rack,Ended in slot,Result,Look after place,Start (s),Time (s),Messages,Notes,Robot record
+J-D-cryo2-drawn-p0,1,1,2 mL cryovial,Source vial rack,A1,Destination vial rack,A1,Destination vial rack,A1,moved,seated,3.9,6.8,,,"placed, corrected"
+J-D-cryo2-drawn-p0,2,1,2 mL cryovial,Source vial rack,A2,Destination vial rack,A2,Destination vial rack,A2,moved,seated,10.7,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,3,1,2 mL cryovial,Source vial rack,A3,Destination vial rack,A3,Destination vial rack,A3,moved,seated,17.2,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,4,1,2 mL cryovial,Source vial rack,A4,Destination vial rack,A4,Destination vial rack,A4,moved,seated,23.8,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,5,1,2 mL cryovial,Source vial rack,A5,Destination vial rack,A5,Destination vial rack,A5,moved,seated,30.3,6.6,,,"placed, corrected"
+J-D-cryo2-drawn-p0,6,1,2 mL cryovial,Source vial rack,A6,Destination vial rack,A6,Destination vial rack,A6,moved,seated,36.9,6.6,,,"placed, corrected"
+J-D-cryo2-drawn-p0,7,1,2 mL cryovial,Source vial rack,C1,Destination vial rack,C1,Destination vial rack,C1,moved,seated,43.5,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,8,1,2 mL cryovial,Source vial rack,C2,Destination vial rack,C2,Destination vial rack,C2,moved,seated,50.0,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,9,1,2 mL cryovial,Source vial rack,C3,Destination vial rack,C3,Destination vial rack,C3,moved,seated,56.5,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,10,1,2 mL cryovial,Source vial rack,C4,Destination vial rack,C4,Destination vial rack,C4,moved,seated,62.9,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,11,1,2 mL cryovial,Source vial rack,C5,Destination vial rack,C5,Destination vial rack,C5,moved,seated,69.5,6.5,,,"placed, corrected"
+J-D-cryo2-drawn-p0,12,1,2 mL cryovial,Source vial rack,C6,Destination vial rack,C6,Destination vial rack,C6,moved,seated,76.0,6.6,,,"placed, corrected"

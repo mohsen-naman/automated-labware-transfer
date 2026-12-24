@@ -1,0 +1,58 @@
+[ok] setup (0.25 s)
+[ok] gripper_calibration (1.72 s)
+[ok] open_grip (0.94 s)
+  clean tube_r15_src_0_0: ok placed, actions none, cycle 11.733 s
+  clean tube_r15_src_0_1: ok placed, actions none, cycle 10.866 s
+  clean tube_r15_src_0_2: ok placed, actions none, cycle 10.952 s
+  clean tube_r15_src_0_3: ok placed, actions none, cycle 11.013 s
+  clean tube_r15_src_0_4: ok placed, actions none, cycle 11.098 s
+  clean tube_r15_src_0_5: ok placed, actions none, cycle 11.174 s
+  clean tube_r15_src_1_0: ok placed, actions none, cycle 11.127 s
+  clean tube_r15_src_1_1: ok placed, actions none, cycle 10.804 s
+  clean tube_r15_src_1_2: ok placed, actions none, cycle 10.881 s
+  clean tube_r15_src_1_3: ok placed, actions none, cycle 10.942 s
+  clean tube_r15_src_1_4: ok placed, actions none, cycle 11.01 s
+  clean tube_r15_src_1_5: ok placed, actions none, cycle 11.061 s
+  clean tube_r15_src_2_0: ok placed, actions none, cycle 11.044 s
+  clean tube_r15_src_2_1: ok placed, actions none, cycle 10.73 s
+  clean tube_r15_src_2_2: ok placed, actions none, cycle 10.805 s
+  clean tube_r15_src_2_3: ok placed, actions none, cycle 10.857 s
+  clean tube_r15_src_2_4: ok placed, actions none, cycle 10.906 s
+  clean tube_r15_src_2_5: ok placed, actions none, cycle 10.964 s
+  clean tube_r15_src_3_0: ok placed, actions none, cycle 10.958 s
+  clean tube_r15_src_3_1: ok placed, actions none, cycle 10.655 s
+  clean tube_r15_src_3_2: ok placed, actions none, cycle 10.719 s
+  clean tube_r15_src_3_3: ok placed, actions none, cycle 10.759 s
+  clean tube_r15_src_3_4: ok placed, actions none, cycle 10.822 s
+  clean tube_r15_src_3_5: ok placed, actions none, cycle 10.867 s
+  clean tube_r50_src_0_0: ok placed, actions none, cycle 14.412 s
+  clean tube_r50_src_0_1: ok placed, actions none, cycle 15.866 s
+  clean tube_r50_src_0_2: ok placed, actions none, cycle 15.949 s
+  clean tube_r50_src_0_3: ok placed, actions none, cycle 15.77 s
+  clean tube_r50_src_1_0: ok placed, actions none, cycle 15.591 s
+  clean tube_r50_src_1_1: ok placed, actions none, cycle 15.495 s
+  clean tube_r50_src_1_2: ok placed, actions none, cycle 15.532 s
+  clean tube_r50_src_1_3: ok placed, actions none, cycle 15.638 s
+  clean tube_r50_src_2_0: ok placed, actions none, cycle 15.204 s
+  clean tube_r50_src_2_1: ok placed, actions none, cycle 15.037 s
+  clean tube_r50_src_2_2: ok placed, actions none, cycle 15.162 s
+  clean tube_r50_src_2_3: ok placed, actions none, cycle 15.258 s
+[ok] clean (200.78 s)
+  missing_15      skipped: source empty; actions ['skip']; seated None; contacts 0; as expected True; cycle 0.2 s
+  missing_50      skipped: source empty; actions ['skip']; seated None; contacts 0; as expected True; cycle 0.2 s
+  slip_lift_15    operator called; actions ['operator']; seated None; contacts 0; as expected True; cycle 5.832 s
+  slip_lift_50    placed after put_back and regrasp; actions ['put_back', 'regrasp']; seated True; contacts 0; as expected True; cycle 21.125 s
+  slip_short_50   operator called: lower; actions ['operator']; seated None; contacts 0; as expected None; cycle 11.863 s
+  slip_carry_15   operator called; actions ['operator']; seated None; contacts 0; as expected True; cycle 6.921 s
+  slip_carry_50   operator called; actions ['operator']; seated None; contacts 0; as expected True; cycle 6.218 s
+  blocked_15      placed in spare slot; actions ['spare_slot']; seated True; contacts 0; as expected True; cycle 12.579 s
+  blocked_50      placed in spare slot; actions ['spare_slot']; seated True; contacts 0; as expected True; cycle 12.095 s
+  shifted_dst_15  placed with correction; actions []; seated True; contacts 0; as expected True; cycle 11.935 s
+  shifted_dst_15  (no correction) placed; actions []; seated False; contacts 0; as expected False; cycle 11.878 s
+  shifted_src_50  placed with correction; actions []; seated True; contacts 0; as expected True; cycle 13.496 s
+  shifted_src_50  (no correction) operator called: lower; actions ['operator']; seated None; contacts 0; as expected False; cycle 12.042 s
+[ok] faults (110.4 s)
+
+5/5 checks ran; clean transfers succeeded: 36/36, recovery actions on clean: 0, corrections applied on clean: 0, camera audit seated: 36/36; faults as expected: 10/10
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

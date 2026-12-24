@@ -1,0 +1,43 @@
+[ok] setup (0.27 s)
+[ok] gripper_calibration (1.69 s)
+[ok] open_grip (0.94 s)
+  tube_r15_src_0_0 -> r15_dst [0, 0]: ok cycle 13.032 s, seat xy 0.64 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 309
+  tube_r15_src_0_1 -> r15_dst [0, 1]: ok cycle 10.866 s, seat xy 0.63 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 312
+  tube_r15_src_0_2 -> r15_dst [0, 2]: ok cycle 10.952 s, seat xy 0.59 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_0_3 -> r15_dst [0, 3]: ok cycle 11.013 s, seat xy 0.79 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 308
+  tube_r15_src_0_4 -> r15_dst [0, 4]: ok cycle 11.098 s, seat xy 0.7 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_0_5 -> r15_dst [0, 5]: ok cycle 11.174 s, seat xy 0.72 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 312
+  tube_r15_src_1_0 -> r15_dst [1, 0]: ok cycle 11.127 s, seat xy 0.62 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r15_src_1_1 -> r15_dst [1, 1]: ok cycle 10.804 s, seat xy 0.61 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_1_2 -> r15_dst [1, 2]: ok cycle 10.881 s, seat xy 0.57 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 313
+  tube_r15_src_1_3 -> r15_dst [1, 3]: ok cycle 10.942 s, seat xy 0.76 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 309
+  tube_r15_src_1_4 -> r15_dst [1, 4]: ok cycle 11.01 s, seat xy 0.66 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_1_5 -> r15_dst [1, 5]: ok cycle 11.061 s, seat xy 0.66 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 312
+  tube_r15_src_2_0 -> r15_dst [2, 0]: ok cycle 11.044 s, seat xy 0.6 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r15_src_2_1 -> r15_dst [2, 1]: ok cycle 10.73 s, seat xy 0.56 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_2_2 -> r15_dst [2, 2]: ok cycle 10.805 s, seat xy 0.54 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_2_3 -> r15_dst [2, 3]: ok cycle 10.857 s, seat xy 0.74 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 309
+  tube_r15_src_2_4 -> r15_dst [2, 4]: ok cycle 10.906 s, seat xy 0.62 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_2_5 -> r15_dst [2, 5]: ok cycle 10.964 s, seat xy 0.61 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_3_0 -> r15_dst [3, 0]: ok cycle 10.958 s, seat xy 0.58 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r15_src_3_1 -> r15_dst [3, 1]: ok cycle 10.655 s, seat xy 0.54 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_3_2 -> r15_dst [3, 2]: ok cycle 10.719 s, seat xy 0.52 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_3_3 -> r15_dst [3, 3]: ok cycle 10.759 s, seat xy 0.72 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 309
+  tube_r15_src_3_4 -> r15_dst [3, 4]: ok cycle 10.822 s, seat xy 0.62 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r15_src_3_5 -> r15_dst [3, 5]: ok cycle 10.863 s, seat xy 0.58 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 313
+  tube_r50_src_0_0 -> r50_dst [0, 0]: ok cycle 14.412 s, seat xy 1.24 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 306
+  tube_r50_src_0_1 -> r50_dst [0, 1]: ok cycle 15.866 s, seat xy 1.36 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r50_src_0_2 -> r50_dst [0, 2]: ok cycle 16.001 s, seat xy 0.92 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r50_src_0_3 -> r50_dst [0, 3]: ok cycle 15.77 s, seat xy 1.13 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 305
+  tube_r50_src_1_0 -> r50_dst [1, 0]: ok cycle 15.591 s, seat xy 1.24 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 311
+  tube_r50_src_1_1 -> r50_dst [1, 1]: ok cycle 15.495 s, seat xy 1.39 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 311
+  tube_r50_src_1_2 -> r50_dst [1, 2]: ok cycle 15.532 s, seat xy 1.44 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 306
+  tube_r50_src_1_3 -> r50_dst [1, 3]: ok cycle 15.638 s, seat xy 1.55 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r50_src_2_0 -> r50_dst [2, 0]: ok cycle 15.204 s, seat xy 1.26 mm z -0.59 mm, tilt 0.0, robot contacts 0, carried contacts 310
+  tube_r50_src_2_1 -> r50_dst [2, 1]: ok cycle 15.037 s, seat xy 1.34 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 306
+  tube_r50_src_2_2 -> r50_dst [2, 2]: ok cycle 15.162 s, seat xy 1.44 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+  tube_r50_src_2_3 -> r50_dst [2, 3]: ok cycle 15.258 s, seat xy 1.55 mm z -0.59 mm, tilt 0.01, robot contacts 0, carried contacts 310
+[ok] transfers (190.88 s)
+[ok] renders (0.4 s)
+
+5/5 checks ran; transfers succeeded: 36/36; seated: 36/36; mean cycle 12.472 s

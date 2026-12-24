@@ -1,0 +1,384 @@
+{
+ "still": "overview",
+ "what": "static overview, no job replayed; holder places chosen for the picture, not a layout from the 16 spots",
+ "evidence": "a static picture of the cell models (no job replayed, no run); development render",
+ "holders": {
+  "rack15_full": {
+   "type": "rack15",
+   "xy": [
+    0.15,
+    -0.3
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "inner",
+   "part": "tube",
+   "model_holder": "r15_src",
+   "slot_reach_m": [
+    0.231,
+    0.44
+   ],
+   "table_margin_m": 0.384
+  },
+  "rack15_empty": {
+   "type": "rack15",
+   "xy": [
+    0.15,
+    0.3
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "inner",
+   "part": "tube",
+   "model_holder": "r15_dst",
+   "slot_reach_m": [
+    0.231,
+    0.44
+   ],
+   "table_margin_m": 0.384
+  },
+  "cryo_a_full": {
+   "type": "rackSBS24",
+   "xy": [
+    0.35,
+    -0.3
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "inner",
+   "part": "item",
+   "model_holder": "c2_src",
+   "slot_reach_m": [
+    0.417,
+    0.519
+   ],
+   "table_margin_m": 0.3861
+  },
+  "cryo_a_empty": {
+   "type": "rackSBS24",
+   "xy": [
+    0.35,
+    0.3
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "inner",
+   "part": "item",
+   "model_holder": "c2_dst",
+   "slot_reach_m": [
+    0.404,
+    0.506
+   ],
+   "table_margin_m": 0.3861
+  },
+  "cryo_b_full": {
+   "type": "rackSBS24",
+   "xy": [
+    0.55,
+    -0.3
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "inner",
+   "part": "item2",
+   "model_holder": "c2_src",
+   "slot_reach_m": [
+    0.578,
+    0.685
+   ],
+   "table_margin_m": 0.1861
+  },
+  "cryo_b_empty": {
+   "type": "rackSBS24",
+   "xy": [
+    0.55,
+    0.3
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "inner",
+   "part": "item2",
+   "model_holder": "c2_dst",
+   "slot_reach_m": [
+    0.568,
+    0.675
+   ],
+   "table_margin_m": 0.1861
+  },
+  "plate250_full": {
+   "type": "plateB250",
+   "xy": [
+    -0.25,
+    -0.59
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "outer",
+   "part": "item",
+   "model_holder": "b250_src",
+   "slot_reach_m": [
+    0.535,
+    0.747
+   ],
+   "table_margin_m": 0.057
+  },
+  "plate250_empty": {
+   "type": "plateB250",
+   "xy": [
+    -0.25,
+    0.59
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "outer",
+   "part": "item",
+   "model_holder": "b250_dst",
+   "slot_reach_m": [
+    0.535,
+    0.747
+   ],
+   "table_margin_m": 0.057
+  },
+  "plate100_full": {
+   "type": "plateB100",
+   "xy": [
+    0.0,
+    -0.59
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "outer",
+   "part": "item",
+   "model_holder": "b100_src",
+   "slot_reach_m": [
+    0.512,
+    0.671
+   ],
+   "table_margin_m": 0.08
+  },
+  "plate100_empty": {
+   "type": "plateB100",
+   "xy": [
+    0.0,
+    0.59
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "outer",
+   "part": "item",
+   "model_holder": "b100_dst",
+   "slot_reach_m": [
+    0.512,
+    0.671
+   ],
+   "table_margin_m": 0.08
+  },
+  "rack50_full": {
+   "type": "rack50",
+   "xy": [
+    0.25,
+    -0.59
+   ],
+   "filled": true,
+   "half": "camera side (y < 0)",
+   "row": "outer",
+   "part": "tube",
+   "model_holder": "r50_src",
+   "slot_reach_m": [
+    0.552,
+    0.73
+   ],
+   "table_margin_m": 0.1015
+  },
+  "rack50_empty": {
+   "type": "rack50",
+   "xy": [
+    0.25,
+    0.59
+   ],
+   "filled": false,
+   "half": "far side (y > 0)",
+   "row": "outer",
+   "part": "tube",
+   "model_holder": "r50_dst",
+   "slot_reach_m": [
+    0.552,
+    0.73
+   ],
+   "table_margin_m": 0.1015
+  }
+ },
+ "gap_check": {
+  "min_gap_m": 0.044,
+  "rule_min_gap_m": 0.03,
+  "closest": "rack15_full|plate100_full",
+  "min_table_margin_m": 0.057,
+  "reach_m": [
+   0.22,
+   0.78
+  ],
+  "slots_outside_reach": {}
+ },
+ "state": "the cell models as built: sources full (build-time fill pattern), destinations empty, items upright at their slots as the model places them, the robot at rest (cell_config.HOME, gripper open)",
+ "parts": {
+  "tube": {
+   "part": "tube",
+   "holders_shown": {
+    "r15_src": "rack15_full",
+    "r15_dst": "rack15_empty",
+    "r50_src": "rack50_full",
+    "r50_dst": "rack50_empty"
+   },
+   "holders_built_off_table": [
+    "r15_aux",
+    "r50_aux"
+   ],
+   "items_shown": 36,
+   "worst_tilt_deg": 0.0,
+   "hidden_by_robot": {
+    "r15_src": 0.0,
+    "r15_dst": 0.0,
+    "r50_src": 0.0,
+    "r50_dst": 0.0
+   },
+   "view_check": {
+    "robot_closest_to_image_edge_px": 177.5,
+    "at_state": 0,
+    "robot_closest_to_camera_m": 2.53,
+    "racks_in_use": [
+     "r15_src",
+     "r15_dst",
+     "r50_src",
+     "r50_dst"
+    ],
+    "racks_closest_to_image_edge_px": 126.7,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 1,
+    "image": [
+     1920,
+     1080
+    ]
+   }
+  },
+  "item": {
+   "part": "item",
+   "holders_shown": {
+    "c2_src": "cryo_a_full",
+    "c2_dst": "cryo_a_empty",
+    "b250_src": "plate250_full",
+    "b250_dst": "plate250_empty",
+    "b100_src": "plate100_full",
+    "b100_dst": "plate100_empty"
+   },
+   "holders_built_off_table": [],
+   "items_shown": 24,
+   "worst_tilt_deg": 0.0,
+   "hidden_by_robot": {
+    "c2_src": 0.0,
+    "c2_dst": 0.0,
+    "b250_src": 0.0,
+    "b250_dst": 0.0,
+    "b100_src": 0.0,
+    "b100_dst": 0.0
+   },
+   "view_check": {
+    "robot_closest_to_image_edge_px": 177.5,
+    "at_state": 0,
+    "robot_closest_to_camera_m": 2.53,
+    "racks_in_use": [
+     "c2_src",
+     "c2_dst",
+     "b250_src",
+     "b250_dst",
+     "b100_src",
+     "b100_dst"
+    ],
+    "racks_closest_to_image_edge_px": 210.1,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 1,
+    "image": [
+     1920,
+     1080
+    ]
+   }
+  },
+  "item2": {
+   "part": "item2",
+   "holders_shown": {
+    "c2_src": "cryo_b_full",
+    "c2_dst": "cryo_b_empty"
+   },
+   "holders_built_off_table": [
+    "b100_src",
+    "b100_dst",
+    "b250_src",
+    "b250_dst"
+   ],
+   "items_shown": 12,
+   "worst_tilt_deg": 0.0,
+   "hidden_by_robot": {
+    "c2_src": 0.0,
+    "c2_dst": 0.0
+   },
+   "view_check": {
+    "robot_closest_to_image_edge_px": 177.5,
+    "at_state": 0,
+    "robot_closest_to_camera_m": 2.53,
+    "racks_in_use": [
+     "c2_src",
+     "c2_dst"
+    ],
+    "racks_closest_to_image_edge_px": 138.3,
+    "states_with_a_rack_cut": 0,
+    "states_checked": 1,
+    "image": [
+     1920,
+     1080
+    ]
+   }
+  }
+ },
+ "files": [
+  {
+   "file": "overview.png",
+   "bytes": 1025768,
+   "sha256": "ca8f782d6730a414eea189774046ae285bcb94512c294a76479b11b5134c8e84",
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "overview_1600.jpg",
+   "bytes": 155422,
+   "sha256": "f7d1b2fa7a7531aeaf4b55a9cd995de83b64a7646c1b0c605181873d986adae5",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ ],
+ "ok": true,
+ "on_screen": [],
+ "camera": {
+  "pos": [
+   1.9,
+   -1.55,
+   1.3
+  ],
+  "target": [
+   0.12,
+   0.0,
+   0.25
+  ],
+  "fovy": 33.0,
+  "fstop": 8.0
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "samples": 32,
+ "blender_script": "t040_overview_scene.py",
+ "wall_s": 34.4
+}

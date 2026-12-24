@@ -1,0 +1,12 @@
+# T042, ALT Coordinator, .worktrees/coord on coord/T042 (from main 93a9752)
+git switch -c coord/T042 main
+R=.worktrees/coord/benchmark/runs/20261214-1902-T042; mkdir -p "$R"
+{ git rev-parse HEAD; .venv/bin/python -c "import mujoco, numpy; print('mujoco', mujoco.__version__, 'numpy', numpy.__version__)"; /Applications/Blender.app/Contents/MacOS/Blender --version 2>/dev/null | head -1; sw_vers; } > "$R/env.txt" 2>&1
+date > "$R/start_end.txt"
+# 1. Bottles, replayed on T039d's commit 17d5a56 with the current render tools
+M=$PWD; C=/tmp/mas_pi_T040_code_17d5a56; rm -rf "$C"; mkdir -p "$C" && git archive 17d5a56 | tar -x -C "$C" && cp tools/t040_*.py "$C/tools/"
+(cd "$C" && "$M/.venv/bin/python" tools/t040_render.py "$R/bottles" --runs bottle100=$M/benchmark/runs/20261211-1345-T039d/clean_bottle100,bottle250=$M/benchmark/runs/20261211-1345-T039d/clean_bottle250 --clips bottles_job) 2>&1 | tee "$R/render_bottles_log.txt"
+date >> "$R/start_end.txt"
+# 2. Cryovials, on main (only if the bottle replays matched)
+.venv/bin/python tools/t040_render.py "$R/cryo2" --runs cryo2=benchmark/runs/20261214-1432-T039f/clean_cryo2 --clips cryo2_job 2>&1 | tee "$R/render_cryo_log.txt"
+date >> "$R/start_end.txt"

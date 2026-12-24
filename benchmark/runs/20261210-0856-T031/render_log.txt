@@ -1,0 +1,8 @@
+[v2_missing]
+  replay V2 missing 1: matched, setup matched (5.9 s) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 missing 1: matched, setup matched (cached) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+[ok] v2_missing: 11.0 s of video (329 frames), 1.79 MB, wall 753.5 s
+
+1/1 clips rendered, 1 usable, total 1.79 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

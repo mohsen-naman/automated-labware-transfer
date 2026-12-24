@@ -1,0 +1,6311 @@
+{
+  "setup": {
+    "ok": true,
+    "value": {
+      "camera": {
+        "name": "rack_rgbd",
+        "pos": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fovy_deg": 50.0,
+        "size": [
+          1280,
+          720
+        ]
+      },
+      "vision": {
+        "occupied_above_m": 0.02,
+        "occluded_above_cap_m": 0.03,
+        "cap_band_m": 0.006,
+        "min_pixels": 12
+      },
+      "fusion": {
+        "cap_diam_tol_mm": 4.0,
+        "seated_top_tol_m": 0.003,
+        "seated_offset_mm": 3.0
+      },
+      "gates": {
+        "gap_low_mm": -2.5,
+        "gap_high_mm": 2.0,
+        "effort_nm": 20.0,
+        "effort_ms": 10
+      },
+      "guard_allow": {
+        "pre_pick": [
+          "present",
+          "unclear"
+        ],
+        "grasp": [
+          "retained"
+        ],
+        "pre_place": [
+          "retained_destination_free",
+          "retained_destination_unclear"
+        ],
+        "release": [
+          "released_ok"
+        ]
+      },
+      "expected": {
+        "missing": "pre_pick",
+        "slip": "hold",
+        "blocked": "pre_place"
+      },
+      "clean_limit": null
+    },
+    "seconds": 0.3
+  },
+  "gripper_calibration": {
+    "ok": true,
+    "value": [
+      {
+        "ctrl": 0,
+        "inner_gap_mm": 85.14
+      },
+      {
+        "ctrl": 25,
+        "inner_gap_mm": 77.82
+      },
+      {
+        "ctrl": 50,
+        "inner_gap_mm": 70.11
+      },
+      {
+        "ctrl": 75,
+        "inner_gap_mm": 62.03
+      },
+      {
+        "ctrl": 100,
+        "inner_gap_mm": 53.64
+      },
+      {
+        "ctrl": 125,
+        "inner_gap_mm": 44.98
+      },
+      {
+        "ctrl": 150,
+        "inner_gap_mm": 36.11
+      },
+      {
+        "ctrl": 175,
+        "inner_gap_mm": 27.06
+      },
+      {
+        "ctrl": 200,
+        "inner_gap_mm": 17.89
+      },
+      {
+        "ctrl": 225,
+        "inner_gap_mm": 8.66
+      },
+      {
+        "ctrl": 250,
+        "inner_gap_mm": 0.5
+      }
+    ],
+    "seconds": 1.77
+  },
+  "open_grip": {
+    "ok": true,
+    "value": {
+      "15ml": {
+        "ctrl": 175.2,
+        "joint_q": [
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528,
+          0.5502,
+          0.0001,
+          0.5497,
+          -0.528
+        ]
+      },
+      "50ml": {
+        "ctrl": 139.0,
+        "joint_q": [
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194,
+          0.4374,
+          0.0001,
+          0.4367,
+          -0.4194
+        ]
+      }
+    },
+    "seconds": 0.96
+  },
+  "clean": {
+    "ok": true,
+    "value": {
+      "attempted": 36,
+      "succeeded": 36,
+      "false_stops": 0,
+      "monitor_trips": 0,
+      "cycle_s": {
+        "mean": 12.472,
+        "min": 10.655,
+        "max": 16.001
+      },
+      "pre_pick_cap_diam_mm": {
+        "15ml": [
+          21.9,
+          22.5
+        ],
+        "50ml": [
+          34.8,
+          35.4
+        ]
+      },
+      "pre_pick_status": {
+        "occupied": 36,
+        "empty": 0,
+        "unknown": 0
+      },
+      "pre_place_status": {
+        "occupied": 0,
+        "empty": 36,
+        "unknown": 0
+      },
+      "home": {
+        "pending_after_final": 0
+      },
+      "audit_slots": 36,
+      "audit_states": {
+        "seated": 36,
+        "not_seated": 0,
+        "not_placed": 0,
+        "unclear": 0
+      },
+      "audit_agree_with_truth": 36,
+      "audit": [
+        {
+          "slot": "r15_dst 0 0",
+          "tube": "tube_r15_src_0_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.3 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 0 1",
+          "tube": "tube_r15_src_0_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 0 2",
+          "tube": "tube_r15_src_0_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 0 3",
+          "tube": "tube_r15_src_0_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 0 4",
+          "tube": "tube_r15_src_0_4",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 0 5",
+          "tube": "tube_r15_src_0_5",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 0",
+          "tube": "tube_r15_src_1_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 1",
+          "tube": "tube_r15_src_1_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 2",
+          "tube": "tube_r15_src_1_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 3",
+          "tube": "tube_r15_src_1_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 4",
+          "tube": "tube_r15_src_1_4",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 1 5",
+          "tube": "tube_r15_src_1_5",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 0",
+          "tube": "tube_r15_src_2_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 1",
+          "tube": "tube_r15_src_2_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 2",
+          "tube": "tube_r15_src_2_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 3",
+          "tube": "tube_r15_src_2_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 4",
+          "tube": "tube_r15_src_2_4",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 2 5",
+          "tube": "tube_r15_src_2_5",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 0",
+          "tube": "tube_r15_src_3_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 1",
+          "tube": "tube_r15_src_3_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.6 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 2",
+          "tube": "tube_r15_src_3_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.5 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 3",
+          "tube": "tube_r15_src_3_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.5 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 4",
+          "tube": "tube_r15_src_3_4",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r15_dst 3 5",
+          "tube": "tube_r15_src_3_5",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.9 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 0 0",
+          "tube": "tube_r50_src_0_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 1.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 0 1",
+          "tube": "tube_r50_src_0_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 1.9 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 0 2",
+          "tube": "tube_r50_src_0_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 0 3",
+          "tube": "tube_r50_src_0_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 0.8 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 1 0",
+          "tube": "tube_r50_src_1_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 1.7 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 1 1",
+          "tube": "tube_r50_src_1_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 2.1 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 1 2",
+          "tube": "tube_r50_src_1_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 2.0 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 1 3",
+          "tube": "tube_r50_src_1_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 2.3 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 2 0",
+          "tube": "tube_r50_src_2_0",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 1.9 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 2 1",
+          "tube": "tube_r50_src_2_1",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 1.9 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 2 2",
+          "tube": "tube_r50_src_2_2",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 2.1 mm"
+          ],
+          "at": "pre_place"
+        },
+        {
+          "slot": "r50_dst 2 3",
+          "tube": "tube_r50_src_2_3",
+          "camera": "seated",
+          "truth_seated": true,
+          "agree": true,
+          "reasons": [
+            "cap top -0.6 mm, centre offset 2.2 mm"
+          ],
+          "at": "final"
+        }
+      ],
+      "captures": 73,
+      "memory_records": 180,
+      "memory_chain_ok": true,
+      "transfers": [
+        {
+          "tube": "tube_r15_src_0_0",
+          "to": "r15_dst [0, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 241,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.64,
+                  0.79
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.3 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.64,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4664,
+            -0.0905,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 13.032,
+          "timing": {
+            "transit": {
+              "s": 3.28,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.026,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.075,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.78
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.072,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 5.55
+        },
+        {
+          "tube": "tube_r15_src_0_1",
+          "to": "r15_dst [0, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.61,
+                  0.67
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.3 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.35,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.35 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 251,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.63,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4663,
+            -0.0546,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.866,
+          "timing": {
+            "transit": {
+              "s": 1.049,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.616,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.79
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.071,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 4.69
+        },
+        {
+          "tube": "tube_r15_src_0_2",
+          "to": "r15_dst [0, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.2,
+                "offset_mm": [
+                  -0.68,
+                  0.77
+                ],
+                "high_pixels": 129
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.2 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.59,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4664,
+            -0.0185,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.952,
+          "timing": {
+            "transit": {
+              "s": 1.083,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.034,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.622,
+              "wait_s": 0.765
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.097,
+              "wait_s": 0.36
+            },
+            "place_transit": {
+              "s": 1.16,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.038,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.795
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.07,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 4.74
+        },
+        {
+          "tube": "tube_r15_src_0_3",
+          "to": "r15_dst [0, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.1,
+                "offset_mm": [
+                  -0.66,
+                  0.57
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.1 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.76,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.76 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.79,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4663,
+            0.0173,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.013,
+          "timing": {
+            "transit": {
+              "s": 1.125,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.029,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.62,
+              "wait_s": 0.77
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.37
+            },
+            "place_transit": {
+              "s": 1.209,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.587,
+              "wait_s": 0.785
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.07,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 4.77
+        },
+        {
+          "tube": "tube_r15_src_0_4",
+          "to": "r15_dst [0, 4]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.53,
+                  0.58
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.3 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.22,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.22 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 251,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.7,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4664,
+            0.0535,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.098,
+          "timing": {
+            "transit": {
+              "s": 1.16,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.6
+            },
+            "descend": {
+              "s": 1.623,
+              "wait_s": 0.78
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.089,
+              "wait_s": 0.375
+            },
+            "place_transit": {
+              "s": 1.246,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.79
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.071,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 4.78
+        },
+        {
+          "tube": "tube_r15_src_0_5",
+          "to": "r15_dst [0, 5]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.1,
+                "offset_mm": [
+                  -0.64,
+                  0.38
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.1 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.72,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.4664,
+            0.0894,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.174,
+          "timing": {
+            "transit": {
+              "s": 1.198,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.034,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.785
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.082,
+              "wait_s": 0.38
+            },
+            "place_transit": {
+              "s": 1.28,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.599,
+              "wait_s": 0.795
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.072,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 4.8
+        },
+        {
+          "tube": "tube_r15_src_1_0",
+          "to": "r15_dst [1, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.5,
+                "offset_mm": [
+                  -0.61,
+                  0.68
+                ],
+                "high_pixels": 132
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.5 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5024,
+            -0.0905,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.127,
+          "timing": {
+            "transit": {
+              "s": 1.41,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.049,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.595
+            },
+            "lower": {
+              "s": 1.583,
+              "wait_s": 0.77
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.076,
+              "wait_s": 0.365
+            }
+          },
+          "success": true,
+          "wall_s": 4.83
+        },
+        {
+          "tube": "tube_r15_src_1_1",
+          "to": "r15_dst [1, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.56,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.34,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.34 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.61,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5022,
+            -0.0546,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.804,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.097,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.78
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.078,
+              "wait_s": 0.37
+            }
+          },
+          "success": true,
+          "wall_s": 4.89
+        },
+        {
+          "tube": "tube_r15_src_1_2",
+          "to": "r15_dst [1, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.68,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.57,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.5023,
+            -0.0185,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.881,
+          "timing": {
+            "transit": {
+              "s": 1.057,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.037,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.785
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.077,
+              "wait_s": 0.37
+            }
+          },
+          "success": true,
+          "wall_s": 8.74
+        },
+        {
+          "tube": "tube_r15_src_1_3",
+          "to": "r15_dst [1, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.2,
+                "offset_mm": [
+                  -0.73,
+                  0.63
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.2 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.76,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.5023,
+            0.0173,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.942,
+          "timing": {
+            "transit": {
+              "s": 1.083,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.036,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.622,
+              "wait_s": 0.765
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.36
+            },
+            "place_transit": {
+              "s": 1.16,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.595
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.775
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.077,
+              "wait_s": 0.37
+            }
+          },
+          "success": true,
+          "wall_s": 5.18
+        },
+        {
+          "tube": "tube_r15_src_1_4",
+          "to": "r15_dst [1, 4]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 250,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.2,
+                "offset_mm": [
+                  -0.59,
+                  0.54
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.2 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.35,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.35 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.66,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5024,
+            0.0535,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.01,
+          "timing": {
+            "transit": {
+              "s": 1.111,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.77
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.094,
+              "wait_s": 0.37
+            },
+            "place_transit": {
+              "s": 1.198,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.591,
+              "wait_s": 0.78
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.078,
+              "wait_s": 0.37
+            }
+          },
+          "success": true,
+          "wall_s": 4.73
+        },
+        {
+          "tube": "tube_r15_src_1_5",
+          "to": "r15_dst [1, 5]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 249,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.2,
+                "offset_mm": [
+                  -0.6,
+                  0.37
+                ],
+                "high_pixels": 128
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.2 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.66,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5024,
+            0.0895,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.061,
+          "timing": {
+            "transit": {
+              "s": 1.145,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.033,
+              "wait_s": 0.6
+            },
+            "descend": {
+              "s": 1.621,
+              "wait_s": 0.775
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.37
+            },
+            "place_transit": {
+              "s": 1.214,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.037,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.597,
+              "wait_s": 0.785
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.076,
+              "wait_s": 0.365
+            }
+          },
+          "success": true,
+          "wall_s": 5.73
+        },
+        {
+          "tube": "tube_r15_src_2_0",
+          "to": "r15_dst [2, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.5,
+                "offset_mm": [
+                  -0.62,
+                  0.71
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.5 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.6,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5384,
+            -0.0905,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 11.044,
+          "timing": {
+            "transit": {
+              "s": 1.361,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.021,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.602,
+              "wait_s": 0.74
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.084,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.025,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.765
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.87
+        },
+        {
+          "tube": "tube_r15_src_2_1",
+          "to": "r15_dst [2, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.65,
+                  0.81
+                ],
+                "high_pixels": 132
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.22,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.22 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.56,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5383,
+            -0.0544,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.73,
+          "timing": {
+            "transit": {
+              "s": 0.996,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.062,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.595
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.77
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.72
+        },
+        {
+          "tube": "tube_r15_src_2_2",
+          "to": "r15_dst [2, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 250,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.76,
+                  0.63
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 243,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.54,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5383,
+            -0.0184,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.805,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.097,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.595
+            },
+            "lower": {
+              "s": 1.594,
+              "wait_s": 0.775
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.08,
+              "wait_s": 0.36
+            }
+          },
+          "success": true,
+          "wall_s": 4.73
+        },
+        {
+          "tube": "tube_r15_src_2_3",
+          "to": "r15_dst [2, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 252,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.1,
+                "offset_mm": [
+                  -0.8,
+                  0.62
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.1 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.76,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.76 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 243,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.74,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5382,
+            0.0173,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.857,
+          "timing": {
+            "transit": {
+              "s": 1.049,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.584,
+              "wait_s": 0.765
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.08,
+              "wait_s": 0.36
+            }
+          },
+          "success": true,
+          "wall_s": 5.06
+        },
+        {
+          "tube": "tube_r15_src_2_4",
+          "to": "r15_dst [2, 4]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 250,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 21.9,
+                "offset_mm": [
+                  -0.65,
+                  0.81
+                ],
+                "high_pixels": 129
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 21.9 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.22,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.22 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5384,
+            0.0535,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.906,
+          "timing": {
+            "transit": {
+              "s": 1.075,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.029,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.619,
+              "wait_s": 0.76
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.145,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.77
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.81
+        },
+        {
+          "tube": "tube_r15_src_2_5",
+          "to": "r15_dst [2, 5]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 251,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.0,
+                "offset_mm": [
+                  -0.71,
+                  0.59
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.0 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.61,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5384,
+            0.0895,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.964,
+          "timing": {
+            "transit": {
+              "s": 1.097,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.032,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.618,
+              "wait_s": 0.765
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.365
+            },
+            "place_transit": {
+              "s": 1.165,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.035,
+              "wait_s": 0.595
+            },
+            "lower": {
+              "s": 1.594,
+              "wait_s": 0.775
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.79
+        },
+        {
+          "tube": "tube_r15_src_3_0",
+          "to": "r15_dst [3, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 248,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.5,
+                "offset_mm": [
+                  -0.92,
+                  0.72
+                ],
+                "high_pixels": 133
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.5 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.58,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5744,
+            -0.0904,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.958,
+          "timing": {
+            "transit": {
+              "s": 1.33,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.017,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.597,
+              "wait_s": 0.74
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.067,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.008,
+              "wait_s": 0.42
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.585
+            },
+            "lower": {
+              "s": 1.576,
+              "wait_s": 0.755
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.73
+        },
+        {
+          "tube": "tube_r15_src_3_1",
+          "to": "r15_dst [3, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.97,
+                  0.83
+                ],
+                "high_pixels": 128
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.33,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.33 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.54,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5743,
+            -0.0544,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.655,
+          "timing": {
+            "transit": {
+              "s": 0.97,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.02,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.602,
+              "wait_s": 0.74
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.083,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.036,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.036,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.65
+        },
+        {
+          "tube": "tube_r15_src_3_2",
+          "to": "r15_dst [3, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 250,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.2,
+                "offset_mm": [
+                  -0.81,
+                  0.54
+                ],
+                "high_pixels": 129
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.2 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.52,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5743,
+            -0.0184,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.719,
+          "timing": {
+            "transit": {
+              "s": 0.996,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.024,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.606,
+              "wait_s": 0.745
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.086,
+              "wait_s": 0.35
+            },
+            "place_transit": {
+              "s": 1.062,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.032,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.765
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.81
+        },
+        {
+          "tube": "tube_r15_src_3_3",
+          "to": "r15_dst [3, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 254,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.0,
+                "offset_mm": [
+                  -0.8,
+                  0.65
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.0 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 19.86,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 19.86 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.72,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.5742,
+            0.0173,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.759,
+          "timing": {
+            "transit": {
+              "s": 1.02,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.026,
+              "wait_s": 0.585
+            },
+            "descend": {
+              "s": 1.611,
+              "wait_s": 0.75
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.091,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.083,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.025,
+              "wait_s": 0.585
+            },
+            "lower": {
+              "s": 1.576,
+              "wait_s": 0.755
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 5.04
+        },
+        {
+          "tube": "tube_r15_src_3_4",
+          "to": "r15_dst [3, 4]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 253,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.1,
+                "offset_mm": [
+                  -0.96,
+                  0.74
+                ],
+                "high_pixels": 128
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.1 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.22,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.22 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 248,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.62,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5742,
+            0.0534,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.822,
+          "timing": {
+            "transit": {
+              "s": 1.036,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.111,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.03,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.84
+        },
+        {
+          "tube": "tube_r15_src_3_5",
+          "to": "r15_dst [3, 5]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.94,
+                  0.69
+                ],
+                "high_pixels": 128
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.3 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 250,
+                "status": "empty",
+                "max_z": 0.065
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.58,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.5743,
+            0.0895,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 10.863,
+          "timing": {
+            "transit": {
+              "s": 1.057,
+              "wait_s": 0.42
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.616,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 1.125,
+              "wait_s": 0.425
+            },
+            "place_approach": {
+              "s": 1.029,
+              "wait_s": 0.59
+            },
+            "lower": {
+              "s": 1.586,
+              "wait_s": 0.765
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.075,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 4.75
+        },
+        {
+          "tube": "tube_r50_src_0_0",
+          "to": "r50_dst [0, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 490,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.3,
+                "offset_mm": [
+                  0.0,
+                  0.96
+                ],
+                "high_pixels": 316
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.3 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.07,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.07 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 492,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.24,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.0008,
+            0.4241,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 14.412,
+          "timing": {
+            "transit": {
+              "s": 2.18,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.6
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 3.53,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.043,
+              "wait_s": 0.62
+            },
+            "lower": {
+              "s": 1.589,
+              "wait_s": 0.8
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.091,
+              "wait_s": 0.39
+            }
+          },
+          "success": true,
+          "wall_s": 6.54
+        },
+        {
+          "tube": "tube_r50_src_0_1",
+          "to": "r50_dst [0, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 486,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.2,
+                "offset_mm": [
+                  0.0,
+                  0.98
+                ],
+                "high_pixels": 312
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.2 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.62,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.62 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 490,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.36,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.0008,
+            0.4739,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.866,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.043,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.775
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.112,
+              "wait_s": 0.36
+            },
+            "place_transit": {
+              "s": 3.58,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.045,
+              "wait_s": 0.615
+            },
+            "lower": {
+              "s": 1.61,
+              "wait_s": 0.805
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.102,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 7.24
+        },
+        {
+          "tube": "tube_r50_src_0_2",
+          "to": "r50_dst [0, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 490,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.0,
+                "offset_mm": [
+                  0.0,
+                  0.76
+                ],
+                "high_pixels": 314
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.0 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.76,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.76 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 486,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 0.92,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            -0.0008,
+            0.5254,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 16.001,
+          "timing": {
+            "transit": {
+              "s": 3.585,
+              "wait_s": 0.435
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.615
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.79
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.103,
+              "wait_s": 0.375
+            },
+            "place_transit": {
+              "s": 3.63,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.054,
+              "wait_s": 0.615
+            },
+            "lower": {
+              "s": 1.627,
+              "wait_s": 0.81
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.112,
+              "wait_s": 0.36
+            }
+          },
+          "success": true,
+          "wall_s": 7.11
+        },
+        {
+          "tube": "tube_r50_src_0_3",
+          "to": "r50_dst [0, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 492,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.8,
+                "offset_mm": [
+                  0.0,
+                  0.85
+                ],
+                "high_pixels": 310
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.8 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.07,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.07 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 490,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.13,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            -0.0008,
+            0.5757,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.77,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.62
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.805
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.395
+            },
+            "place_transit": {
+              "s": 3.53,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.04,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.581,
+              "wait_s": 0.76
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 6.72
+        },
+        {
+          "tube": "tube_r50_src_1_0",
+          "to": "r50_dst [1, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.3,
+                "offset_mm": [
+                  -0.11,
+                  0.96
+                ],
+                "high_pixels": 313
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.3 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.62,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.62 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 491,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.24,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.0507,
+            0.424,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.591,
+          "timing": {
+            "transit": {
+              "s": 3.53,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.6
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 3.33,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.049,
+              "wait_s": 0.625
+            },
+            "lower": {
+              "s": 1.61,
+              "wait_s": 0.82
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.093,
+              "wait_s": 0.39
+            }
+          },
+          "success": true,
+          "wall_s": 7.06
+        },
+        {
+          "tube": "tube_r50_src_1_1",
+          "to": "r50_dst [1, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.1,
+                "offset_mm": [
+                  -0.14,
+                  0.93
+                ],
+                "high_pixels": 313
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.1 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.74,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 491,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.39,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.0508,
+            0.4738,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.495,
+          "timing": {
+            "transit": {
+              "s": 3.33,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.044,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.775
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.112,
+              "wait_s": 0.36
+            },
+            "place_transit": {
+              "s": 3.38,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.051,
+              "wait_s": 0.62
+            },
+            "lower": {
+              "s": 1.63,
+              "wait_s": 0.825
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.103,
+              "wait_s": 0.375
+            }
+          },
+          "success": true,
+          "wall_s": 6.77
+        },
+        {
+          "tube": "tube_r50_src_1_2",
+          "to": "r50_dst [1, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 491,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.9,
+                "offset_mm": [
+                  -0.03,
+                  0.86
+                ],
+                "high_pixels": 312
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.9 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.07,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.07 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 489,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.44,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.051,
+            0.5239,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.532,
+          "timing": {
+            "transit": {
+              "s": 3.38,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.04,
+              "wait_s": 0.61
+            },
+            "descend": {
+              "s": 1.589,
+              "wait_s": 0.785
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.104,
+              "wait_s": 0.375
+            },
+            "place_transit": {
+              "s": 3.43,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.042,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.588,
+              "wait_s": 0.77
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 6.74
+        },
+        {
+          "tube": "tube_r50_src_1_3",
+          "to": "r50_dst [1, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 491,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.9,
+                "offset_mm": [
+                  -0.03,
+                  0.75
+                ],
+                "high_pixels": 309
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.9 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.62,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.62 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 489,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.55,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.051,
+            0.5738,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.638,
+          "timing": {
+            "transit": {
+              "s": 3.435,
+              "wait_s": 0.435
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.62
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.805
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.39
+            },
+            "place_transit": {
+              "s": 3.48,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.041,
+              "wait_s": 0.6
+            },
+            "lower": {
+              "s": 1.596,
+              "wait_s": 0.775
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 6.95
+        },
+        {
+          "tube": "tube_r50_src_2_0",
+          "to": "r50_dst [2, 0]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 488,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.4,
+                "offset_mm": [
+                  -0.17,
+                  0.92
+                ],
+                "high_pixels": 315
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.4 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.74,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 494,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.26,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            0.1007,
+            0.4239,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.204,
+          "timing": {
+            "transit": {
+              "s": 3.33,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.035,
+              "wait_s": 0.595
+            },
+            "descend": {
+              "s": 1.58,
+              "wait_s": 0.76
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.107,
+              "wait_s": 0.355
+            },
+            "place_transit": {
+              "s": 3.13,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.051,
+              "wait_s": 0.625
+            },
+            "lower": {
+              "s": 1.628,
+              "wait_s": 0.835
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.091,
+              "wait_s": 0.385
+            }
+          },
+          "success": true,
+          "wall_s": 6.89
+        },
+        {
+          "tube": "tube_r50_src_2_1",
+          "to": "r50_dst [2, 1]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 492,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.9,
+                "offset_mm": [
+                  -0.23,
+                  1.02
+                ],
+                "high_pixels": 310
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.9 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.07,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.07 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 492,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.34,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.1009,
+            0.474,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.037,
+          "timing": {
+            "transit": {
+              "s": 3.13,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.588,
+              "wait_s": 0.77
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.113,
+              "wait_s": 0.36
+            },
+            "place_transit": {
+              "s": 3.18,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.042,
+              "wait_s": 0.61
+            },
+            "lower": {
+              "s": 1.587,
+              "wait_s": 0.78
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.1,
+              "wait_s": 0.37
+            }
+          },
+          "success": true,
+          "wall_s": 6.52
+        },
+        {
+          "tube": "tube_r50_src_2_2",
+          "to": "r50_dst [2, 2]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 492,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.8,
+                "offset_mm": [
+                  -0.21,
+                  0.85
+                ],
+                "high_pixels": 310
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.8 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.62,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.62 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 492,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.44,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.1009,
+            0.5239,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.162,
+          "timing": {
+            "transit": {
+              "s": 3.18,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.042,
+              "wait_s": 0.61
+            },
+            "descend": {
+              "s": 1.592,
+              "wait_s": 0.785
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.106,
+              "wait_s": 0.375
+            },
+            "place_transit": {
+              "s": 3.23,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.049,
+              "wait_s": 0.61
+            },
+            "lower": {
+              "s": 1.604,
+              "wait_s": 0.785
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.107,
+              "wait_s": 0.355
+            }
+          },
+          "success": true,
+          "wall_s": 6.71
+        },
+        {
+          "tube": "tube_r50_src_2_3",
+          "to": "r50_dst [2, 3]",
+          "fault": null,
+          "outcome": "placed",
+          "first_stop": null,
+          "stops": [],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 494,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.8,
+                "offset_mm": [
+                  -0.21,
+                  0.74
+                ],
+                "high_pixels": 310
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 34.8 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.74,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 488,
+                "status": "empty",
+                "max_z": 0.055
+              },
+              "fused": {
+                "state": "retained_destination_free",
+                "reasons": [
+                  "destination slot empty"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "continue",
+                "state": "retained_destination_free"
+              }
+            },
+            "release": {
+              "fused": {
+                "state": "released_ok",
+                "reasons": []
+              },
+              "guard": {
+                "checkpoint": "release",
+                "decision": "continue",
+                "state": "released_ok"
+              }
+            }
+          },
+          "seated": true,
+          "seat_xy_err_mm": 1.55,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.1009,
+            0.5737,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 15.258,
+          "timing": {
+            "transit": {
+              "s": 3.23,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.045,
+              "wait_s": 0.62
+            },
+            "descend": {
+              "s": 1.591,
+              "wait_s": 0.8
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.096,
+              "wait_s": 0.39
+            },
+            "place_transit": {
+              "s": 3.28,
+              "wait_s": 0.43
+            },
+            "place_approach": {
+              "s": 1.046,
+              "wait_s": 0.605
+            },
+            "lower": {
+              "s": 1.616,
+              "wait_s": 0.795
+            },
+            "open": {
+              "s": 0.452
+            },
+            "retract": {
+              "s": 1.102,
+              "wait_s": 0.35
+            }
+          },
+          "success": true,
+          "wall_s": 6.6
+        }
+      ]
+    },
+    "seconds": 204.6
+  },
+  "faults": {
+    "ok": true,
+    "value": {
+      "detected_at_expected_checkpoint": 6,
+      "cases": [
+        {
+          "tube": "tube_r15_src_1_2",
+          "to": "r15_dst [1, 2]",
+          "fault": "missing",
+          "outcome": "skipped before moving",
+          "first_stop": "pre_pick",
+          "stops": [
+            {
+              "checkpoint": "pre_pick",
+              "decision": "skip",
+              "state": "source_empty"
+            }
+          ],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "empty",
+                "max_z": 0.0673
+              },
+              "fused": {
+                "state": "source_empty",
+                "reasons": [
+                  "no surface above the rack grid in the source slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "skip",
+                "state": "source_empty"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 1400.12,
+          "seat_z_err_mm": -4.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            -0.7,
+            0.7,
+            -0.0001
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 0.2,
+          "timing": {},
+          "success": false,
+          "expected_checkpoint": "pre_pick",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r15_src_1_2",
+              "image": {
+                "pixels": 247,
+                "status": "empty",
+                "max_z": 0.0673
+              },
+              "fused": {
+                "state": "source_empty",
+                "reasons": [
+                  "no surface above the rack grid in the source slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "skip",
+                "state": "source_empty"
+              },
+              "t": 0.5,
+              "hash": "20481082082df145ea192b0950f00d339dfe314b786488f5f432a54ec3450cb5"
+            }
+          ],
+          "memory_chain_ok": true
+        },
+        {
+          "tube": "tube_r50_src_1_1",
+          "to": "r50_dst [1, 1]",
+          "fault": "missing",
+          "outcome": "skipped before moving",
+          "first_stop": "pre_pick",
+          "stops": [
+            {
+              "checkpoint": "pre_pick",
+              "decision": "skip",
+              "state": "wrong_tube"
+            }
+          ],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.0857,
+                "cap_diam_mm": 7.0,
+                "offset_mm": [
+                  0.11,
+                  -35.47
+                ],
+                "high_pixels": 15
+              },
+              "fused": {
+                "state": "wrong_tube",
+                "reasons": [
+                  "cap 7.0 mm, expected 34.0 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "skip",
+                "state": "wrong_tube"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 783.02,
+          "seat_z_err_mm": -4.59,
+          "tilt_deg": 0.0,
+          "tube_final_pos_m": [
+            -0.7,
+            0.7,
+            -0.0001
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 0.2,
+          "timing": {},
+          "success": false,
+          "expected_checkpoint": "pre_pick",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r50_src_1_1",
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.0857,
+                "cap_diam_mm": 7.0,
+                "offset_mm": [
+                  0.11,
+                  -35.47
+                ],
+                "high_pixels": 15
+              },
+              "fused": {
+                "state": "wrong_tube",
+                "reasons": [
+                  "cap 7.0 mm, expected 34.0 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "skip",
+                "state": "wrong_tube"
+              },
+              "t": 0.5,
+              "hash": "e7e6ee06e3c8fb1a4cf8a88c6806772969129f7c793953478ad14d06379a67b6"
+            }
+          ],
+          "memory_chain_ok": true
+        },
+        {
+          "tube": "tube_r15_src_1_2",
+          "to": "r15_dst [1, 2]",
+          "fault": "slip",
+          "outcome": "halted: hold monitor",
+          "first_stop": "hold",
+          "stops": [
+            {
+              "checkpoint": "hold",
+              "decision": "halt",
+              "state": "monitor trip"
+            }
+          ],
+          "monitor_trips": [
+            [
+              "hold",
+              "lift"
+            ]
+          ],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.68,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 374.36,
+          "seat_z_err_mm": 205.49,
+          "tilt_deg": 0.11,
+          "tube_final_pos_m": [
+            0.4029,
+            -0.379,
+            0.21
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 7.981,
+          "timing": {
+            "transit": {
+              "s": 3.38,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "retract": {
+              "s": 1.074,
+              "wait_s": 0.355
+            }
+          },
+          "success": false,
+          "expected_checkpoint": "hold",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r15_src_1_2",
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.68,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              },
+              "t": 0.5,
+              "hash": "0cd88667102e6ed821137328b727ea3356cd4659dc341fb86788b31dd22f9c4d"
+            },
+            {
+              "checkpoint": "grasp",
+              "tube": "tube_r15_src_1_2",
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              },
+              "t": 7.126,
+              "hash": "35158a7684abf7dc549dca2921bd4ccd8b2882daa61f85b7fd637c7047099d33"
+            },
+            {
+              "checkpoint": "hold",
+              "tube": "tube_r15_src_1_2",
+              "trip": [
+                [
+                  "hold",
+                  "lift"
+                ]
+              ],
+              "t": 7.207,
+              "hash": "7105e94ae0f0968cf9fdf8526ee20d7ce99696cbb9b14585b7d9826bade2c45d"
+            }
+          ],
+          "memory_chain_ok": true
+        },
+        {
+          "tube": "tube_r50_src_1_1",
+          "to": "r50_dst [1, 1]",
+          "fault": "slip",
+          "outcome": "halted: hold monitor",
+          "first_stop": "hold",
+          "stops": [
+            {
+              "checkpoint": "hold",
+              "decision": "halt",
+              "state": "monitor trip"
+            }
+          ],
+          "monitor_trips": [
+            [
+              "hold",
+              "lift"
+            ]
+          ],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.1,
+                "offset_mm": [
+                  -0.14,
+                  0.93
+                ],
+                "high_pixels": 328
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.1 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.74,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 1000.1,
+          "seat_z_err_mm": -0.59,
+          "tilt_deg": 0.01,
+          "tube_final_pos_m": [
+            0.0499,
+            -0.5251,
+            0.0039
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 8.112,
+          "timing": {
+            "transit": {
+              "s": 3.425,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.043,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.775
+            },
+            "close": {
+              "s": 0.6
+            },
+            "retract": {
+              "s": 1.01,
+              "wait_s": 0.355
+            }
+          },
+          "success": false,
+          "expected_checkpoint": "hold",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r50_src_1_1",
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.1,
+                "offset_mm": [
+                  -0.14,
+                  0.93
+                ],
+                "high_pixels": 328
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.1 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              },
+              "t": 0.5,
+              "hash": "b3b8a0e20f17ab8448a33fd983ea63c4d5972f1343a37380a19b71988b2b9e6b"
+            },
+            {
+              "checkpoint": "grasp",
+              "tube": "tube_r50_src_1_1",
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              },
+              "t": 7.161,
+              "hash": "5006bdb497b9d0aa3073e3dd3eb749e6db55775a3f085b97625af36886d16689"
+            },
+            {
+              "checkpoint": "hold",
+              "tube": "tube_r50_src_1_1",
+              "trip": [
+                [
+                  "hold",
+                  "lift"
+                ]
+              ],
+              "t": 7.402,
+              "hash": "e12e5defc11fafdae5bea61444ec5d99149201f7d4431a5330dad07685717555"
+            }
+          ],
+          "memory_chain_ok": true
+        },
+        {
+          "tube": "tube_r15_src_1_2",
+          "to": "r15_dst [1, 2]",
+          "fault": "blocked",
+          "outcome": "halted: destination_blocked",
+          "first_stop": "pre_place",
+          "stops": [
+            {
+              "checkpoint": "pre_place",
+              "decision": "halt",
+              "state": "destination_blocked"
+            }
+          ],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.68,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 20.5,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.9,
+                  -0.08
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "destination_blocked",
+                "reasons": [
+                  "surface at z 0.1239 in the destination slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "halt",
+                "state": "destination_blocked"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 374.17,
+          "seat_z_err_mm": 178.62,
+          "tilt_deg": 0.04,
+          "tube_final_pos_m": [
+            0.4025,
+            -0.3787,
+            0.1831
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 7.952,
+          "timing": {
+            "transit": {
+              "s": 3.38,
+              "wait_s": 0.43
+            },
+            "approach": {
+              "s": 1.031,
+              "wait_s": 0.59
+            },
+            "descend": {
+              "s": 1.615,
+              "wait_s": 0.755
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.092,
+              "wait_s": 0.355
+            },
+            "retract": {
+              "s": 0.034,
+              "wait_s": 0.0
+            }
+          },
+          "success": false,
+          "blocker_move_mm": 0.59,
+          "blocker_tilt_deg": 0.0,
+          "expected_checkpoint": "pre_place",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r15_src_1_2",
+              "image": {
+                "pixels": 247,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.4,
+                "offset_mm": [
+                  -0.68,
+                  0.73
+                ],
+                "high_pixels": 131
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 22.4 mm at z 0.1239"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              },
+              "t": 0.5,
+              "hash": "0cd88667102e6ed821137328b727ea3356cd4659dc341fb86788b31dd22f9c4d"
+            },
+            {
+              "checkpoint": "grasp",
+              "tube": "tube_r15_src_1_2",
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 20.5 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              },
+              "t": 7.126,
+              "hash": "35158a7684abf7dc549dca2921bd4ccd8b2882daa61f85b7fd637c7047099d33"
+            },
+            {
+              "checkpoint": "pre_place",
+              "tube": "tube_r15_src_1_2",
+              "image": {
+                "pixels": 246,
+                "status": "occupied",
+                "cap_top_z": 0.1239,
+                "cap_diam_mm": 22.3,
+                "offset_mm": [
+                  -0.9,
+                  -0.08
+                ],
+                "high_pixels": 130
+              },
+              "fused": {
+                "state": "destination_blocked",
+                "reasons": [
+                  "surface at z 0.1239 in the destination slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "halt",
+                "state": "destination_blocked"
+              },
+              "t": 8.218,
+              "hash": "57d0d053e64bbaa1b75fa0619aa215b563fc388e3493b5cb50cbbd33e1c1c416"
+            }
+          ],
+          "memory_chain_ok": true
+        },
+        {
+          "tube": "tube_r50_src_1_1",
+          "to": "r50_dst [1, 1]",
+          "fault": "blocked",
+          "outcome": "halted: destination_blocked",
+          "first_stop": "pre_place",
+          "stops": [
+            {
+              "checkpoint": "pre_place",
+              "decision": "halt",
+              "state": "destination_blocked"
+            }
+          ],
+          "monitor_trips": [],
+          "evidence": {
+            "pre_pick": {
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.1,
+                "offset_mm": [
+                  -0.14,
+                  0.93
+                ],
+                "high_pixels": 328
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.1 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              }
+            },
+            "grasp": {
+              "gap_mm": 33.74,
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              }
+            },
+            "pre_place": {
+              "image": {
+                "pixels": 491,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.9,
+                "offset_mm": [
+                  -0.03,
+                  -0.86
+                ],
+                "high_pixels": 312
+              },
+              "fused": {
+                "state": "destination_blocked",
+                "reasons": [
+                  "surface at z 0.1189 in the destination slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "halt",
+                "state": "destination_blocked"
+              }
+            }
+          },
+          "seated": false,
+          "seat_xy_err_mm": 1000.62,
+          "seat_z_err_mm": 184.38,
+          "tilt_deg": 0.09,
+          "tube_final_pos_m": [
+            0.0499,
+            -0.5256,
+            0.1889
+          ],
+          "max_neighbour_move_mm": 0.0,
+          "worst_neighbour": null,
+          "robot_contact_steps": 0,
+          "robot_contact_steps_by_phase": {},
+          "cycle_s": 8.006,
+          "timing": {
+            "transit": {
+              "s": 3.425,
+              "wait_s": 0.425
+            },
+            "approach": {
+              "s": 1.043,
+              "wait_s": 0.605
+            },
+            "descend": {
+              "s": 1.593,
+              "wait_s": 0.775
+            },
+            "close": {
+              "s": 0.6
+            },
+            "lift": {
+              "s": 1.112,
+              "wait_s": 0.36
+            },
+            "retract": {
+              "s": 0.033,
+              "wait_s": 0.0
+            }
+          },
+          "success": false,
+          "blocker_move_mm": 0.59,
+          "blocker_tilt_deg": 0.0,
+          "expected_checkpoint": "pre_place",
+          "detected_at_expected_checkpoint": true,
+          "memory": [
+            {
+              "checkpoint": "pre_pick",
+              "tube": "tube_r50_src_1_1",
+              "image": {
+                "pixels": 489,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 35.1,
+                "offset_mm": [
+                  -0.14,
+                  0.93
+                ],
+                "high_pixels": 328
+              },
+              "fused": {
+                "state": "present",
+                "reasons": [
+                  "cap 35.1 mm at z 0.1189"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_pick",
+                "decision": "continue",
+                "state": "present"
+              },
+              "t": 0.5,
+              "hash": "b3b8a0e20f17ab8448a33fd983ea63c4d5972f1343a37380a19b71988b2b9e6b"
+            },
+            {
+              "checkpoint": "grasp",
+              "tube": "tube_r50_src_1_1",
+              "fused": {
+                "state": "retained",
+                "reasons": [
+                  "finger gap 33.74 mm"
+                ]
+              },
+              "guard": {
+                "checkpoint": "grasp",
+                "decision": "continue",
+                "state": "retained"
+              },
+              "t": 7.161,
+              "hash": "5006bdb497b9d0aa3073e3dd3eb749e6db55775a3f085b97625af36886d16689"
+            },
+            {
+              "checkpoint": "pre_place",
+              "tube": "tube_r50_src_1_1",
+              "image": {
+                "pixels": 491,
+                "status": "occupied",
+                "cap_top_z": 0.1189,
+                "cap_diam_mm": 34.9,
+                "offset_mm": [
+                  -0.03,
+                  -0.86
+                ],
+                "high_pixels": 312
+              },
+              "fused": {
+                "state": "destination_blocked",
+                "reasons": [
+                  "surface at z 0.1189 in the destination slot"
+                ]
+              },
+              "guard": {
+                "checkpoint": "pre_place",
+                "decision": "halt",
+                "state": "destination_blocked"
+              },
+              "t": 8.273,
+              "hash": "188323ec7e388d62741b97ce17d187bf1905872f1312e75601c5de9a896ea487"
+            }
+          ],
+          "memory_chain_ok": true
+        }
+      ]
+    },
+    "seconds": 15.18
+  }
+}

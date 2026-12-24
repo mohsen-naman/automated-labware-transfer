@@ -1,0 +1,9 @@
+[hero]
+  replay T016-15 clean 0: matched, setup matched (27.7 s) {'transfers': 10, 'completed': 10}
+  replay T016-50 clean 0: matched, setup matched (33.5 s) {'transfers': 10, 'completed': 10}
+  hero view: {'robot_closest_to_image_edge_px': 135.9, 'at_state': 27, 'robot_closest_to_camera_m': 1.951, 'racks_in_use': ['r15_dst', 'r15_src', 'r50_dst', 'r50_src'], 'racks_closest_to_image_edge_px': 137.3, 'states_with_a_rack_cut': 0, 'states_checked': 663, 'image': [1920, 1080]}
+[ok] hero: 69.3 s of video (2078 frames), 10.78 MB, wall 10674.1 s
+
+1/1 clips rendered, 1 usable, total 10.78 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

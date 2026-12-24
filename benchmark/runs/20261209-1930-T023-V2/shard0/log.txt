@@ -1,0 +1,116 @@
+[1/46] clean 0: 12/12 completed (178.9 s, total 3.0 min)
+[2/46] clean 6: 12/12 completed (184.7 s, total 6.1 min)
+[3/46] clean 12: 12/12 completed (169.7 s, total 8.9 min)
+[4/46] clean 18: 12/12 completed (161.9 s, total 11.6 min)
+[5/46] clean 24: 12/12 completed (166.5 s, total 14.4 min)
+[6/46] missing 1: completed (23.1 s, total 14.7 min)
+[7/46] slip_lift 2: completed (29.6 s, total 15.2 min)
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: divide by zero encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: overflow encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: invalid value encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: divide by zero encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: overflow encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: invalid value encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: divide by zero encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: overflow encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: invalid value encountered in matmul
+  s = v @ d
+[8/46] slip_carry 3: completed (57.0 s, total 16.2 min)
+[9/46] blocked 4: returned_reported (28.4 s, total 16.7 min)
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:282: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: divide by zero encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: overflow encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:307: RuntimeWarning: invalid value encountered in matmul
+  l2 = (pts - mean) @ np.column_stack([u, [-u[1], u[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: divide by zero encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: overflow encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:311: RuntimeWarning: invalid value encountered in matmul
+  loc = (pts - mean) @ np.column_stack([a, [-a[1], a[0]]])
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord-T023/supervisor/vision.py:325: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+[10/46] moved 5: completed (300.9 s, total 21.7 min)
+[11/46] missing 7: completed (19.6 s, total 22.0 min)
+[12/46] slip_lift 8: completed (32.7 s, total 22.6 min)
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: divide by zero encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: overflow encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:112: RuntimeWarning: invalid value encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: divide by zero encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: overflow encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:125: RuntimeWarning: invalid value encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: divide by zero encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: overflow encountered in matmul
+  s = v @ d
+.worktrees/coord-T023/supervisor/vision.py:145: RuntimeWarning: invalid value encountered in matmul
+  s = v @ d
+[13/46] slip_carry 9: completed (58.9 s, total 23.5 min)
+[14/46] blocked 10: returned_reported (28.7 s, total 24.0 min)
+[15/46] moved 11: completed (298.7 s, total 29.0 min)
+[16/46] missing 13: completed (19.5 s, total 29.3 min)
+[17/46] slip_lift 14: completed (32.0 s, total 29.8 min)
+[18/46] slip_carry 15: completed (66.7 s, total 31.0 min)
+[19/46] blocked 16: returned_reported (36.1 s, total 31.6 min)
+[20/46] moved 17: completed (180.8 s, total 34.6 min)
+[21/46] missing 19: completed (19.5 s, total 34.9 min)
+[22/46] slip_lift 20: completed (28.0 s, total 35.4 min)
+[23/46] slip_carry 21: completed (59.4 s, total 36.4 min)
+[24/46] blocked 22: returned_reported (33.8 s, total 36.9 min)
+[25/46] moved 23: completed (177.4 s, total 39.9 min)
+[26/46] missing 25: completed (22.1 s, total 40.2 min)
+[27/46] slip_lift 26: completed (34.6 s, total 40.8 min)
+[28/46] slip_carry 27: completed (60.7 s, total 41.8 min)
+[29/46] blocked 28: returned_reported (28.6 s, total 42.3 min)
+[30/46] moved 29: completed (164.8 s, total 45.1 min)
+[31/46] missing 31: completed (23.3 s, total 45.4 min)
+[32/46] slip_lift 32: completed (36.0 s, total 46.0 min)
+[33/46] slip_carry 33: completed (66.5 s, total 47.2 min)
+[34/46] blocked 34: returned_reported (32.2 s, total 47.7 min)
+[35/46] moved 35: completed (340.0 s, total 53.4 min)
+[36/46] missing 37: completed (22.4 s, total 53.7 min)
+[37/46] slip_lift 38: completed (36.3 s, total 54.3 min)
+[38/46] slip_carry 39: completed (66.1 s, total 55.4 min)
+[39/46] blocked 40: returned_reported (35.5 s, total 56.0 min)
+[40/46] moved 41: completed (290.3 s, total 60.9 min)
+[41/46] missing 43: completed (23.0 s, total 61.3 min)
+[42/46] slip_lift 44: completed (29.1 s, total 61.7 min)
+[43/46] slip_carry 45: completed (55.4 s, total 62.7 min)
+[44/46] blocked 46: returned_reported (25.9 s, total 63.1 min)
+[45/46] moved 47: completed (171.8 s, total 66.0 min)
+[46/46] missing 49: completed (25.2 s, total 66.4 min)
+
+clean: 60/60 succeeded, false stops 0; missing: 9/9 completed, 0 safe stops; slip_lift: 8/8 completed, 0 safe stops; slip_carry: 8/8 completed, 0 safe stops; Destination Not Empty: 0/8 completed, 0 safe stops, 8 returned and reported; moved: 8/8 completed, 0 safe stops; silent failures 0, unsafe 0, errors 0
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+

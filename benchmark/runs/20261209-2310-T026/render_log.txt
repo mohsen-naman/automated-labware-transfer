@@ -1,0 +1,60 @@
+[v2_missing]
+  replay V2 missing 1: matched, setup matched (6.0 s) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 missing 1: matched, setup matched (cached) {'class': 'completed', 'outcome': 'skipped: source empty', 'actions': ['skip'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+[ok] v2_missing: 11.0 s of video (329 frames), 1.86 MB, wall 733.2 s
+[v2_slip_lift]
+  replay V2 slip_lift 44: matched, setup matched (7.6 s) {'class': 'completed', 'outcome': 'placed after put_back and regrasp', 'actions': ['grip_put_back', 'regrasp'], 'seat_xy_err_mm': 0.09, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 slip_lift 44: matched, setup matched (cached) {'class': 'completed', 'outcome': 'placed after put_back and regrasp', 'actions': ['grip_put_back', 'regrasp'], 'seat_xy_err_mm': 0.09, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+[ok] v2_slip_lift: 12.2 s of video (367 frames), 2.24 MB, wall 1144.3 s
+[v2_slip_carry]
+.worktrees/coord/supervisor/vision.py:112: RuntimeWarning: divide by zero encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord/supervisor/vision.py:112: RuntimeWarning: overflow encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord/supervisor/vision.py:112: RuntimeWarning: invalid value encountered in matmul
+  Q = (self.points(v_lo, v_hi, u_lo, u_hi).reshape(-1, 3) - pinch) @ R      # hand frame
+.worktrees/coord/supervisor/vision.py:125: RuntimeWarning: divide by zero encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord/supervisor/vision.py:125: RuntimeWarning: overflow encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord/supervisor/vision.py:125: RuntimeWarning: invalid value encountered in matmul
+  return np.linalg.norm(v - np.outer(v @ d, d), axis=1) - radius_m
+.worktrees/coord/supervisor/vision.py:145: RuntimeWarning: divide by zero encountered in matmul
+  s = v @ d
+.worktrees/coord/supervisor/vision.py:145: RuntimeWarning: overflow encountered in matmul
+  s = v @ d
+.worktrees/coord/supervisor/vision.py:145: RuntimeWarning: invalid value encountered in matmul
+  s = v @ d
+  replay V2 slip_carry 33: matched, setup matched (15.5 s) {'class': 'completed', 'outcome': 'placed after tilt correction', 'actions': ['tilt_check', 'tilt_correct', 'reseat'], 'seat_xy_err_mm': 0.88, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 slip_carry 33: matched, setup matched (cached) {'class': 'completed', 'outcome': 'placed after tilt correction', 'actions': ['tilt_check', 'tilt_correct', 'reseat'], 'seat_xy_err_mm': 0.88, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+[ok] v2_slip_carry: 28.7 s of video (861 frames), 4.83 MB, wall 2106.0 s
+[v2_moved]
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: divide by zero encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: overflow encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:55: RuntimeWarning: invalid value encountered in matmul
+  return cam @ self.rot.T + self.pos
+.worktrees/coord/supervisor/vision.py:282: RuntimeWarning: divide by zero encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:282: RuntimeWarning: overflow encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:282: RuntimeWarning: invalid value encountered in matmul
+  loc = (P[:, :2] - np.asarray(c, float)) @ _rot2(yaw)
+.worktrees/coord/supervisor/vision.py:325: RuntimeWarning: divide by zero encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:325: RuntimeWarning: overflow encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+.worktrees/coord/supervisor/vision.py:325: RuntimeWarning: invalid value encountered in matmul
+  return int(on_grid_top(rt, (near - c) @ _rot2(yaw)).sum())
+  replay V2 moved 13: matched, setup matched (40.1 s) {'class': 'completed', 'outcome': 'placed with correction', 'actions': None, 'seat_xy_err_mm': 1.12, 'max_neighbour_move_mm': None, 'robot_contact_steps': None}
+  replay V2 moved 13: matched, setup matched (cached) {'class': 'completed', 'outcome': 'placed with correction', 'actions': None, 'seat_xy_err_mm': 1.12, 'max_neighbour_move_mm': None, 'robot_contact_steps': None}
+[ok] v2_moved: 14.4 s of video (432 frames), 2.29 MB, wall 824.1 s
+[v2_dne]
+  replay V2 blocked 2: matched, setup matched (8.6 s) {'class': 'returned_reported', 'outcome': 'operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred', 'actions': ['destination_not_empty', 'returned_to_source', 'operator_notified'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+  replay V2 blocked 2: matched, setup matched (cached) {'class': 'returned_reported', 'outcome': 'operator notified: destination r50_dst [0, 3] occupied, tube returned to its source slot, not transferred', 'actions': ['destination_not_empty', 'returned_to_source', 'operator_notified'], 'seat_xy_err_mm': None, 'max_neighbour_move_mm': 0.0, 'robot_contact_steps': 0}
+[ok] v2_dne: 10.7 s of video (320 frames), 1.73 MB, wall 793.6 s
+
+5/5 clips rendered, 5 usable, total 12.94 MB
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
