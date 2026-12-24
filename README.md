@@ -4,7 +4,7 @@
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)
 ![Simulation: MuJoCo](https://img.shields.io/badge/simulation-MuJoCo-informational.svg)
 
-**Project page and interactive demo: [automated-labware-transfer.pages.dev](https://automated-labware-transfer.pages.dev/)**
+**Project page and interactive demo: [mohsen-naman.github.io/automated-labware-transfer](https://mohsen-naman.github.io/automated-labware-transfer/)**
 
 A UR5e arm with a Robotiq 2F-85 gripper moves Falcon tubes, media bottles and cryovials between holders. Every transfer is checked and logged, and the robot recovers or stops safely when something goes wrong. Validated in MuJoCo simulation.
 
@@ -30,7 +30,7 @@ A UR5e arm with a Robotiq 2F-85 gripper moves Falcon tubes, media bottles and cr
   </tr>
 </table>
 
-<sub>All clips are renders of recorded simulation runs, shortened from the videos on the <a href="https://automated-labware-transfer.pages.dev/">project page</a>.</sub>
+<sub>All clips are renders of recorded simulation runs, shortened from the videos on the <a href="https://mohsen-naman.github.io/automated-labware-transfer/">project page</a>.</sub>
 
 ## Results
 
@@ -59,7 +59,7 @@ Each number comes from a recorded run in `benchmark/runs/`:
 | Random layouts | `20261216-1018-T049b` |
 | AI agent | `20261215-1417-T044` |
 
-`docs/numbers.md` traces every number on the [project page](https://automated-labware-transfer.pages.dev/) to its run file.
+`docs/numbers.md` traces every number on the [project page](https://mohsen-naman.github.io/automated-labware-transfer/) to its run file.
 
 ## How it works
 
@@ -67,7 +67,7 @@ Each number comes from a recorded run in `benchmark/runs/`:
 - **Eight checks per transfer:** source, grasp, hold, destination, lower, release, seated, grip force. The robot moves on only when they pass.
 - **Recovery:** skip, regrasp, straighten, find a moved holder, return the item, or stop and call the operator.
 - **AI agent:** a small neural network (133,721 parameters) that identifies items and holders from depth cameras. It only advises: in a job it helps find a moved bottle plate, and fixed rules decide every move.
-- **Operator screen:** choose a job, start, watch, get a report. Try the interactive demo on the [project page](https://automated-labware-transfer.pages.dev/).
+- **Operator screen:** choose a job, start, watch, get a report. Try the interactive demo on the [project page](https://mohsen-naman.github.io/automated-labware-transfer/).
 
 ## Folders
 

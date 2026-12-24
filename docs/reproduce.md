@@ -17,7 +17,7 @@ Every result is a recorded run in `benchmark/runs/<date>-<time>-<test>/`. Each r
 | 15 random layouts | `20261216-1018-T049b` | `report.md` |
 | AI agent test | `20261215-1417-T044` | `report.md` |
 
-`docs/numbers.md` traces every number on the [project page](https://automated-labware-transfer.pages.dev/) to its exact file and field.
+`docs/numbers.md` traces every number on the [project page](https://mohsen-naman.github.io/automated-labware-transfer/) to its exact file and field.
 
 ## Code versions
 Each run's `env.txt` and `command.txt` name the commit it ran on, by its ID in the development history. This repository publishes the final project as one commit; the development history is kept by the author and is available on request. The code here is the final version of the code those runs used.

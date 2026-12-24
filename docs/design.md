@@ -28,7 +28,7 @@ When a check fails, the robot does one of these: skip a missing item, regrasp, s
 A small neural network (133,721 parameters, `supervisor/agent_id_v5.py`), trained on simulated depth-camera views. It names each item and holder (15 mL tube, 50 mL tube, 100 mL bottle, 250 mL bottle, cryovial, other, empty) and says how each item lies (standing or lying). It only advises: in a job it helps find a moved bottle plate, and fixed rules decide every move.
 
 ## Operator screen
-Choose a job, check, start, watch, and get a report (`operator_ui/`). It is designed for the UR5e teach pendant; an interactive demo runs on the [project page](https://automated-labware-transfer.pages.dev/).
+Choose a job, check, start, watch, and get a report (`operator_ui/`). It is designed for the UR5e teach pendant; an interactive demo runs on the [project page](https://mohsen-naman.github.io/automated-labware-transfer/).
 
 ## Not yet included
 There is no connection to real hardware. The code drives the simulator directly. A real robot needs a hardware layer (UR5e via RTDE, the Robotiq gripper, the RealSense cameras), check limits re-measured on real signals, and the AI agent retrained on real images.
