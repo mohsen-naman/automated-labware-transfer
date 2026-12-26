@@ -11,12 +11,12 @@ A UR5e arm with a Robotiq 2F-85 gripper moves Falcon tubes, media bottles and cr
 <p align="center">
   <img src="docs/media/tubes_job.webp" width="100%" alt="Simulated job: the UR5e moves Falcon tubes from one rack to another">
 </p>
-<p align="center"><sub>Falcon tubes, 15 and 50 mL jobs, sped up. Gripped by the cap and placed in the matching slot of the destination rack.</sub></p>
+<p align="center"><sub>Falcon tubes, 15 and 50 mL, at the robot's real speed. Gripped by the cap and placed in the matching slot of the destination rack.</sub></p>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/media/bottles_job.webp" alt="Simulated job: media bottles moved to a plate"><br><sub>Media bottles, 100 and 250 mL, sped up. Carried low across the table, at a pace matched to their weight.</sub></td>
-    <td width="50%"><img src="docs/media/cryovials_job.webp" alt="Simulated job: cryovials moved to a 24-position rack"><br><sub>Cryovials, 2 mL, sped up. Carried to a standard 24-position rack.</sub></td>
+    <td width="50%"><img src="docs/media/bottles_job.webp" alt="Simulated job: media bottles moved to a plate"><br><sub>Media bottles, 100 and 250 mL, at real speed. Carried low across the table, at a pace matched to their weight.</sub></td>
+    <td width="50%"><img src="docs/media/cryovials_job.webp" alt="Simulated job: cryovials moved to a 24-position rack"><br><sub>Cryovials, 2 mL, at real speed. Carried to a standard 24-position rack.</sub></td>
   </tr>
 </table>
 
@@ -30,7 +30,7 @@ A UR5e arm with a Robotiq 2F-85 gripper moves Falcon tubes, media bottles and cr
   </tr>
 </table>
 
-<sub>All clips are renders of recorded simulation runs, shortened from the videos on the <a href="https://mohsen-naman.github.io/automated-labware-transfer/">project page</a>.</sub>
+<sub>All clips are renders of recorded simulation runs, cut from the videos on the <a href="https://mohsen-naman.github.io/automated-labware-transfer/">project page</a>.</sub>
 
 ## Results
 
